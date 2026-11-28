@@ -7,7 +7,15 @@
 - クイズの正誤・設定は端末に保存（`@capacitor/preferences`）。端末をまたいだ同期はしない
 - 画面部品は RootLink（`takakowatave/rootlink_flashcard`）からコピーしたもの。元ファイルとの差分は各ファイル冒頭のコメント参照
 
-## 表現データの更新
+## 表現データの流れ
+
+1. アプリに同梱した `app/data/phrases.json` で必ず動く（オフライン可）
+2. 起動時に RootLink の Supabase（デッキ `cuppa-british-english`）を読み、取れたら差し替えて端末に保存（`app/lib/remotePhrases.ts`）。読み取りのみ。失敗時は同梱データか前回取得分のまま
+3. 後から追加した表現の音声は、同梱ファイルが無ければ Supabase Storage の公開 URL から再生（要オンライン）
+
+起動時の取得には、ビルド時に `NEXT_PUBLIC_SUPABASE_URL` と `NEXT_PUBLIC_SUPABASE_ANON_KEY`（publishable key）が要る。`.env.local` に置く（git には入れない）。未設定なら同梱データだけで動く。
+
+## 同梱データの更新（アップデート時）
 
 RootLink の Supabase にあるデッキ `cuppa-british-english` の phrase_cards を書き出す。
 

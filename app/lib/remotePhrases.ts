@@ -1,0 +1,123 @@
+'use client'
+
+// 起動時に RootLink の Supabase からデッキの最新の表現を読み、同梱データを上書きする。
+// - 読み取りのみ (publishable / anon key、公開読み取りのテーブルと公開バケットだけ)。書き込みはしない
+// - 失敗・タイムアウト・env 未設定のときは同梱データ (または前回取得分) のまま動く
+// - 取得できた表現は端末に保存し、次回はオフラインでも使う
+// - 音声は同梱ファイルがあればそれを使い、無ければ Supabase Storage の公開 URL (要オンライン)
+
+import bundled from '@/data/phrases.json'
+import { readJson, writeJson } from '@/lib/storage'
+import type { Phrase, PhraseSense } from '@/types/Phrase'
+
+const DECK_SLUG = 'cuppa-british-english'
+const CACHE_KEY = 'cuppa.remotePhrases.v1'
+const TIMEOUT_MS = 8000
+
+const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL
+const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+
+export const BUNDLED_PHRASES: Phrase[] = sortPhrases(bundled as Phrase[])
+
+function sortPhrases(list: Phrase[]): Phrase[] {
+  return list.slice().sort((a, b) => a.volume - b.volume || a.position - b.position)
+}
+
+type DeckWordRow = { position: number; phrase_card_id: string }
+type PhraseCardRow = {
+  id: string
+  phrase: string
+  type: string | null
+  register: string | null
+  locale: string | null
+  meaning_ja: string | null
+  meaning_en: string | null
+  explanation_ja: string | null
+  explanation_en: string | null
+  example_en: string | null
+  example_ja: string | null
+  senses: PhraseSense[] | null
+  us_equivalent: string | null
+  audio_path: string | null
+  headword_audio_path: string | null
+  skip_reason: string | null
+}
+
+async function rest<T>(query: string, signal: AbortSignal): Promise<T> {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${query}`, {
+    headers: { apikey: SUPABASE_KEY!, Authorization: `Bearer ${SUPABASE_KEY}` },
+    signal,
+  })
+  if (!res.ok) throw new Error(`supabase ${res.status}`)
+  return res.json() as Promise<T>
+}
+
+function storageUrl(path: string | null): string | null {
+  return path ? `${SUPABASE_URL}/storage/v1/object/public/${path}` : null
+}
+
+async function fetchRemote(): Promise<Phrase[] | null> {
+  if (!SUPABASE_URL || !SUPABASE_KEY) return null
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS)
+  try {
+    const decks = await rest<{ id: string }[]>(`decks?select=id&slug=eq.${DECK_SLUG}&limit=1`, controller.signal)
+    if (decks.length === 0) return null
+    const rows = await rest<DeckWordRow[]>(
+      `deck_words?select=position,phrase_card_id&deck_id=eq.${decks[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=1000`,
+      controller.signal,
+    )
+    const cards: PhraseCardRow[] = []
+    for (let i = 0; i < rows.length; i += 50) {
+      const ids = rows.slice(i, i + 50).map((r) => r.phrase_card_id)
+      cards.push(...await rest<PhraseCardRow[]>(
+        `phrase_cards?select=id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason&id=in.(${ids.join(',')})&limit=50`,
+        controller.signal,
+      ))
+    }
+    const byId = new Map(cards.map((c) => [c.id, c]))
+    const bundledById = new Map(BUNDLED_PHRASES.map((p) => [p.id, p]))
+    const result: Phrase[] = []
+    for (const row of rows) {
+      const c = byId.get(row.phrase_card_id)
+      if (!c || c.skip_reason) continue
+      const local = bundledById.get(c.id)
+      result.push({
+        id: c.id,
+        volume: local?.volume ?? 1,
+        position: row.position,
+        phrase: c.phrase,
+        type: c.type,
+        register: c.register,
+        locale: c.locale,
+        meaning_ja: c.meaning_ja,
+        meaning_en: c.meaning_en,
+        explanation_ja: c.explanation_ja,
+        explanation_en: c.explanation_en,
+        example_en: c.example_en,
+        example_ja: c.example_ja,
+        senses: c.senses,
+        us_equivalent: c.us_equivalent,
+        headword_audio: local?.headword_audio ?? storageUrl(c.headword_audio_path),
+        example_audio: local?.example_audio ?? storageUrl(c.audio_path),
+      })
+    }
+    // 空配列は異常とみなして採用しない (同梱データで動かす)
+    return result.length > 0 ? sortPhrases(result) : null
+  } catch {
+    return null
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+export async function loadCachedPhrases(): Promise<Phrase[] | null> {
+  const cached = await readJson<Phrase[] | null>(CACHE_KEY, null)
+  return cached && cached.length > 0 ? sortPhrases(cached) : null
+}
+
+export async function refreshPhrases(): Promise<Phrase[] | null> {
+  const remote = await fetchRemote()
+  if (remote) await writeJson(CACHE_KEY, remote)
+  return remote
+}

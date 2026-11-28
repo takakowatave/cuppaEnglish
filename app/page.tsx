@@ -9,7 +9,7 @@ import CardShell from '@/components/CardShell'
 import QuizProgressPanel from '@/components/QuizProgressPanel'
 import type { QuizScope } from '@/components/QuizScopeSelector'
 import QuizSession, { PhraseDetailModal, buildQuizCards, shuffleCards, type QuizCard } from '@/components/QuizSession'
-import { PHRASES } from '@/lib/phrases'
+import { usePhrases } from '@/lib/phrases'
 import { displayPhrase } from '@/lib/phraseDisplay'
 import { classifyForDonut, classifyQuizStatus } from '@/lib/quizScope'
 import { loadQuizRows, saveQuizResult } from '@/lib/quizHistory'
@@ -20,6 +20,7 @@ import type { QuizResultRow } from '@/lib/quizScope'
 const PAGE_SIZE = 30
 
 export default function HomePage() {
+  const PHRASES = usePhrases()
   const [rows, setRows] = useState<QuizResultRow[]>([])
   const [settings, setSettings] = useState<QuizSettings>(QUIZ_SETTINGS_DEFAULTS)
   const [loaded, setLoaded] = useState(false)
@@ -43,7 +44,7 @@ export default function HomePage() {
   useEffect(() => { reload() }, [reload])
 
   // 正誤の集計キーは表現の文字列 (RootLink の quiz_results.word と同じ扱い)
-  const keys = useMemo(() => PHRASES.map((p) => p.phrase), [])
+  const keys = useMemo(() => PHRASES.map((p) => p.phrase), [PHRASES])
   const { status, wrongCount } = useMemo(() => classifyQuizStatus(rows, keys), [rows, keys])
   const donut = useMemo(() => classifyForDonut(status, wrongCount, keys), [status, wrongCount, keys])
 
@@ -54,7 +55,7 @@ export default function HomePage() {
     )
     const unseen = PHRASES.filter((p) => status.get(p.phrase) === 'unseen')
     return { all: PHRASES, unseen, review, hard, recent: PHRASES }
-  }, [status, wrongCount])
+  }, [PHRASES, status, wrongCount])
 
   const source = scopeSource[scope]
   const questionCountMax = Math.max(5, Math.min(100, source.length))
