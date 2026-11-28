@@ -22,7 +22,7 @@ export const SCENES: Scene[] = [
   { slug: 'food', label: '食事・パブ', icon: '🍺' },
   { slug: 'shopping', label: '買い物', icon: '🛍️' },
   { slug: 'work', label: '仕事', icon: '💼' },
-  { slug: 'weather', label: '天気', icon: '☔' },
+  { slug: 'home', label: '家・家族', icon: '🏠' },
 ]
 
 export function phrasesInScene(phrases: Phrase[], slug: string): Phrase[] {
