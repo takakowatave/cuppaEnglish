@@ -34,7 +34,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
@@ -71,7 +73,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 4,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "ce4be844-832d-42fd-88d7-14b975de7c02",
@@ -108,7 +112,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 4,
-    "scenes": null
+    "scenes": [
+      "food"
+    ]
   },
   {
     "id": "65c29e30-7350-48d6-a163-3e15155429fe",
@@ -145,7 +151,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "praise"
+    ]
   },
   {
     "id": "d72d8e09-ba48-4d5f-8a05-767cefa0d923",
@@ -182,7 +190,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "praise"
+    ]
   },
   {
     "id": "f88b1b9d-34be-4d74-ad5b-94724614f961",
@@ -219,7 +229,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "e1c8ef01-2220-4c72-8bea-6b183c97c916",
@@ -256,7 +268,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends",
+      "home"
+    ]
   },
   {
     "id": "924a3aab-b928-414e-a42c-4be95198397d",
@@ -293,7 +308,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "df2b9322-753d-4c0e-bfee-ab2e233004cc",
@@ -330,7 +347,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument",
+      "home"
+    ]
   },
   {
     "id": "906b1b27-38a6-4b56-8ab3-204c85747419",
@@ -367,7 +387,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "9829f48f-53dd-4251-91e3-bc38f175ac3c",
@@ -404,7 +426,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "shopping",
+      "food"
+    ]
   },
   {
     "id": "c1ec67e9-bda6-4828-afc3-34bef2eef62b",
@@ -441,7 +466,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "916c75d7-8ab4-41c7-89e7-48b4ee1608da",
@@ -478,7 +505,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "530c42e9-dee8-4345-9329-9d39485053db",
@@ -515,7 +544,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "c7628e5c-f70a-4f9d-aae5-c286425fc4d3",
@@ -552,7 +583,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "3fb6650d-eb8b-407f-a6e9-0c67f6596b17",
@@ -589,7 +622,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "travel",
+      "work"
+    ]
   },
   {
     "id": "77e1d6d7-fb62-4bf6-9703-7123171d5eb3",
@@ -626,7 +662,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "c192df4e-52c9-41cf-8821-a37423dc730a",
@@ -663,7 +701,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "6d82c66d-466d-4eda-9b38-9648071a46cc",
@@ -700,7 +740,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "2aae9136-8165-45e6-89a9-4c15993b37bb",
@@ -737,7 +779,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "c7fc8154-8c02-4fa5-a820-76e0e86d6d23",
@@ -774,7 +818,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument",
+      "home"
+    ]
   },
   {
     "id": "7a1d372d-f16f-4bbd-b5e6-b310ad7fc12e",
@@ -811,7 +858,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "ce6391c0-118b-4135-828d-555a302036b1",
@@ -848,7 +897,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "19121759-86d0-4181-af6e-6c91887cd0f2",
@@ -885,7 +936,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "86ed87b0-c644-4586-867b-d794c1227ade",
@@ -922,7 +975,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae",
@@ -959,7 +1014,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "food",
+      "feelings"
+    ]
   },
   {
     "id": "81ca5116-f053-42b2-8148-61ab50cbb349",
@@ -996,7 +1054,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d",
@@ -1033,7 +1093,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "food"
+    ]
   },
   {
     "id": "7989a402-4f8b-4c04-a69b-5baa2721b838",
@@ -1070,7 +1132,9 @@
     "era": "standard",
     "mode": "written",
     "formality": 4,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "b69edcd4-33f2-4f00-ab22-b2e730735dda",
@@ -1107,7 +1171,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "d104a34d-bd57-4c66-95e9-0abf8a497da8",
@@ -1144,7 +1210,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "27804114-2a18-4e3a-9944-60e7c34893ea",
@@ -1181,7 +1249,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "8449ef36-f172-4685-a190-a0f72a4a452f",
@@ -1218,7 +1288,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "3c07033a-1ced-4388-8c54-43b2fcb5f15d",
@@ -1255,7 +1327,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "62b4f40b-ed64-4dca-a1cd-ddd3103b4b01",
@@ -1292,7 +1366,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "6dc18e32-4479-4089-a67c-6e7ac3684e77",
@@ -1329,7 +1405,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "f44e5cd4-523c-4cc9-b7fa-6bf6d1441bda",
@@ -1366,7 +1444,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "411b0feb-aaf6-434f-91f3-0bbeef886a26",
@@ -1403,7 +1483,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "c6a332f3-059d-4406-9b0f-26fddabce0d1",
@@ -1440,7 +1522,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "13461e30-40f3-4faa-9029-af5e785f5b36",
@@ -1477,7 +1561,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "friends",
+      "feelings"
+    ]
   },
   {
     "id": "1cdaf17c-6861-4615-9911-5cc7590ecca3",
@@ -1514,7 +1601,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "4aebbcfa-6322-4def-9932-228b67208447",
@@ -1551,7 +1640,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "bcd8e361-acdb-40a3-8e83-fb8a4db3c87e",
@@ -1588,7 +1679,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "133de761-9dcd-42c0-8411-1e6793b72eb4",
@@ -1625,7 +1718,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "3f116ecf-008c-4830-b721-11043d67e4b2",
@@ -1662,7 +1757,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "ad6eb64b-0b12-40eb-9d01-855e8f04255c",
@@ -1699,7 +1796,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 4,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "62c753d0-1526-41bb-b49e-4a048ac4c731",
@@ -1736,7 +1835,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "39b86274-b530-4ed5-8b84-711dd3f79e32",
@@ -1773,7 +1874,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "8b80068f-a1e1-4892-b6a2-ab2d83036f69",
@@ -1810,7 +1913,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "1d91f1d3-e11b-4754-bd24-ad447b5e53ef",
@@ -1847,7 +1952,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work",
+      "feelings"
+    ]
   },
   {
     "id": "d4013ee7-f4ea-46c8-8f1a-b9c8b771b537",
@@ -1884,7 +1992,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "66584b89-7f6b-41be-8674-491cda9653a9",
@@ -1921,7 +2031,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "f3010900-88a1-4e20-baa2-e8d3c9ff2df0",
@@ -1958,7 +2070,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6",
@@ -1995,7 +2109,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "b78b2175-163b-45ee-a98d-d461519128fd",
@@ -2032,7 +2148,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "shopping"
+    ]
   },
   {
     "id": "f17adf26-2764-483d-8ce8-84512c2a014f",
@@ -2069,7 +2187,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "aa338f23-63a2-4597-ac75-7b2c841b7d16",
@@ -2106,7 +2226,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "76183445-1236-4782-b8bd-a2dc3dbca65f",
@@ -2143,7 +2265,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings",
+      "praise"
+    ]
   },
   {
     "id": "afee68fc-3874-4d9e-b82a-eb39663f8c1b",
@@ -2180,7 +2305,9 @@
     "era": "old_fashioned",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "95cea5b5-4748-4f66-8cc4-62e268a4e791",
@@ -2217,7 +2344,9 @@
     "era": "dated",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "16476005-d7ed-4ac0-8055-1685f74ee352",
@@ -2254,7 +2383,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "f96d7d75-6124-4509-a338-af6412fbb72b",
@@ -2291,7 +2422,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "8aec7e33-7ffa-434c-9ec7-b36782a08227",
@@ -2328,7 +2461,10 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "travel",
+      "work"
+    ]
   },
   {
     "id": "0c1b5536-dc3c-4864-9098-be24f529cdf1",
@@ -2365,7 +2501,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "home"
+    ]
   },
   {
     "id": "e4c650ea-73bc-4efe-a934-d068e12ef120",
@@ -2402,7 +2540,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "66d1ec24-c07b-4c1b-80ca-419741023ba0",
@@ -2439,7 +2579,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "e2364c35-6be6-4e43-9491-5866777d8e7b",
@@ -2476,7 +2618,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "work",
+      "shopping"
+    ]
   },
   {
     "id": "db3f4465-1499-4083-a391-31e74080b182",
@@ -2513,7 +2658,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 4,
-    "scenes": null
+    "scenes": [
+      "travel"
+    ]
   },
   {
     "id": "3df0dbcc-99a4-4542-a047-be375fd00d5f",
@@ -2550,7 +2697,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "d6581987-4020-45fe-affd-e33019b0f38c",
@@ -2587,7 +2736,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "750b8e01-93e5-4502-aeb6-7f19731b6836",
@@ -2624,7 +2775,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "803aaa60-e37c-436a-8365-448ef6655dfc",
@@ -2661,7 +2814,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "praise"
+    ]
   },
   {
     "id": "1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209",
@@ -2698,7 +2853,9 @@
     "era": "old_fashioned",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "71c0590a-fc9f-4aa9-ba3a-3571035d8f90",
@@ -2735,7 +2892,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "2c8b39c6-f647-4ef7-a699-ebec80316526",
@@ -2772,7 +2931,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "2589be90-3425-4c80-a0e9-e35b035bdbaf",
@@ -2809,7 +2970,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "shopping"
+    ]
   },
   {
     "id": "e7d873c3-43f9-4956-a03d-d05a4b2034ff",
@@ -2846,7 +3009,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "greeting",
+      "friends"
+    ]
   },
   {
     "id": "d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d",
@@ -2883,7 +3049,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "f54b9006-0509-4d11-8a0c-85b1f9f98749",
@@ -2920,7 +3088,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "d95a8510-2e41-4041-a62d-b6818d875f9f",
@@ -2957,7 +3127,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "praise",
+      "shopping"
+    ]
   },
   {
     "id": "645bd93c-2042-4969-b310-3b8569dfa87f",
@@ -2994,7 +3167,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "shopping"
+    ]
   },
   {
     "id": "e9956082-b98a-44cd-a899-b58f47d6be9a",
@@ -3031,7 +3206,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "argument"
+    ]
   },
   {
     "id": "5f7015be-1026-4ebe-b790-ea89cf70c5ea",
@@ -3068,7 +3245,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "09c88785-772a-4f63-b4ff-b10b7879438f",
@@ -3105,7 +3284,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "work"
+    ]
   },
   {
     "id": "db3aea73-4dbc-44e1-bbe0-237ddb95cae2",
@@ -3142,7 +3323,10 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "home",
+      "shopping"
+    ]
   },
   {
     "id": "4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191",
@@ -3179,7 +3363,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 2,
-    "scenes": null
+    "scenes": [
+      "friends"
+    ]
   },
   {
     "id": "593e678d-c922-4c07-aa00-c175f37b60cf",
@@ -3216,7 +3402,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "shopping"
+    ]
   },
   {
     "id": "b50ae7f8-7dbc-4cb6-af91-8f8619529ba7",
@@ -3253,7 +3441,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "feelings"
+    ]
   },
   {
     "id": "8576cfca-7770-4122-aaab-417d4328a480",
@@ -3290,7 +3480,9 @@
     "era": "standard",
     "mode": "spoken",
     "formality": 1,
-    "scenes": null
+    "scenes": [
+      "greeting"
+    ]
   },
   {
     "id": "adc669f3-6411-4599-9fee-60787e79837d",
@@ -3327,6 +3519,9 @@
     "era": "standard",
     "mode": "both",
     "formality": 3,
-    "scenes": null
+    "scenes": [
+      "praise",
+      "work"
+    ]
   }
 ]
