@@ -48,11 +48,19 @@ type PhraseCardRow = {
   era?: Phrase['era']
   mode?: Phrase['mode']
   formality?: number | null
+  scenes?: string[] | null
 }
 
 const BASE_COLUMNS = 'id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason'
 // 解説強化の列。phrase_cards に未追加の間は PostgREST が 400 を返すので、そのときは BASE_COLUMNS で取り直す
 const EXTRA_COLUMNS = 'us_example_en,us_example_ja,us_note_ja,scene_ja,era,mode,formality'
+// シーン別デッキのタグ。列がまだ無ければ 400 になるので、その前の段で取り直す
+const SCENE_COLUMNS = 'scenes'
+const COLUMN_TIERS = [
+  `${BASE_COLUMNS},${EXTRA_COLUMNS},${SCENE_COLUMNS}`,
+  `${BASE_COLUMNS},${EXTRA_COLUMNS}`,
+  BASE_COLUMNS,
+]
 
 async function rest<T>(query: string, signal: AbortSignal): Promise<T> {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${query}`, {
@@ -89,12 +97,16 @@ async function fetchRemote(): Promise<Phrase[] | null> {
       }
       return out
     }
-    let cards: PhraseCardRow[]
-    try {
-      cards = await fetchCards(`${BASE_COLUMNS},${EXTRA_COLUMNS}`)
-    } catch {
-      cards = await fetchCards(BASE_COLUMNS)
+    let cards: PhraseCardRow[] | null = null
+    for (const columns of COLUMN_TIERS) {
+      try {
+        cards = await fetchCards(columns)
+        break
+      } catch (e) {
+        if (controller.signal.aborted) throw e
+      }
     }
+    if (!cards) return null
     const byId = new Map(cards.map((c) => [c.id, c]))
     const bundledById = new Map(BUNDLED_PHRASES.map((p) => [p.id, p]))
     const result: Phrase[] = []
@@ -127,6 +139,7 @@ async function fetchRemote(): Promise<Phrase[] | null> {
         era: c.era ?? null,
         mode: c.mode ?? null,
         formality: c.formality ?? null,
+        scenes: c.scenes ?? null,
       })
     }
     // 空配列は異常とみなして採用しない (同梱データで動かす)

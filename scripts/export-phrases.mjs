@@ -73,12 +73,22 @@ async function fetchCards(columns) {
   return out
 }
 
+// シーン別デッキのタグ (列がまだ無ければ一つ前の段で取り直す)
+const SCENE_COLUMNS = 'scenes'
+const tiers = [
+  [`${BASE_COLUMNS},${EXTRA_COLUMNS},${SCENE_COLUMNS}`, null],
+  [`${BASE_COLUMNS},${EXTRA_COLUMNS}`, 'scenes 列がまだ無いので、シーン無しで書き出します'],
+  [BASE_COLUMNS, '解説強化の列もまだ無いので、既存の列だけで書き出します'],
+]
 let cards
-try {
-  cards = await fetchCards(`${BASE_COLUMNS},${EXTRA_COLUMNS}`)
-} catch {
-  console.warn('解説強化の列がまだ無いので、既存の列だけで書き出します')
-  cards = await fetchCards(BASE_COLUMNS)
+for (const [columns, note] of tiers) {
+  try {
+    if (note) console.warn(note)
+    cards = await fetchCards(columns)
+    break
+  } catch (e) {
+    if (columns === BASE_COLUMNS) throw e
+  }
 }
 const byId = new Map(cards.map((c) => [c.id, c]))
 
@@ -117,6 +127,7 @@ for (const row of rows) {
     era: c.era ?? null,
     mode: c.mode ?? null,
     formality: c.formality ?? null,
+    scenes: c.scenes ?? null,
   })
 }
 

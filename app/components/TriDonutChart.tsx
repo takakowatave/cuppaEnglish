@@ -14,10 +14,12 @@ type Props = {
   showLegend?: boolean
   /** リングのサイズ (px)。default 180 */
   size?: number
+  /** リング中央の「N% 習得済」を出すか。小さく使うときは false。default true */
+  showCenter?: boolean
 }
 
 export default function TriDonutChart({
-  mastered, review, hard, unseen, showLegend = true, size = 180,
+  mastered, review, hard, unseen, showLegend = true, size = 180, showCenter = true,
 }: Props) {
   const locale = useDisplayLocale()
   const q = messages[locale].quiz
@@ -68,10 +70,10 @@ export default function TriDonutChart({
             />
           )}
         </svg>
-        <div className="absolute inset-0 flex flex-col items-center justify-center">
+        {showCenter && <div className="absolute inset-0 flex flex-col items-center justify-center">
           <span className="text-4xl font-bold text-gray-900 leading-none">{pct}<span className="text-xl font-normal text-gray-500">%</span></span>
           <span className="text-sm text-gray-400 mt-1">{q.donutMastered}</span>
-        </div>
+        </div>}
       </div>
       {showLegend && (
         <div className="flex items-center gap-5 text-sm">
