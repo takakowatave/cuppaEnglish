@@ -25,8 +25,8 @@
       }
     ],
     "us_equivalent": null,
-    "headword_audio": null,
-    "example_audio": null
+    "headword_audio": "/audio/f445ebdb-42ac-4b3a-b813-a66cac5582b0-headword.mp3",
+    "example_audio": "/audio/f445ebdb-42ac-4b3a-b813-a66cac5582b0-example.mp3"
   },
   {
     "id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
@@ -54,8 +54,8 @@
       }
     ],
     "us_equivalent": null,
-    "headword_audio": null,
-    "example_audio": null
+    "headword_audio": "/audio/484b178a-501c-4dcd-98ff-ac4cf224ae18-headword.mp3",
+    "example_audio": "/audio/484b178a-501c-4dcd-98ff-ac4cf224ae18-example.mp3"
   },
   {
     "id": "ce4be844-832d-42fd-88d7-14b975de7c02",
@@ -83,7 +83,2530 @@
       }
     ],
     "us_equivalent": null,
+    "headword_audio": "/audio/ce4be844-832d-42fd-88d7-14b975de7c02-headword.mp3",
+    "example_audio": "/audio/ce4be844-832d-42fd-88d7-14b975de7c02-example.mp3"
+  },
+  {
+    "id": "65c29e30-7350-48d6-a163-3e15155429fe",
+    "volume": 1,
+    "position": 4,
+    "phrase": "you flatter me",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "買いかぶりすぎだ、それは褒めすぎです",
+    "meaning_en": "you are complimenting me too much (polite deflection)",
+    "explanation_ja": "褒められたときに謙遜して返す定型表現。直訳は「あなたは私にお世辞を言っている」だが、実際には「そこまで言われるほどでは…」という軽い否定・照れ隠しのニュアンスで使う。真顔で使うと嫌味っぽくなるので、微笑を伴って柔らかく返すのが自然。手紙・スピーチなど書き言葉でも使える上品な言い回し。",
+    "explanation_en": "A polite, slightly self-deprecating way to deflect a compliment. Best delivered with a smile — said flatly, it can sound sarcastic. Works in both spoken and written registers.",
+    "example_en": "\"You flatter me,\" she said with a laugh.",
+    "example_ja": "「褒めすぎだよ」と彼女は笑って言った。",
+    "senses": [
+      {
+        "sense_id": "6fcff02d-48f3-4038-82f7-3faecff1e5b4",
+        "example_en": "\"You flatter me,\" she said with a laugh.",
+        "example_ja": "「褒めすぎだよ」と彼女は笑って言った。",
+        "meaning_en": "you are complimenting me too much (polite deflection)",
+        "meaning_ja": "買いかぶりすぎだ、それは褒めすぎです",
+        "explanation_en": "A polite, slightly self-deprecating way to deflect a compliment. Best delivered with a smile — said flatly, it can sound sarcastic. Works in both spoken and written registers.",
+        "explanation_ja": "褒められたときに謙遜して返す定型表現。直訳は「あなたは私にお世辞を言っている」だが、実際には「そこまで言われるほどでは…」という軽い否定・照れ隠しのニュアンスで使う。真顔で使うと嫌味っぽくなるので、微笑を伴って柔らかく返すのが自然。手紙・スピーチなど書き言葉でも使える上品な言い回し。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/65c29e30-7350-48d6-a163-3e15155429fe-headword.mp3",
+    "example_audio": "/audio/65c29e30-7350-48d6-a163-3e15155429fe-example.mp3"
+  },
+  {
+    "id": "d72d8e09-ba48-4d5f-8a05-767cefa0d923",
+    "volume": 1,
+    "position": 5,
+    "phrase": "one's heart is in the right place",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "根はいい人だ、悪気はない",
+    "meaning_en": "to have good intentions, even if actions or judgment fall short",
+    "explanation_ja": "相手の判断や行動には問題があっても、動機や人柄そのものは善良だ、と擁護するときの定番イディオム。多くは「〜だけど根はいい人」というフォロー文脈で使う。相手に完全に否定的な評価を下したくない大人の言い回しで、ビジネスでも私生活でも便利。",
+    "explanation_en": "An idiom used to defend someone's good intentions even when their actions or judgment are questionable. Typically appears in a \"but…\" construction to soften criticism.",
+    "example_en": "He can be blunt, but his heart is in the right place.",
+    "example_ja": "彼はぶっきらぼうなところがあるけど、根はいい人だよ。",
+    "senses": [
+      {
+        "sense_id": "57a1b5f9-82e5-4f6d-a1cb-493112605631",
+        "example_en": "He can be blunt, but his heart is in the right place.",
+        "example_ja": "彼はぶっきらぼうなところがあるけど、根はいい人だよ。",
+        "meaning_en": "to have good intentions, even if actions or judgment fall short",
+        "meaning_ja": "根はいい人だ、悪気はない",
+        "explanation_en": "An idiom used to defend someone's good intentions even when their actions or judgment are questionable. Typically appears in a \"but…\" construction to soften criticism.",
+        "explanation_ja": "相手の判断や行動には問題があっても、動機や人柄そのものは善良だ、と擁護するときの定番イディオム。多くは「〜だけど根はいい人」というフォロー文脈で使う。相手に完全に否定的な評価を下したくない大人の言い回しで、ビジネスでも私生活でも便利。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/d72d8e09-ba48-4d5f-8a05-767cefa0d923-headword.mp3",
+    "example_audio": "/audio/d72d8e09-ba48-4d5f-8a05-767cefa0d923-example.mp3"
+  },
+  {
+    "id": "f88b1b9d-34be-4d74-ad5b-94724614f961",
+    "volume": 1,
+    "position": 6,
+    "phrase": "come in useful",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": "en-GB",
+    "meaning_ja": "役に立つことがある、便利に使える",
+    "meaning_en": "to turn out to be useful",
+    "explanation_ja": "「今すぐではないが、いつか役に立つかもしれない」という含みを持つ英国らしい表現。米では \"come in handy\" が普通で、\"come in useful\" はほぼ英国用法。捨てようとしたモノや、地味なスキル、意外な知識について「取っておくと役立つよ」というニュアンスで使う。",
+    "explanation_en": "A distinctly British way of saying \"may turn out to be useful\". Americans typically say \"come in handy\". Used when something looks trivial now but might prove valuable later.",
+    "example_en": "Keep that old cable in case it comes in useful someday.",
+    "example_ja": "いつか役に立つかもしれないから、その古いケーブルは取っておいて。",
+    "senses": [
+      {
+        "sense_id": "e0743bc0-b2b6-4ddf-829d-c2117bfefd06",
+        "example_en": "Keep that old cable in case it comes in useful someday.",
+        "example_ja": "いつか役に立つかもしれないから、その古いケーブルは取っておいて。",
+        "meaning_en": "to turn out to be useful",
+        "meaning_ja": "役に立つことがある、便利に使える",
+        "explanation_en": "A distinctly British way of saying \"may turn out to be useful\". Americans typically say \"come in handy\". Used when something looks trivial now but might prove valuable later.",
+        "explanation_ja": "「今すぐではないが、いつか役に立つかもしれない」という含みを持つ英国らしい表現。米では \"come in handy\" が普通で、\"come in useful\" はほぼ英国用法。捨てようとしたモノや、地味なスキル、意外な知識について「取っておくと役立つよ」というニュアンスで使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/f88b1b9d-34be-4d74-ad5b-94724614f961-headword.mp3",
+    "example_audio": "/audio/f88b1b9d-34be-4d74-ad5b-94724614f961-example.mp3"
+  },
+  {
+    "id": "e1c8ef01-2220-4c72-8bea-6b183c97c916",
+    "volume": 1,
+    "position": 7,
+    "phrase": "get a move on",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "急ぐ",
+    "meaning_en": "to hurry",
+    "explanation_ja": "相手をせかすときの「早くして」「急いで」にあたるくだけた言い方。自分たちに向けて We'd better get a move on. のようにも使う。アメリカでは hurry up が普通。",
+    "explanation_en": "An informal way of telling someone, or yourselves, to hurry up.",
+    "example_en": "Get a move on, or we'll miss the train.",
+    "example_ja": "急いで。電車に乗り遅れるよ。",
+    "senses": [
+      {
+        "sense_id": "6fa7e702-2e66-4fae-9bb4-4a11b4f6d623",
+        "example_en": "Get a move on, or we'll miss the train.",
+        "example_ja": "急いで。電車に乗り遅れるよ。",
+        "meaning_en": "to hurry",
+        "meaning_ja": "急ぐ",
+        "explanation_en": "An informal way of telling someone, or yourselves, to hurry up.",
+        "explanation_ja": "相手をせかすときの「早くして」「急いで」にあたるくだけた言い方。自分たちに向けて We'd better get a move on. のようにも使う。アメリカでは hurry up が普通。"
+      }
+    ],
+    "us_equivalent": "hurry up",
+    "headword_audio": "/audio/e1c8ef01-2220-4c72-8bea-6b183c97c916-headword.mp3",
+    "example_audio": "/audio/e1c8ef01-2220-4c72-8bea-6b183c97c916-example.mp3"
+  },
+  {
+    "id": "924a3aab-b928-414e-a42c-4be95198397d",
+    "volume": 1,
+    "position": 8,
+    "phrase": "look after someone",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": "en-GB",
+    "meaning_ja": "〜の世話をする",
+    "meaning_en": "to take care of someone or something",
+    "explanation_ja": "人や物の面倒を見るときに使う。イギリスでよく使い、アメリカでは take care of が普通。",
+    "explanation_en": "Common in British English; American English often says take care of.",
+    "example_en": "Could you look after my cat while I'm away?",
+    "example_ja": "留守の間、猫の世話をしてもらえる？",
+    "senses": [
+      {
+        "sense_id": "79569527-0f21-47f9-92d6-780c6eb5da43",
+        "example_en": "Could you look after my cat while I'm away?",
+        "example_ja": "留守の間、猫の世話をしてもらえる？",
+        "meaning_en": "to take care of someone or something",
+        "meaning_ja": "〜の世話をする",
+        "explanation_en": "Common in British English; American English often says take care of.",
+        "explanation_ja": "人や物の面倒を見るときに使う。イギリスでよく使い、アメリカでは take care of が普通。"
+      }
+    ],
+    "us_equivalent": "take care of someone",
+    "headword_audio": "/audio/924a3aab-b928-414e-a42c-4be95198397d-headword.mp3",
+    "example_audio": "/audio/924a3aab-b928-414e-a42c-4be95198397d-example.mp3"
+  },
+  {
+    "id": "df2b9322-753d-4c0e-bfee-ab2e233004cc",
+    "volume": 1,
+    "position": 9,
+    "phrase": "don't you dare",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "絶対に〜しないで",
+    "meaning_en": "used to tell someone strongly not to do something",
+    "explanation_ja": "相手に何かをしないよう強く禁じる言い方。怒りや脅しをこめた口調になるが、親しい間では冗談めかして使うこともある。Don't you dare! だけでも使う。",
+    "explanation_en": "A strong warning not to do something, sometimes used jokingly among friends.",
+    "example_en": "Don't you dare tell her I said that.",
+    "example_ja": "私がそう言ったって、彼女には絶対に言わないでね。",
+    "senses": [
+      {
+        "sense_id": "27fbde18-4395-4ee0-b7ae-18548a03a6c0",
+        "example_en": "Don't you dare tell her I said that.",
+        "example_ja": "私がそう言ったって、彼女には絶対に言わないでね。",
+        "meaning_en": "used to tell someone strongly not to do something",
+        "meaning_ja": "絶対に〜しないで",
+        "explanation_en": "A strong warning not to do something, sometimes used jokingly among friends.",
+        "explanation_ja": "相手に何かをしないよう強く禁じる言い方。怒りや脅しをこめた口調になるが、親しい間では冗談めかして使うこともある。Don't you dare! だけでも使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/df2b9322-753d-4c0e-bfee-ab2e233004cc-headword.mp3",
+    "example_audio": null
+  },
+  {
+    "id": "906b1b27-38a6-4b56-8ab3-204c85747419",
+    "volume": 1,
+    "position": 10,
+    "phrase": "how's that",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "これでどう？",
+    "meaning_en": "used to ask if someone is happy with something you suggest",
+    "explanation_ja": "提案や手直しをしたあとに、相手が納得するか確かめるときに使う。",
+    "explanation_en": "Used after offering something to check the other person is satisfied.",
+    "example_en": "I'll pay for lunch, how's that?",
+    "example_ja": "お昼はおごるよ、それでどう？",
+    "senses": [
+      {
+        "sense_id": "47fc5da9-d1be-4eb2-829a-42cf224e5998",
+        "example_en": "I'll pay for lunch, how's that?",
+        "example_ja": "お昼はおごるよ、それでどう？",
+        "meaning_en": "used to ask if someone is happy with something you suggest",
+        "meaning_ja": "これでどう？",
+        "explanation_en": "Used after offering something to check the other person is satisfied.",
+        "explanation_ja": "提案や手直しをしたあとに、相手が納得するか確かめるときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/906b1b27-38a6-4b56-8ab3-204c85747419-headword.mp3",
+    "example_audio": "/audio/906b1b27-38a6-4b56-8ab3-204c85747419-example.mp3"
+  },
+  {
+    "id": "9829f48f-53dd-4251-91e3-bc38f175ac3c",
+    "volume": 1,
+    "position": 11,
+    "phrase": "get one's money's worth",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "払った分の元を取る",
+    "meaning_en": "to get full value for the money you have paid",
+    "explanation_ja": "食べ放題やチケットなど、お金を払ったものを十分に楽しむときに使う。欲張りな人をからかう言い方にもなる。",
+    "explanation_en": "Used when you make full use of something you have paid for.",
+    "example_en": "We stayed until closing time to get our money's worth.",
+    "example_ja": "元を取ろうと、閉店時間までいた。",
+    "senses": [
+      {
+        "sense_id": "3f57df35-9a05-464e-8828-9fa31370da50",
+        "example_en": "We stayed until closing time to get our money's worth.",
+        "example_ja": "元を取ろうと、閉店時間までいた。",
+        "meaning_en": "to get full value for the money you have paid",
+        "meaning_ja": "払った分の元を取る",
+        "explanation_en": "Used when you make full use of something you have paid for.",
+        "explanation_ja": "食べ放題やチケットなど、お金を払ったものを十分に楽しむときに使う。欲張りな人をからかう言い方にもなる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/9829f48f-53dd-4251-91e3-bc38f175ac3c-headword.mp3",
+    "example_audio": "/audio/9829f48f-53dd-4251-91e3-bc38f175ac3c-example.mp3"
+  },
+  {
+    "id": "c1ec67e9-bda6-4828-afc3-34bef2eef62b",
+    "volume": 1,
+    "position": 12,
+    "phrase": "all right then",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "じゃあ、それでいい",
+    "meaning_en": "used to show you accept something, often reluctantly",
+    "explanation_ja": "しぶしぶ受け入れるときや、話をまとめるときの返事。",
+    "explanation_en": "Shows agreement, often reluctant.",
+    "example_en": "All right then, we'll leave at six.",
+    "example_ja": "じゃあ、6時に出発しよう。",
+    "senses": [
+      {
+        "sense_id": "9341271f-a3ba-4593-8a96-0460d6951394",
+        "example_en": "All right then, we'll leave at six.",
+        "example_ja": "じゃあ、6時に出発しよう。",
+        "meaning_en": "used to show you accept something, often reluctantly",
+        "meaning_ja": "じゃあ、それでいい",
+        "explanation_en": "Shows agreement, often reluctant.",
+        "explanation_ja": "しぶしぶ受け入れるときや、話をまとめるときの返事。"
+      }
+    ],
+    "us_equivalent": null,
     "headword_audio": null,
     "example_audio": null
+  },
+  {
+    "id": "916c75d7-8ab4-41c7-89e7-48b4ee1608da",
+    "volume": 1,
+    "position": 13,
+    "phrase": "good lord",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "まあ",
+    "meaning_en": "used to express surprise or shock",
+    "explanation_ja": "驚きや慌てた気持ちを表す感嘆の言葉。Oh my God より穏やか。Good heavens も近い。時計を見て驚いたときなどに使う。",
+    "explanation_en": "An exclamation of surprise, milder than Oh my God.",
+    "example_en": "Good Lord, is that the time?",
+    "example_ja": "まあ、もうこんな時間？",
+    "senses": [
+      {
+        "sense_id": "da3466ba-111d-425f-8ac0-ee1908e63861",
+        "example_en": "Good Lord, is that the time?",
+        "example_ja": "まあ、もうこんな時間？",
+        "meaning_en": "used to express surprise or shock",
+        "meaning_ja": "まあ",
+        "explanation_en": "An exclamation of surprise, milder than Oh my God.",
+        "explanation_ja": "驚きや慌てた気持ちを表す感嘆の言葉。Oh my God より穏やか。Good heavens も近い。時計を見て驚いたときなどに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/916c75d7-8ab4-41c7-89e7-48b4ee1608da-headword.mp3",
+    "example_audio": "/audio/916c75d7-8ab4-41c7-89e7-48b4ee1608da-example.mp3"
+  },
+  {
+    "id": "530c42e9-dee8-4345-9329-9d39485053db",
+    "volume": 1,
+    "position": 14,
+    "phrase": "don't be silly",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "ばかなこと言わないで",
+    "meaning_en": "used to tell someone that what they have said is unreasonable or unnecessary",
+    "explanation_ja": "相手の提案や心配を軽く退ける言い方。stupid より柔らかい。相手のおわびやお礼に「気にしないで」「とんでもない」と返すときにも使う。",
+    "explanation_en": "A mild way to dismiss an idea or worry, also used to reply to an apology or thanks.",
+    "example_en": "Don't be silly, it's no trouble at all.",
+    "example_ja": "何言ってるの、全然平気だよ。",
+    "senses": [
+      {
+        "sense_id": "47400a4f-4409-4f71-8eca-30ad185c4b71",
+        "example_en": "Don't be silly, it's no trouble at all.",
+        "example_ja": "何言ってるの、全然平気だよ。",
+        "meaning_en": "used to tell someone that what they have said is unreasonable or unnecessary",
+        "meaning_ja": "ばかなこと言わないで",
+        "explanation_en": "A mild way to dismiss an idea or worry, also used to reply to an apology or thanks.",
+        "explanation_ja": "相手の提案や心配を軽く退ける言い方。stupid より柔らかい。相手のおわびやお礼に「気にしないで」「とんでもない」と返すときにも使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/530c42e9-dee8-4345-9329-9d39485053db-headword.mp3",
+    "example_audio": "/audio/530c42e9-dee8-4345-9329-9d39485053db-example.mp3"
+  },
+  {
+    "id": "c7628e5c-f70a-4f9d-aae5-c286425fc4d3",
+    "volume": 1,
+    "position": 15,
+    "phrase": "now what",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "今度は何？",
+    "meaning_en": "used to ask what has happened or what to do next, often with annoyance",
+    "explanation_ja": "次々に問題が起きていら立ったときや、次にどうするか困ったときに使う。",
+    "explanation_en": "Expresses annoyance or uncertainty about what comes next.",
+    "example_en": "The car won't start, so now what?",
+    "example_ja": "車が動かない。さて、どうする？",
+    "senses": [
+      {
+        "sense_id": "fedd85fa-bbdc-4a02-9312-4e926f0adf5e",
+        "example_en": "The car won't start, so now what?",
+        "example_ja": "車が動かない。さて、どうする？",
+        "meaning_en": "used to ask what has happened or what to do next, often with annoyance",
+        "meaning_ja": "今度は何？",
+        "explanation_en": "Expresses annoyance or uncertainty about what comes next.",
+        "explanation_ja": "次々に問題が起きていら立ったときや、次にどうするか困ったときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/c7628e5c-f70a-4f9d-aae5-c286425fc4d3-headword.mp3",
+    "example_audio": "/audio/c7628e5c-f70a-4f9d-aae5-c286425fc4d3-example.mp3"
+  },
+  {
+    "id": "3fb6650d-eb8b-407f-a6e9-0c67f6596b17",
+    "volume": 1,
+    "position": 16,
+    "phrase": "on holiday",
+    "type": "collocation",
+    "register": "neutral",
+    "locale": "en-GB",
+    "meaning_ja": "休暇中で",
+    "meaning_en": "taking a break from work or school, often travelling",
+    "explanation_ja": "イギリスでは holiday が仕事や学校を休んで出かける休暇を指す。アメリカでは on vacation が普通。",
+    "explanation_en": "British English; American English usually says on vacation.",
+    "example_en": "She's on holiday until next Monday.",
+    "example_ja": "彼女は来週の月曜まで休暇中です。",
+    "senses": [
+      {
+        "sense_id": "9b8947eb-4de0-4a7e-b4df-5939c70092ca",
+        "example_en": "She's on holiday until next Monday.",
+        "example_ja": "彼女は来週の月曜まで休暇中です。",
+        "meaning_en": "taking a break from work or school, often travelling",
+        "meaning_ja": "休暇中で",
+        "explanation_en": "British English; American English usually says on vacation.",
+        "explanation_ja": "イギリスでは holiday が仕事や学校を休んで出かける休暇を指す。アメリカでは on vacation が普通。"
+      }
+    ],
+    "us_equivalent": "on vacation",
+    "headword_audio": "/audio/3fb6650d-eb8b-407f-a6e9-0c67f6596b17-headword.mp3",
+    "example_audio": "/audio/3fb6650d-eb8b-407f-a6e9-0c67f6596b17-example.mp3"
+  },
+  {
+    "id": "77e1d6d7-fb62-4bf6-9703-7123171d5eb3",
+    "volume": 1,
+    "position": 17,
+    "phrase": "funny business",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "妙なまね",
+    "meaning_en": "behaviour that is dishonest or not acceptable",
+    "explanation_ja": "悪ふざけや不正、ごまかしを指す。No funny business. で「変なまねはするな」と釘を刺す形でよく使う。",
+    "explanation_en": "Often used in the warning No funny business.",
+    "example_en": "You can borrow my car, but no funny business.",
+    "example_ja": "車は貸すけど、変なことはしないでね。",
+    "senses": [
+      {
+        "sense_id": "9ce38497-1857-4382-bf00-d5ba26c87168",
+        "example_en": "You can borrow my car, but no funny business.",
+        "example_ja": "車は貸すけど、変なことはしないでね。",
+        "meaning_en": "behaviour that is dishonest or not acceptable",
+        "meaning_ja": "妙なまね",
+        "explanation_en": "Often used in the warning No funny business.",
+        "explanation_ja": "悪ふざけや不正、ごまかしを指す。No funny business. で「変なまねはするな」と釘を刺す形でよく使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/77e1d6d7-fb62-4bf6-9703-7123171d5eb3-headword.mp3",
+    "example_audio": "/audio/77e1d6d7-fb62-4bf6-9703-7123171d5eb3-example.mp3"
+  },
+  {
+    "id": "c192df4e-52c9-41cf-8821-a37423dc730a",
+    "volume": 1,
+    "position": 18,
+    "phrase": "I'm warning you",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "言っておくぞ",
+    "meaning_en": "used to warn someone that you will punish them if they do something",
+    "explanation_ja": "相手に「やったらただじゃおかない」と念を押す決まり文句。",
+    "explanation_en": "Used as a threat or firm warning.",
+    "example_en": "I'm warning you, don't touch my laptop.",
+    "example_ja": "言っておくけど、私のパソコンに触らないで。",
+    "senses": [
+      {
+        "sense_id": "7505b14d-b7ad-48d6-b9b0-513e607a34f0",
+        "example_en": "I'm warning you, don't touch my laptop.",
+        "example_ja": "言っておくけど、私のパソコンに触らないで。",
+        "meaning_en": "used to warn someone that you will punish them if they do something",
+        "meaning_ja": "言っておくぞ",
+        "explanation_en": "Used as a threat or firm warning.",
+        "explanation_ja": "相手に「やったらただじゃおかない」と念を押す決まり文句。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/c192df4e-52c9-41cf-8821-a37423dc730a-headword.mp3",
+    "example_audio": "/audio/c192df4e-52c9-41cf-8821-a37423dc730a-example.mp3"
+  },
+  {
+    "id": "6d82c66d-466d-4eda-9b38-9648071a46cc",
+    "volume": 1,
+    "position": 19,
+    "phrase": "out of the way",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "どいて",
+    "meaning_en": "used to tell someone to move because they are blocking you",
+    "explanation_ja": "通り道をふさいでいる人を押しのけるときの、ぶっきらぼうな言い方。",
+    "explanation_en": "A rude way of telling someone to move.",
+    "example_en": "Out of the way, I'm carrying something heavy!",
+    "example_ja": "どいて、重いものを運んでるの！",
+    "senses": [
+      {
+        "sense_id": "67d0f351-9db3-466a-b020-546a38d1c559",
+        "example_en": "Out of the way, I'm carrying something heavy!",
+        "example_ja": "どいて、重いものを運んでるの！",
+        "meaning_en": "used to tell someone to move because they are blocking you",
+        "meaning_ja": "どいて",
+        "explanation_en": "A rude way of telling someone to move.",
+        "explanation_ja": "通り道をふさいでいる人を押しのけるときの、ぶっきらぼうな言い方。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/6d82c66d-466d-4eda-9b38-9648071a46cc-headword.mp3",
+    "example_audio": "/audio/6d82c66d-466d-4eda-9b38-9648071a46cc-example.mp3"
+  },
+  {
+    "id": "2aae9136-8165-45e6-89a9-4c15993b37bb",
+    "volume": 1,
+    "position": 20,
+    "phrase": "stamp something out",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜を根絶する",
+    "meaning_en": "to get rid of something bad or unpleasant",
+    "explanation_ja": "火を踏み消すイメージから。犯罪や差別、いじめなど社会からなくしたいものに使う。",
+    "explanation_en": "Often used of crime, discrimination or bullying.",
+    "example_en": "The school is working hard to stamp out bullying.",
+    "example_ja": "学校はいじめの根絶に力を入れている。",
+    "senses": [
+      {
+        "sense_id": "e6d5d76b-0835-4025-97d9-8149e50d8510",
+        "example_en": "The school is working hard to stamp out bullying.",
+        "example_ja": "学校はいじめの根絶に力を入れている。",
+        "meaning_en": "to get rid of something bad or unpleasant",
+        "meaning_ja": "〜を根絶する",
+        "explanation_en": "Often used of crime, discrimination or bullying.",
+        "explanation_ja": "火を踏み消すイメージから。犯罪や差別、いじめなど社会からなくしたいものに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/2aae9136-8165-45e6-89a9-4c15993b37bb-headword.mp3",
+    "example_audio": "/audio/2aae9136-8165-45e6-89a9-4c15993b37bb-example.mp3"
+  },
+  {
+    "id": "c7fc8154-8c02-4fa5-a820-76e0e86d6d23",
+    "volume": 1,
+    "position": 21,
+    "phrase": "I'm not having something",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜は許さない",
+    "meaning_en": "I won't allow or accept something",
+    "explanation_ja": "have が「受け入れる」の意味になり、強くはねつける言い方です。I'm not having it. はイギリスの口語の定番です。",
+    "explanation_en": "Here \"have\" means \"accept or tolerate\". A firm, very British way of refusing to put up with something; \"I'm not having it\" is a common colloquial phrase.",
+    "example_en": "I'm not having that kind of language in this house.",
+    "example_ja": "この家でそんな言葉づかいは許しません。",
+    "senses": [
+      {
+        "sense_id": "e17cb2f9-737f-4c26-9867-f3f80e230688",
+        "example_en": "I'm not having that kind of language in this house.",
+        "example_ja": "この家でそんな言葉づかいは許しません。",
+        "meaning_en": "I won't allow or accept something",
+        "meaning_ja": "〜は許さない",
+        "explanation_en": "Here \"have\" means \"accept or tolerate\". A firm, very British way of refusing to put up with something; \"I'm not having it\" is a common colloquial phrase.",
+        "explanation_ja": "have が「受け入れる」の意味になり、強くはねつける言い方です。I'm not having it. はイギリスの口語の定番です。"
+      }
+    ],
+    "us_equivalent": "I won't put up with ~",
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "7a1d372d-f16f-4bbd-b5e6-b310ad7fc12e",
+    "volume": 1,
+    "position": 22,
+    "phrase": "on earth",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "いったい",
+    "meaning_en": "used after question words to show surprise or annoyance",
+    "explanation_ja": "who や what などの疑問詞のあとに置いて、驚きやいら立ちを強める。乱暴な言葉を使わずに済む。",
+    "explanation_en": "Placed after who, what, why, etc. for emphasis.",
+    "example_en": "What on earth is that noise?",
+    "example_ja": "いったい何の音？",
+    "senses": [
+      {
+        "sense_id": "34dd1a02-30c1-4814-8ddc-848e0888f465",
+        "example_en": "What on earth is that noise?",
+        "example_ja": "いったい何の音？",
+        "meaning_en": "used after question words to show surprise or annoyance",
+        "meaning_ja": "いったい",
+        "explanation_en": "Placed after who, what, why, etc. for emphasis.",
+        "explanation_ja": "who や what などの疑問詞のあとに置いて、驚きやいら立ちを強める。乱暴な言葉を使わずに済む。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "ce6391c0-118b-4135-828d-555a302036b1",
+    "volume": 1,
+    "position": 23,
+    "phrase": "that does it",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "もう我慢の限界だ",
+    "meaning_en": "used to say that you will not tolerate something any longer",
+    "explanation_ja": "我慢の限界を超えたと宣言する決まり文句。このあとに思い切った決断が続くことが多い。",
+    "explanation_en": "Often followed by a decision to do something.",
+    "example_en": "That does it, I'm calling a plumber.",
+    "example_ja": "もう無理。配管工を呼ぶよ。",
+    "senses": [
+      {
+        "sense_id": "b48dc367-55b5-47c1-8b37-eb1528bde96a",
+        "example_en": "That does it, I'm calling a plumber.",
+        "example_ja": "もう無理。配管工を呼ぶよ。",
+        "meaning_en": "used to say that you will not tolerate something any longer",
+        "meaning_ja": "もう我慢の限界だ",
+        "explanation_en": "Often followed by a decision to do something.",
+        "explanation_ja": "我慢の限界を超えたと宣言する決まり文句。このあとに思い切った決断が続くことが多い。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/ce6391c0-118b-4135-828d-555a302036b1-headword.mp3",
+    "example_audio": "/audio/ce6391c0-118b-4135-828d-555a302036b1-example.mp3"
+  },
+  {
+    "id": "19121759-86d0-4181-af6e-6c91887cd0f2",
+    "volume": 1,
+    "position": 24,
+    "phrase": "shake someone off",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜を振り切る",
+    "meaning_en": "to escape from someone who is following you",
+    "explanation_ja": "追ってくる人を振り切る。風邪や悪い習慣を振り払う意味でも使う。",
+    "explanation_en": "Also used for getting rid of an illness or habit.",
+    "example_en": "The thief managed to shake off the police.",
+    "example_ja": "泥棒はなんとか警察を振り切った。",
+    "senses": [
+      {
+        "sense_id": "82749bbe-584f-4b7d-9f0c-a3bc0f9d8cbf",
+        "example_en": "The thief managed to shake off the police.",
+        "example_ja": "泥棒はなんとか警察を振り切った。",
+        "meaning_en": "to escape from someone who is following you",
+        "meaning_ja": "〜を振り切る",
+        "explanation_en": "Also used for getting rid of an illness or habit.",
+        "explanation_ja": "追ってくる人を振り切る。風邪や悪い習慣を振り払う意味でも使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/19121759-86d0-4181-af6e-6c91887cd0f2-headword.mp3",
+    "example_audio": "/audio/19121759-86d0-4181-af6e-6c91887cd0f2-example.mp3"
+  },
+  {
+    "id": "86ed87b0-c644-4586-867b-d794c1227ade",
+    "volume": 1,
+    "position": 25,
+    "phrase": "go mad",
+    "type": "collocation",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "おかしくなる",
+    "meaning_en": "to become mentally ill or behave in a crazy way",
+    "explanation_ja": "イギリスでは mad が「頭がおかしい」の意味でよく使われる。アメリカでは go crazy が普通で、mad は「怒っている」の意味が多い。",
+    "explanation_en": "American English more often says go crazy.",
+    "example_en": "I'll go mad if I have to wait another hour.",
+    "example_ja": "あと1時間も待たされたら、頭がおかしくなりそう。",
+    "senses": [
+      {
+        "sense_id": "07ee19c0-96fb-440a-983b-7ec35f6f9361",
+        "example_en": "I'll go mad if I have to wait another hour.",
+        "example_ja": "あと1時間も待たされたら、頭がおかしくなりそう。",
+        "meaning_en": "to become mentally ill or behave in a crazy way",
+        "meaning_ja": "おかしくなる",
+        "explanation_en": "American English more often says go crazy.",
+        "explanation_ja": "イギリスでは mad が「頭がおかしい」の意味でよく使われる。アメリカでは go crazy が普通で、mad は「怒っている」の意味が多い。"
+      }
+    ],
+    "us_equivalent": "go crazy",
+    "headword_audio": "/audio/86ed87b0-c644-4586-867b-d794c1227ade-headword.mp3",
+    "example_audio": "/audio/86ed87b0-c644-4586-867b-d794c1227ade-example.mp3"
+  },
+  {
+    "id": "3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae",
+    "volume": 1,
+    "position": 26,
+    "phrase": "could do with something",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "〜があるとありがたい",
+    "meaning_en": "to need or want something",
+    "explanation_ja": "I want より控えめな言い方。イギリスでとくによく使う。アメリカでは I could use 〜 が普通。",
+    "explanation_en": "A softer way of saying you want or need something; American English often uses could use.",
+    "example_en": "I could do with a cup of tea.",
+    "example_ja": "紅茶が一杯欲しいところだ。",
+    "senses": [
+      {
+        "sense_id": "c507efa4-1789-4b74-a943-0065a971d757",
+        "example_en": "I could do with a cup of tea.",
+        "example_ja": "紅茶が一杯欲しいところだ。",
+        "meaning_en": "to need or want something",
+        "meaning_ja": "〜があるとありがたい",
+        "explanation_en": "A softer way of saying you want or need something; American English often uses could use.",
+        "explanation_ja": "I want より控えめな言い方。イギリスでとくによく使う。アメリカでは I could use 〜 が普通。"
+      }
+    ],
+    "us_equivalent": "could use something",
+    "headword_audio": "/audio/3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae-headword.mp3",
+    "example_audio": "/audio/3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae-example.mp3"
+  },
+  {
+    "id": "81ca5116-f053-42b2-8148-61ab50cbb349",
+    "volume": 1,
+    "position": 27,
+    "phrase": "budge up",
+    "type": "phrasal_verb",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "詰めて座る",
+    "meaning_en": "to move along to make room for someone to sit",
+    "explanation_ja": "イギリスの口語。座っている人に「詰めて」と頼むくだけた言い方で、ベンチやソファ、座席で使う。",
+    "explanation_en": "Used when asking someone to move to make space on a seat.",
+    "example_en": "Can you budge up a bit so I can sit down?",
+    "example_ja": "ちょっと詰めてくれる？私も座りたいから。",
+    "senses": [
+      {
+        "sense_id": "d208e55b-38b7-4aaa-96c7-2227eb078ed5",
+        "example_en": "Can you budge up a bit so I can sit down?",
+        "example_ja": "ちょっと詰めてくれる？私も座りたいから。",
+        "meaning_en": "to move along to make room for someone to sit",
+        "meaning_ja": "詰めて座る",
+        "explanation_en": "Used when asking someone to move to make space on a seat.",
+        "explanation_ja": "イギリスの口語。座っている人に「詰めて」と頼むくだけた言い方で、ベンチやソファ、座席で使う。"
+      }
+    ],
+    "us_equivalent": "scoot over",
+    "headword_audio": "/audio/81ca5116-f053-42b2-8148-61ab50cbb349-headword.mp3",
+    "example_audio": "/audio/81ca5116-f053-42b2-8148-61ab50cbb349-example.mp3"
+  },
+  {
+    "id": "559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d",
+    "volume": 1,
+    "position": 28,
+    "phrase": "wouldn't say no to something",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "〜があるなら喜んで",
+    "meaning_en": "used to say you would like something",
+    "explanation_ja": "「欲しい」とはっきり言わずに、控えめに欲しがる言い方。勧められたものを受けるときにも使う。",
+    "explanation_en": "A polite, indirect way of saying you would like something.",
+    "example_en": "I wouldn't say no to another slice of cake.",
+    "example_ja": "ケーキをもう一切れもらえるなら、喜んで。",
+    "senses": [
+      {
+        "sense_id": "c05457b9-ce3e-419f-b0c0-5e60a5b0bfc5",
+        "example_en": "I wouldn't say no to another slice of cake.",
+        "example_ja": "ケーキをもう一切れもらえるなら、喜んで。",
+        "meaning_en": "used to say you would like something",
+        "meaning_ja": "〜があるなら喜んで",
+        "explanation_en": "A polite, indirect way of saying you would like something.",
+        "explanation_ja": "「欲しい」とはっきり言わずに、控えめに欲しがる言い方。勧められたものを受けるときにも使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d-headword.mp3",
+    "example_audio": "/audio/559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d-example.mp3"
+  },
+  {
+    "id": "7989a402-4f8b-4c04-a69b-5baa2721b838",
+    "volume": 1,
+    "position": 29,
+    "phrase": "breaking and entering",
+    "type": "fixed_expression",
+    "register": "formal",
+    "locale": null,
+    "meaning_ja": "不法侵入",
+    "meaning_en": "the crime of entering a building illegally by force",
+    "explanation_ja": "戸や窓を破って他人の建物に押し入る犯罪を表す法律用語。ニュースでよく使う。",
+    "explanation_en": "A legal term for forcing your way into a building.",
+    "example_en": "The man was arrested for breaking and entering.",
+    "example_ja": "男は住居侵入の疑いで逮捕された。",
+    "senses": [
+      {
+        "sense_id": "ff486ca0-57c1-4b76-989d-65f41e415c33",
+        "example_en": "The man was arrested for breaking and entering.",
+        "example_ja": "男は住居侵入の疑いで逮捕された。",
+        "meaning_en": "the crime of entering a building illegally by force",
+        "meaning_ja": "不法侵入",
+        "explanation_en": "A legal term for forcing your way into a building.",
+        "explanation_ja": "戸や窓を破って他人の建物に押し入る犯罪を表す法律用語。ニュースでよく使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/7989a402-4f8b-4c04-a69b-5baa2721b838-headword.mp3",
+    "example_audio": "/audio/7989a402-4f8b-4c04-a69b-5baa2721b838-example.mp3"
+  },
+  {
+    "id": "b69edcd4-33f2-4f00-ab22-b2e730735dda",
+    "volume": 1,
+    "position": 30,
+    "phrase": "do you mean to tell me",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "まさか〜だと言うのか",
+    "meaning_en": "used to express surprise or anger at what someone says",
+    "explanation_ja": "ふつうの質問ではなく「信じられない」という気持ちをこめて問いただす。あきれたときや相手を責めるときに使う。",
+    "explanation_en": "Expresses disbelief or annoyance.",
+    "example_en": "Do you mean to tell me you've never seen the sea?",
+    "example_ja": "まさか、海を見たことがないって言うの？",
+    "senses": [
+      {
+        "sense_id": "b00c4d05-c240-4c20-b459-2c6446ab916f",
+        "example_en": "Do you mean to tell me you've never seen the sea?",
+        "example_ja": "まさか、海を見たことがないって言うの？",
+        "meaning_en": "used to express surprise or anger at what someone says",
+        "meaning_ja": "まさか〜だと言うのか",
+        "explanation_en": "Expresses disbelief or annoyance.",
+        "explanation_ja": "ふつうの質問ではなく「信じられない」という気持ちをこめて問いただす。あきれたときや相手を責めるときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "d104a34d-bd57-4c66-95e9-0abf8a497da8",
+    "volume": 1,
+    "position": 31,
+    "phrase": "and stuff",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "〜とか",
+    "meaning_en": "and other similar things",
+    "explanation_ja": "文の最後に付けて内容をぼかす言い方。and things も同じように使う。",
+    "explanation_en": "Added at the end of a list to mean and similar things.",
+    "example_en": "We just talked about work and stuff.",
+    "example_ja": "仕事のこととかを話しただけだよ。",
+    "senses": [
+      {
+        "sense_id": "560e469d-8662-465b-a468-a792b3550a2f",
+        "example_en": "We just talked about work and stuff.",
+        "example_ja": "仕事のこととかを話しただけだよ。",
+        "meaning_en": "and other similar things",
+        "meaning_ja": "〜とか",
+        "explanation_en": "Added at the end of a list to mean and similar things.",
+        "explanation_ja": "文の最後に付けて内容をぼかす言い方。and things も同じように使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/d104a34d-bd57-4c66-95e9-0abf8a497da8-headword.mp3",
+    "example_audio": "/audio/d104a34d-bd57-4c66-95e9-0abf8a497da8-example.mp3"
+  },
+  {
+    "id": "27804114-2a18-4e3a-9944-60e7c34893ea",
+    "volume": 1,
+    "position": 32,
+    "phrase": "keep something from someone",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "（人に）〜を隠す",
+    "meaning_en": "to not tell someone about something",
+    "explanation_ja": "秘密や悪い知らせを、相手に知らせずにおくときに使う。",
+    "explanation_en": "To avoid telling someone something.",
+    "example_en": "She kept the news from her parents for weeks.",
+    "example_ja": "彼女はその知らせを何週間も両親に隠していた。",
+    "senses": [
+      {
+        "sense_id": "4584d487-7a07-459e-b7f1-493bc5c40b85",
+        "example_en": "She kept the news from her parents for weeks.",
+        "example_ja": "彼女はその知らせを何週間も両親に隠していた。",
+        "meaning_en": "to not tell someone about something",
+        "meaning_ja": "（人に）〜を隠す",
+        "explanation_en": "To avoid telling someone something.",
+        "explanation_ja": "秘密や悪い知らせを、相手に知らせずにおくときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "8449ef36-f172-4685-a190-a0f72a4a452f",
+    "volume": 1,
+    "position": 33,
+    "phrase": "go boil your head",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "あっち行け",
+    "meaning_en": "used to tell someone rudely to go away",
+    "explanation_ja": "イギリスの口語。直訳は「頭でもゆでてこい」で、うるさい相手を追い払う失礼な言い方だが、ユーモラスな響きもある。go and boil your head とも言う。無理な頼みをはねつけるときに使う。",
+    "explanation_en": "A rude but humorous way of telling someone to go away; also go and boil your head.",
+    "example_en": "If he asks for money again, tell him to go boil his head.",
+    "example_ja": "また金を貸せって言ってきたら、冗談じゃないって言ってやって。",
+    "senses": [
+      {
+        "sense_id": "b9f65928-485f-47c1-b33f-94ba1d79f06f",
+        "example_en": "If he asks for money again, tell him to go boil his head.",
+        "example_ja": "また金を貸せって言ってきたら、冗談じゃないって言ってやって。",
+        "meaning_en": "used to tell someone rudely to go away",
+        "meaning_ja": "あっち行け",
+        "explanation_en": "A rude but humorous way of telling someone to go away; also go and boil your head.",
+        "explanation_ja": "イギリスの口語。直訳は「頭でもゆでてこい」で、うるさい相手を追い払う失礼な言い方だが、ユーモラスな響きもある。go and boil your head とも言う。無理な頼みをはねつけるときに使う。"
+      }
+    ],
+    "us_equivalent": "get lost",
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "3c07033a-1ced-4388-8c54-43b2fcb5f15d",
+    "volume": 1,
+    "position": 34,
+    "phrase": "put a stop to something",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜をやめさせる",
+    "meaning_en": "to make something end",
+    "explanation_ja": "続いている好ましくないことを止めさせるときに使う。",
+    "explanation_en": "To make something bad stop happening.",
+    "example_en": "The new manager put a stop to long lunch breaks.",
+    "example_ja": "新しい部長は長い昼休みをやめさせた。",
+    "senses": [
+      {
+        "sense_id": "c1286934-a150-4757-acf1-d48b2a750820",
+        "example_en": "The new manager put a stop to long lunch breaks.",
+        "example_ja": "新しい部長は長い昼休みをやめさせた。",
+        "meaning_en": "to make something end",
+        "meaning_ja": "〜をやめさせる",
+        "explanation_en": "To make something bad stop happening.",
+        "explanation_ja": "続いている好ましくないことを止めさせるときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/3c07033a-1ced-4388-8c54-43b2fcb5f15d-headword.mp3",
+    "example_audio": "/audio/3c07033a-1ced-4388-8c54-43b2fcb5f15d-example.mp3"
+  },
+  {
+    "id": "62b4f40b-ed64-4dca-a1cd-ddd3103b4b01",
+    "volume": 1,
+    "position": 35,
+    "phrase": "where was I",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "どこまで話したっけ",
+    "meaning_en": "used when you return to what you were saying after an interruption",
+    "explanation_ja": "電話や来客で話が中断したあと、続きに戻るときに使う決まり文句。",
+    "explanation_en": "Used to get back to what you were saying.",
+    "example_en": "Now, where was I?",
+    "example_ja": "さて、どこまで話したっけ？",
+    "senses": [
+      {
+        "sense_id": "a05e9f36-68bc-48d1-8c9b-d8091a7f9ef2",
+        "example_en": "Now, where was I?",
+        "example_ja": "さて、どこまで話したっけ？",
+        "meaning_en": "used when you return to what you were saying after an interruption",
+        "meaning_ja": "どこまで話したっけ",
+        "explanation_en": "Used to get back to what you were saying.",
+        "explanation_ja": "電話や来客で話が中断したあと、続きに戻るときに使う決まり文句。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "6dc18e32-4479-4089-a67c-6e7ac3684e77",
+    "volume": 1,
+    "position": 36,
+    "phrase": "that reminds me",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "それで思い出した",
+    "meaning_en": "used when something said makes you remember something",
+    "explanation_ja": "相手の話をきっかけに何かを思い出したときに使う。このあとに思い出した用事が続く。",
+    "explanation_en": "Used to introduce something you have just remembered.",
+    "example_en": "That reminds me, I need to call my mum.",
+    "example_ja": "それで思い出した。母に電話しなきゃ。",
+    "senses": [
+      {
+        "sense_id": "64f55a9b-8d0e-425f-8609-5d0b6f5740ec",
+        "example_en": "That reminds me, I need to call my mum.",
+        "example_ja": "それで思い出した。母に電話しなきゃ。",
+        "meaning_en": "used when something said makes you remember something",
+        "meaning_ja": "それで思い出した",
+        "explanation_en": "Used to introduce something you have just remembered.",
+        "explanation_ja": "相手の話をきっかけに何かを思い出したときに使う。このあとに思い出した用事が続く。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/6dc18e32-4479-4089-a67c-6e7ac3684e77-headword.mp3",
+    "example_audio": "/audio/6dc18e32-4479-4089-a67c-6e7ac3684e77-example.mp3"
+  },
+  {
+    "id": "f44e5cd4-523c-4cc9-b7fa-6bf6d1441bda",
+    "volume": 1,
+    "position": 37,
+    "phrase": "if I can help it",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "できることなら（〜したくない）",
+    "meaning_en": "if I can avoid it",
+    "explanation_ja": "help が「避ける」の意味になる。否定の文と組み合わせて使う。",
+    "explanation_en": "Used with a negative to say you will avoid something if possible.",
+    "example_en": "I'm not driving in the snow if I can help it.",
+    "example_ja": "できることなら、雪の中は運転したくない。",
+    "senses": [
+      {
+        "sense_id": "5768d3b5-2a6b-4052-86e8-e593918a704c",
+        "example_en": "I'm not driving in the snow if I can help it.",
+        "example_ja": "できることなら、雪の中は運転したくない。",
+        "meaning_en": "if I can avoid it",
+        "meaning_ja": "できることなら（〜したくない）",
+        "explanation_en": "Used with a negative to say you will avoid something if possible.",
+        "explanation_ja": "help が「避ける」の意味になる。否定の文と組み合わせて使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "411b0feb-aaf6-434f-91f3-0bbeef886a26",
+    "volume": 1,
+    "position": 38,
+    "phrase": "come to a sticky end",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "ろくな目にあわない",
+    "meaning_en": "to die or end in an unpleasant way",
+    "explanation_ja": "イギリスの口語。sticky は「ひどい」の意味で、無茶をする人の末路を予言するように使う。冗談めかして言うことも多い。",
+    "explanation_en": "Often used about someone whose behaviour will lead to trouble.",
+    "example_en": "If he keeps driving like that, he'll come to a sticky end.",
+    "example_ja": "あんな運転を続けていたら、ろくなことにならないよ。",
+    "senses": [
+      {
+        "sense_id": "5e4b7e27-9e1d-43eb-a5ac-d7628ee772de",
+        "example_en": "If he keeps driving like that, he'll come to a sticky end.",
+        "example_ja": "あんな運転を続けていたら、ろくなことにならないよ。",
+        "meaning_en": "to die or end in an unpleasant way",
+        "meaning_ja": "ろくな目にあわない",
+        "explanation_en": "Often used about someone whose behaviour will lead to trouble.",
+        "explanation_ja": "イギリスの口語。sticky は「ひどい」の意味で、無茶をする人の末路を予言するように使う。冗談めかして言うことも多い。"
+      }
+    ],
+    "us_equivalent": "come to a bad end",
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "c6a332f3-059d-4406-9b0f-26fddabce0d1",
+    "volume": 1,
+    "position": 39,
+    "phrase": "get mixed up with someone",
+    "type": "phrasal_verb",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "〜と関わり合う",
+    "meaning_en": "to become involved with someone bad",
+    "explanation_ja": "よくない人や物事と関わり合いになるときに使い、悪い結果を暗示する。",
+    "explanation_en": "Suggests involvement with bad people or activities.",
+    "example_en": "He got mixed up with the wrong crowd at university.",
+    "example_ja": "彼は大学でよくない仲間とつるむようになった。",
+    "senses": [
+      {
+        "sense_id": "6a83a6fb-bb1f-4fff-b8af-f034f3695830",
+        "example_en": "He got mixed up with the wrong crowd at university.",
+        "example_ja": "彼は大学でよくない仲間とつるむようになった。",
+        "meaning_en": "to become involved with someone bad",
+        "meaning_ja": "〜と関わり合う",
+        "explanation_en": "Suggests involvement with bad people or activities.",
+        "explanation_ja": "よくない人や物事と関わり合いになるときに使い、悪い結果を暗示する。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/c6a332f3-059d-4406-9b0f-26fddabce0d1-headword.mp3",
+    "example_audio": "/audio/c6a332f3-059d-4406-9b0f-26fddabce0d1-example.mp3"
+  },
+  {
+    "id": "13461e30-40f3-4faa-9029-af5e785f5b36",
+    "volume": 1,
+    "position": 40,
+    "phrase": "be better off without someone",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜がいないほうがいい",
+    "meaning_en": "to be happier or more successful without someone",
+    "explanation_ja": "失恋した友人を励ます You're better off without him. が定番。",
+    "explanation_en": "Often used to comfort someone after a break-up.",
+    "example_en": "You're better off without him.",
+    "example_ja": "あんな人とは別れて正解だよ。",
+    "senses": [
+      {
+        "sense_id": "382aa7ee-9811-4e94-8e7e-3d5232f30fd9",
+        "example_en": "You're better off without him.",
+        "example_ja": "あんな人とは別れて正解だよ。",
+        "meaning_en": "to be happier or more successful without someone",
+        "meaning_ja": "〜がいないほうがいい",
+        "explanation_en": "Often used to comfort someone after a break-up.",
+        "explanation_ja": "失恋した友人を励ます You're better off without him. が定番。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/13461e30-40f3-4faa-9029-af5e785f5b36-headword.mp3",
+    "example_audio": "/audio/13461e30-40f3-4faa-9029-af5e785f5b36-example.mp3"
+  },
+  {
+    "id": "1cdaf17c-6861-4615-9911-5cc7590ecca3",
+    "volume": 1,
+    "position": 41,
+    "phrase": "listen here",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "いいか、よく聞け",
+    "meaning_en": "used to get someone's attention before telling them something firmly",
+    "explanation_ja": "叱ったり強く言い聞かせたりする前に付ける。怒りやいら立ちがこもる。",
+    "explanation_en": "Used angrily or firmly before an instruction.",
+    "example_en": "Now listen here, I'm not lending you any more money.",
+    "example_ja": "いいか、もうこれ以上お金は貸さないからね。",
+    "senses": [
+      {
+        "sense_id": "08ce5371-203b-4ebf-93e4-d42621eb5db9",
+        "example_en": "Now listen here, I'm not lending you any more money.",
+        "example_ja": "いいか、もうこれ以上お金は貸さないからね。",
+        "meaning_en": "used to get someone's attention before telling them something firmly",
+        "meaning_ja": "いいか、よく聞け",
+        "explanation_en": "Used angrily or firmly before an instruction.",
+        "explanation_ja": "叱ったり強く言い聞かせたりする前に付ける。怒りやいら立ちがこもる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/1cdaf17c-6861-4615-9911-5cc7590ecca3-headword.mp3",
+    "example_audio": "/audio/1cdaf17c-6861-4615-9911-5cc7590ecca3-example.mp3"
+  },
+  {
+    "id": "4aebbcfa-6322-4def-9932-228b67208447",
+    "volume": 1,
+    "position": 42,
+    "phrase": "a load of old tosh",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "でたらめばかり",
+    "meaning_en": "complete nonsense",
+    "explanation_ja": "イギリスの口語。tosh は「たわごと」で、相手の話を全否定する言い方。old は意味を強めるだけ。a load of rubbish も同じ。",
+    "explanation_en": "Means complete nonsense; old adds emphasis.",
+    "example_en": "That article is a load of old tosh.",
+    "example_ja": "あの記事はでたらめばかりだ。",
+    "senses": [
+      {
+        "sense_id": "4852c2d7-7fdb-4178-9398-3e3ca4e2fdb4",
+        "example_en": "That article is a load of old tosh.",
+        "example_ja": "あの記事はでたらめばかりだ。",
+        "meaning_en": "complete nonsense",
+        "meaning_ja": "でたらめばかり",
+        "explanation_en": "Means complete nonsense; old adds emphasis.",
+        "explanation_ja": "イギリスの口語。tosh は「たわごと」で、相手の話を全否定する言い方。old は意味を強めるだけ。a load of rubbish も同じ。"
+      }
+    ],
+    "us_equivalent": "a load of nonsense",
+    "headword_audio": "/audio/4aebbcfa-6322-4def-9932-228b67208447-headword.mp3",
+    "example_audio": "/audio/4aebbcfa-6322-4def-9932-228b67208447-example.mp3"
+  },
+  {
+    "id": "bcd8e361-acdb-40a3-8e83-fb8a4db3c87e",
+    "volume": 1,
+    "position": 43,
+    "phrase": "there's no denying something",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜は否定できない",
+    "meaning_en": "it is certainly true that",
+    "explanation_ja": "認めたくないことを確かだと認めるときにも使う。no denying it と短くも言う。",
+    "explanation_en": "Used to say something is clearly true.",
+    "example_en": "There's no denying she's talented.",
+    "example_ja": "彼女に才能があるのは否定できない。",
+    "senses": [
+      {
+        "sense_id": "4da249fd-fbb5-4187-8942-ec39459b60b1",
+        "example_en": "There's no denying she's talented.",
+        "example_ja": "彼女に才能があるのは否定できない。",
+        "meaning_en": "it is certainly true that",
+        "meaning_ja": "〜は否定できない",
+        "explanation_en": "Used to say something is clearly true.",
+        "explanation_ja": "認めたくないことを確かだと認めるときにも使う。no denying it と短くも言う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "133de761-9dcd-42c0-8411-1e6793b72eb4",
+    "volume": 1,
+    "position": 44,
+    "phrase": "carry on",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": "en-GB",
+    "meaning_ja": "続ける",
+    "meaning_en": "to continue",
+    "explanation_ja": "とくにイギリスでよく使う。continue と同じ意味で、Carry on. だけで「どうぞ続けて」。話に割り込んだあとで、相手に続きを促すときにも使う。",
+    "explanation_en": "A common spoken way of saying continue.",
+    "example_en": "Please carry on with your story.",
+    "example_ja": "どうぞ話を続けてください。",
+    "senses": [
+      {
+        "sense_id": "ece07603-08e4-4263-b44a-d88e2f1cbab5",
+        "example_en": "Please carry on with your story.",
+        "example_ja": "どうぞ話を続けてください。",
+        "meaning_en": "to continue",
+        "meaning_ja": "続ける",
+        "explanation_en": "A common spoken way of saying continue.",
+        "explanation_ja": "とくにイギリスでよく使う。continue と同じ意味で、Carry on. だけで「どうぞ続けて」。話に割り込んだあとで、相手に続きを促すときにも使う。"
+      }
+    ],
+    "us_equivalent": "keep going",
+    "headword_audio": "/audio/133de761-9dcd-42c0-8411-1e6793b72eb4-headword.mp3",
+    "example_audio": "/audio/133de761-9dcd-42c0-8411-1e6793b72eb4-example.mp3"
+  },
+  {
+    "id": "3f116ecf-008c-4830-b721-11043d67e4b2",
+    "volume": 1,
+    "position": 45,
+    "phrase": "count on something",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜を予期する",
+    "meaning_en": "to expect something to happen",
+    "explanation_ja": "「頼りにする」のほか「予期する」の意味でも使う。hadn't counted on 〜 で「〜は計算外だった」。",
+    "explanation_en": "Often in the negative: hadn't counted on.",
+    "example_en": "We hadn't counted on so much traffic.",
+    "example_ja": "こんなに道が混むとは思っていなかった。",
+    "senses": [
+      {
+        "sense_id": "549ede86-5b02-404c-9261-30121e6cda71",
+        "example_en": "We hadn't counted on so much traffic.",
+        "example_ja": "こんなに道が混むとは思っていなかった。",
+        "meaning_en": "to expect something to happen",
+        "meaning_ja": "〜を予期する",
+        "explanation_en": "Often in the negative: hadn't counted on.",
+        "explanation_ja": "「頼りにする」のほか「予期する」の意味でも使う。hadn't counted on 〜 で「〜は計算外だった」。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/3f116ecf-008c-4830-b721-11043d67e4b2-headword.mp3",
+    "example_audio": "/audio/3f116ecf-008c-4830-b721-11043d67e4b2-example.mp3"
+  },
+  {
+    "id": "ad6eb64b-0b12-40eb-9d01-855e8f04255c",
+    "volume": 1,
+    "position": 46,
+    "phrase": "strictly speaking",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "厳密に言えば",
+    "meaning_en": "if you are being completely accurate",
+    "explanation_ja": "文の最初にも最後にも置ける。ルールや事実を少しごまかしたいときにも使う。",
+    "explanation_en": "Used to be precise about something.",
+    "example_en": "Strictly speaking, a tomato is a fruit.",
+    "example_ja": "厳密に言えば、トマトは果物だ。",
+    "senses": [
+      {
+        "sense_id": "2d4e34c4-02ac-4cf4-aa98-a20f43ef4449",
+        "example_en": "Strictly speaking, a tomato is a fruit.",
+        "example_ja": "厳密に言えば、トマトは果物だ。",
+        "meaning_en": "if you are being completely accurate",
+        "meaning_ja": "厳密に言えば",
+        "explanation_en": "Used to be precise about something.",
+        "explanation_ja": "文の最初にも最後にも置ける。ルールや事実を少しごまかしたいときにも使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "62c753d0-1526-41bb-b49e-4a048ac4c731",
+    "volume": 1,
+    "position": 47,
+    "phrase": "and that",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "〜とか",
+    "meaning_en": "and other similar things",
+    "explanation_ja": "イギリスの口語。文の最後に付けて内容をぼかす。アメリカでは and stuff が普通。",
+    "explanation_en": "British informal; American English usually says and stuff.",
+    "example_en": "We need bread and milk and that.",
+    "example_ja": "パンとか牛乳とかを買わなきゃ。",
+    "senses": [
+      {
+        "sense_id": "7a473821-050c-4d1e-b583-2f696627a5a1",
+        "example_en": "We need bread and milk and that.",
+        "example_ja": "パンとか牛乳とかを買わなきゃ。",
+        "meaning_en": "and other similar things",
+        "meaning_ja": "〜とか",
+        "explanation_en": "British informal; American English usually says and stuff.",
+        "explanation_ja": "イギリスの口語。文の最後に付けて内容をぼかす。アメリカでは and stuff が普通。"
+      }
+    ],
+    "us_equivalent": "and stuff",
+    "headword_audio": "/audio/62c753d0-1526-41bb-b49e-4a048ac4c731-headword.mp3",
+    "example_audio": "/audio/62c753d0-1526-41bb-b49e-4a048ac4c731-example.mp3"
+  },
+  {
+    "id": "39b86274-b530-4ed5-8b84-711dd3f79e32",
+    "volume": 1,
+    "position": 48,
+    "phrase": "lose one's temper",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "カッとなる",
+    "meaning_en": "to suddenly become angry",
+    "explanation_ja": "あとで反省して I shouldn't have lost my temper. と言うのが定番。",
+    "explanation_en": "To become angry suddenly.",
+    "example_en": "I'm sorry I lost my temper earlier.",
+    "example_ja": "さっきはカッとなってごめんなさい。",
+    "senses": [
+      {
+        "sense_id": "b20656c4-50f3-4aaa-83f9-c6f304eb3c21",
+        "example_en": "I'm sorry I lost my temper earlier.",
+        "example_ja": "さっきはカッとなってごめんなさい。",
+        "meaning_en": "to suddenly become angry",
+        "meaning_ja": "カッとなる",
+        "explanation_en": "To become angry suddenly.",
+        "explanation_ja": "あとで反省して I shouldn't have lost my temper. と言うのが定番。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/39b86274-b530-4ed5-8b84-711dd3f79e32-headword.mp3",
+    "example_audio": "/audio/39b86274-b530-4ed5-8b84-711dd3f79e32-example.mp3"
+  },
+  {
+    "id": "8b80068f-a1e1-4892-b6a2-ab2d83036f69",
+    "volume": 1,
+    "position": 49,
+    "phrase": "it's getting late",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "もう遅くなってきた",
+    "meaning_en": "used to say that it is time to stop or leave",
+    "explanation_ja": "話を切り上げたいときや、帰りたいときに使う。",
+    "explanation_en": "Often used to end a conversation or suggest leaving.",
+    "example_en": "It's getting late, so I should head home.",
+    "example_ja": "遅くなってきたから、そろそろ帰らないと。",
+    "senses": [
+      {
+        "sense_id": "a63fb3c8-3683-475c-85a6-082ac5139552",
+        "example_en": "It's getting late, so I should head home.",
+        "example_ja": "遅くなってきたから、そろそろ帰らないと。",
+        "meaning_en": "used to say that it is time to stop or leave",
+        "meaning_ja": "もう遅くなってきた",
+        "explanation_en": "Often used to end a conversation or suggest leaving.",
+        "explanation_ja": "話を切り上げたいときや、帰りたいときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/8b80068f-a1e1-4892-b6a2-ab2d83036f69-headword.mp3",
+    "example_audio": "/audio/8b80068f-a1e1-4892-b6a2-ab2d83036f69-example.mp3"
+  },
+  {
+    "id": "1d91f1d3-e11b-4754-bd24-ad447b5e53ef",
+    "volume": 1,
+    "position": 50,
+    "phrase": "be keen to do something",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": "en-GB",
+    "meaning_ja": "〜したくてたまらない",
+    "meaning_en": "to want to do something very much",
+    "explanation_ja": "keen はイギリスでよく使う言葉。アメリカでは be eager to や really want to が普通。",
+    "explanation_en": "Common in British English; American English often says be eager to.",
+    "example_en": "She's keen to start her new job.",
+    "example_ja": "彼女は新しい仕事を始めたくてたまらない。",
+    "senses": [
+      {
+        "sense_id": "afaf9aed-f09b-4030-9111-ed57e6ef8efd",
+        "example_en": "She's keen to start her new job.",
+        "example_ja": "彼女は新しい仕事を始めたくてたまらない。",
+        "meaning_en": "to want to do something very much",
+        "meaning_ja": "〜したくてたまらない",
+        "explanation_en": "Common in British English; American English often says be eager to.",
+        "explanation_ja": "keen はイギリスでよく使う言葉。アメリカでは be eager to や really want to が普通。"
+      }
+    ],
+    "us_equivalent": "be eager to do something",
+    "headword_audio": "/audio/1d91f1d3-e11b-4754-bd24-ad447b5e53ef-headword.mp3",
+    "example_audio": "/audio/1d91f1d3-e11b-4754-bd24-ad447b5e53ef-example.mp3"
+  },
+  {
+    "id": "d4013ee7-f4ea-46c8-8f1a-b9c8b771b537",
+    "volume": 1,
+    "position": 51,
+    "phrase": "as a matter of fact",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "実を言うと",
+    "meaning_en": "used to add a fact the listener may not know",
+    "explanation_ja": "相手が知らない事実を付け加えるときや、思い込みをやんわり訂正するときに使う。",
+    "explanation_en": "Used to add new information or gently correct someone.",
+    "example_en": "As a matter of fact, I've been to that restaurant before.",
+    "example_ja": "実は、そのレストランには前に行ったことがあるんだ。",
+    "senses": [
+      {
+        "sense_id": "e1cd95ac-67c9-4743-b5d4-0bdd522f9a47",
+        "example_en": "As a matter of fact, I've been to that restaurant before.",
+        "example_ja": "実は、そのレストランには前に行ったことがあるんだ。",
+        "meaning_en": "used to add a fact the listener may not know",
+        "meaning_ja": "実を言うと",
+        "explanation_en": "Used to add new information or gently correct someone.",
+        "explanation_ja": "相手が知らない事実を付け加えるときや、思い込みをやんわり訂正するときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/d4013ee7-f4ea-46c8-8f1a-b9c8b771b537-headword.mp3",
+    "example_audio": "/audio/d4013ee7-f4ea-46c8-8f1a-b9c8b771b537-example.mp3"
+  },
+  {
+    "id": "66584b89-7f6b-41be-8674-491cda9653a9",
+    "volume": 1,
+    "position": 52,
+    "phrase": "best be off",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "そろそろ行かなきゃ",
+    "meaning_en": "used to say you need to leave now",
+    "explanation_ja": "I'd best be off を短くした形。イギリスの口語でよく使う。アメリカでは I'd better get going が普通。",
+    "explanation_en": "Short for I'd best be off. Common in British English; American English usually says I'd better get going.",
+    "example_en": "It's getting dark, so I'd best be off.",
+    "example_ja": "暗くなってきたから、そろそろ帰らなきゃ。",
+    "senses": [
+      {
+        "sense_id": "b7b0475a-d519-4d60-9b87-ac58af5e969a",
+        "example_en": "It's getting dark, so I'd best be off.",
+        "example_ja": "暗くなってきたから、そろそろ帰らなきゃ。",
+        "meaning_en": "used to say you need to leave now",
+        "meaning_ja": "そろそろ行かなきゃ",
+        "explanation_en": "Short for I'd best be off. Common in British English; American English usually says I'd better get going.",
+        "explanation_ja": "I'd best be off を短くした形。イギリスの口語でよく使う。アメリカでは I'd better get going が普通。"
+      }
+    ],
+    "us_equivalent": "I'd better get going",
+    "headword_audio": "/audio/66584b89-7f6b-41be-8674-491cda9653a9-headword.mp3",
+    "example_audio": "/audio/66584b89-7f6b-41be-8674-491cda9653a9-example.mp3"
+  },
+  {
+    "id": "f3010900-88a1-4e20-baa2-e8d3c9ff2df0",
+    "volume": 1,
+    "position": 53,
+    "phrase": "seem a shame to do something",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜するのはもったいない",
+    "meaning_en": "used to say it would be a pity to do something",
+    "explanation_ja": "shame は「恥」ではなく「残念なこと」。会話では It が落ちて Seems a shame で始まることも多い。",
+    "explanation_en": "Here shame means a pity. In speech, It is often dropped.",
+    "example_en": "It seems a shame to waste such a sunny day indoors.",
+    "example_ja": "こんなに晴れた日を家の中で過ごすのはもったいない。",
+    "senses": [
+      {
+        "sense_id": "7d3a9bc7-6b82-4594-92a3-b1c8e4b49053",
+        "example_en": "It seems a shame to waste such a sunny day indoors.",
+        "example_ja": "こんなに晴れた日を家の中で過ごすのはもったいない。",
+        "meaning_en": "used to say it would be a pity to do something",
+        "meaning_ja": "〜するのはもったいない",
+        "explanation_en": "Here shame means a pity. In speech, It is often dropped.",
+        "explanation_ja": "shame は「恥」ではなく「残念なこと」。会話では It が落ちて Seems a shame で始まることも多い。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/f3010900-88a1-4e20-baa2-e8d3c9ff2df0-headword.mp3",
+    "example_audio": "/audio/f3010900-88a1-4e20-baa2-e8d3c9ff2df0-example.mp3"
+  },
+  {
+    "id": "cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6",
+    "volume": 1,
+    "position": 54,
+    "phrase": "be best left alone",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "そっとしておくのが一番",
+    "meaning_en": "used to say it is better not to disturb someone or something",
+    "explanation_ja": "人にも物事にも使う。alone の代わりに unsaid などほかの語も入る。",
+    "explanation_en": "Works for people and things. Other words can replace alone, as in best left unsaid.",
+    "example_en": "The cat is best left alone when it's eating.",
+    "example_ja": "猫が食べているときは、そっとしておくのが一番だ。",
+    "senses": [
+      {
+        "sense_id": "c1b0ec9b-260b-48ff-8a43-083312414b97",
+        "example_en": "The cat is best left alone when it's eating.",
+        "example_ja": "猫が食べているときは、そっとしておくのが一番だ。",
+        "meaning_en": "used to say it is better not to disturb someone or something",
+        "meaning_ja": "そっとしておくのが一番",
+        "explanation_en": "Works for people and things. Other words can replace alone, as in best left unsaid.",
+        "explanation_ja": "人にも物事にも使う。alone の代わりに unsaid などほかの語も入る。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6-headword.mp3",
+    "example_audio": "/audio/cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6-example.mp3"
+  },
+  {
+    "id": "b78b2175-163b-45ee-a98d-d461519128fd",
+    "volume": 1,
+    "position": 55,
+    "phrase": "get one's hands on something",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "〜を手に入れる",
+    "meaning_en": "to manage to get something, especially something hard to obtain",
+    "explanation_ja": "なかなか手に入らないものを苦労して入手するニュアンスがある。",
+    "explanation_en": "Suggests that the thing is hard to get.",
+    "example_en": "I finally got my hands on a ticket for the concert.",
+    "example_ja": "やっとコンサートのチケットを手に入れた。",
+    "senses": [
+      {
+        "sense_id": "11162098-3fa9-484d-b129-bc7ad7913e12",
+        "example_en": "I finally got my hands on a ticket for the concert.",
+        "example_ja": "やっとコンサートのチケットを手に入れた。",
+        "meaning_en": "to manage to get something, especially something hard to obtain",
+        "meaning_ja": "〜を手に入れる",
+        "explanation_en": "Suggests that the thing is hard to get.",
+        "explanation_ja": "なかなか手に入らないものを苦労して入手するニュアンスがある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/b78b2175-163b-45ee-a98d-d461519128fd-headword.mp3",
+    "example_audio": "/audio/b78b2175-163b-45ee-a98d-d461519128fd-example.mp3"
+  },
+  {
+    "id": "f17adf26-2764-483d-8ce8-84512c2a014f",
+    "volume": 1,
+    "position": 56,
+    "phrase": "mess something up",
+    "type": "phrasal_verb",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "〜を台無しにする",
+    "meaning_en": "to spoil something or do it badly",
+    "explanation_ja": "計画や部屋、髪型など整っていたものを乱すときに使う。I messed up. だけで「やらかした」。",
+    "explanation_en": "Used for plans, rooms, hair and so on. I messed up means I made a mistake.",
+    "example_en": "I messed up the presentation because I forgot my notes.",
+    "example_ja": "メモを忘れて、プレゼンを台無しにしてしまった。",
+    "senses": [
+      {
+        "sense_id": "b2c94056-875f-42ae-9ce7-78ec4c7e2f03",
+        "example_en": "I messed up the presentation because I forgot my notes.",
+        "example_ja": "メモを忘れて、プレゼンを台無しにしてしまった。",
+        "meaning_en": "to spoil something or do it badly",
+        "meaning_ja": "〜を台無しにする",
+        "explanation_en": "Used for plans, rooms, hair and so on. I messed up means I made a mistake.",
+        "explanation_ja": "計画や部屋、髪型など整っていたものを乱すときに使う。I messed up. だけで「やらかした」。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/f17adf26-2764-483d-8ce8-84512c2a014f-headword.mp3",
+    "example_audio": "/audio/f17adf26-2764-483d-8ce8-84512c2a014f-example.mp3"
+  },
+  {
+    "id": "aa338f23-63a2-4597-ac75-7b2c841b7d16",
+    "volume": 1,
+    "position": 57,
+    "phrase": "speed something up",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜を早める",
+    "meaning_en": "to make something happen or move faster",
+    "explanation_ja": "乗り物だけでなく手続きや作業にも使う。speed things up で「ことを早く進める」。反対は slow something down。",
+    "explanation_en": "Used for vehicles, processes and work. The opposite is slow something down.",
+    "example_en": "Could you speed up the process a little?",
+    "example_ja": "手続きをもう少し早めてもらえますか？",
+    "senses": [
+      {
+        "sense_id": "3f469afd-1048-4c28-b826-27821228eb4f",
+        "example_en": "Could you speed up the process a little?",
+        "example_ja": "手続きをもう少し早めてもらえますか？",
+        "meaning_en": "to make something happen or move faster",
+        "meaning_ja": "〜を早める",
+        "explanation_en": "Used for vehicles, processes and work. The opposite is slow something down.",
+        "explanation_ja": "乗り物だけでなく手続きや作業にも使う。speed things up で「ことを早く進める」。反対は slow something down。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/aa338f23-63a2-4597-ac75-7b2c841b7d16-headword.mp3",
+    "example_audio": "/audio/aa338f23-63a2-4597-ac75-7b2c841b7d16-example.mp3"
+  },
+  {
+    "id": "76183445-1236-4782-b8bd-a2dc3dbca65f",
+    "volume": 1,
+    "position": 58,
+    "phrase": "can't tell you how",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "言葉にできないほど〜",
+    "meaning_en": "used to emphasise how strongly you feel",
+    "explanation_ja": "「教えられない」ではなく、気持ちの強さを強調する言い方。how 以下を省くこともある。",
+    "explanation_en": "Not about secrets; it emphasises strong feelings.",
+    "example_en": "I can't tell you how grateful I am for your help.",
+    "example_ja": "助けてもらって、言葉にできないほど感謝しています。",
+    "senses": [
+      {
+        "sense_id": "49873bb8-7884-4894-87f2-8a4e3fe04b23",
+        "example_en": "I can't tell you how grateful I am for your help.",
+        "example_ja": "助けてもらって、言葉にできないほど感謝しています。",
+        "meaning_en": "used to emphasise how strongly you feel",
+        "meaning_ja": "言葉にできないほど〜",
+        "explanation_en": "Not about secrets; it emphasises strong feelings.",
+        "explanation_ja": "「教えられない」ではなく、気持ちの強さを強調する言い方。how 以下を省くこともある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/76183445-1236-4782-b8bd-a2dc3dbca65f-headword.mp3",
+    "example_audio": "/audio/76183445-1236-4782-b8bd-a2dc3dbca65f-example.mp3"
+  },
+  {
+    "id": "afee68fc-3874-4d9e-b82a-eb39663f8c1b",
+    "volume": 1,
+    "position": 59,
+    "phrase": "bless my soul",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "なんとまあ",
+    "meaning_en": "used to express surprise",
+    "explanation_ja": "年配の人が使う古風な驚きの言葉。今使うとおどけた響きになる。",
+    "explanation_en": "An old-fashioned exclamation of surprise, now often humorous.",
+    "example_en": "Bless my soul, is that really you after all these years?",
+    "example_ja": "なんとまあ、何年ぶりかしら、本当にあなたなの？",
+    "senses": [
+      {
+        "sense_id": "a79b6695-5643-4207-9a31-f9e065c67ed2",
+        "example_en": "Bless my soul, is that really you after all these years?",
+        "example_ja": "なんとまあ、何年ぶりかしら、本当にあなたなの？",
+        "meaning_en": "used to express surprise",
+        "meaning_ja": "なんとまあ",
+        "explanation_en": "An old-fashioned exclamation of surprise, now often humorous.",
+        "explanation_ja": "年配の人が使う古風な驚きの言葉。今使うとおどけた響きになる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/afee68fc-3874-4d9e-b82a-eb39663f8c1b-headword.mp3",
+    "example_audio": "/audio/afee68fc-3874-4d9e-b82a-eb39663f8c1b-example.mp3"
+  },
+  {
+    "id": "95cea5b5-4748-4f66-8cc4-62e268a4e791",
+    "volume": 1,
+    "position": 60,
+    "phrase": "all of a flutter",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "そわそわして",
+    "meaning_en": "excited or nervous",
+    "explanation_ja": "興奮や緊張で落ち着かない様子を表すイギリスの口語。アメリカでは all worked up や all excited が普通。",
+    "explanation_en": "British informal; American English usually says all worked up or all excited.",
+    "example_en": "She was all of a flutter before her first date.",
+    "example_ja": "彼女は初デートの前にそわそわしていた。",
+    "senses": [
+      {
+        "sense_id": "c931f0db-c627-456e-a1d5-69ddcf2d7bb5",
+        "example_en": "She was all of a flutter before her first date.",
+        "example_ja": "彼女は初デートの前にそわそわしていた。",
+        "meaning_en": "excited or nervous",
+        "meaning_ja": "そわそわして",
+        "explanation_en": "British informal; American English usually says all worked up or all excited.",
+        "explanation_ja": "興奮や緊張で落ち着かない様子を表すイギリスの口語。アメリカでは all worked up や all excited が普通。"
+      }
+    ],
+    "us_equivalent": "all worked up",
+    "headword_audio": "/audio/95cea5b5-4748-4f66-8cc4-62e268a4e791-headword.mp3",
+    "example_audio": "/audio/95cea5b5-4748-4f66-8cc4-62e268a4e791-example.mp3"
+  },
+  {
+    "id": "16476005-d7ed-4ac0-8055-1685f74ee352",
+    "volume": 1,
+    "position": 61,
+    "phrase": "must get on",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "そろそろ行かないと",
+    "meaning_en": "used to say you need to leave or continue with something",
+    "explanation_ja": "話を切り上げるときのイギリスの言い方。with を付けると「〜を進めなきゃ」。アメリカでは I've got to get going が普通。",
+    "explanation_en": "British; American English usually says I've got to get going.",
+    "example_en": "Lovely to see you, but I must get on.",
+    "example_ja": "会えてうれしかったけど、そろそろ行かないと。",
+    "senses": [
+      {
+        "sense_id": "b6fa206f-535d-4c78-b81d-726bf2857fa4",
+        "example_en": "Lovely to see you, but I must get on.",
+        "example_ja": "会えてうれしかったけど、そろそろ行かないと。",
+        "meaning_en": "used to say you need to leave or continue with something",
+        "meaning_ja": "そろそろ行かないと",
+        "explanation_en": "British; American English usually says I've got to get going.",
+        "explanation_ja": "話を切り上げるときのイギリスの言い方。with を付けると「〜を進めなきゃ」。アメリカでは I've got to get going が普通。"
+      }
+    ],
+    "us_equivalent": "I've got to get going",
+    "headword_audio": "/audio/16476005-d7ed-4ac0-8055-1685f74ee352-headword.mp3",
+    "example_audio": "/audio/16476005-d7ed-4ac0-8055-1685f74ee352-example.mp3"
+  },
+  {
+    "id": "f96d7d75-6124-4509-a338-af6412fbb72b",
+    "volume": 1,
+    "position": 62,
+    "phrase": "never be the same",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "すっかり変わってしまう",
+    "meaning_en": "to be changed permanently by an event",
+    "explanation_ja": "ある出来事を境に元に戻らないことを表す。since を付けると「それ以来」。悪い変化に使うことが多い。",
+    "explanation_en": "Often used for negative changes; add since for since then.",
+    "example_en": "The town has never been the same since the factory closed.",
+    "example_ja": "工場が閉鎖されてから、町はすっかり変わってしまった。",
+    "senses": [
+      {
+        "sense_id": "8378b1b8-045a-4da8-b387-6aec6ec9b883",
+        "example_en": "The town has never been the same since the factory closed.",
+        "example_ja": "工場が閉鎖されてから、町はすっかり変わってしまった。",
+        "meaning_en": "to be changed permanently by an event",
+        "meaning_ja": "すっかり変わってしまう",
+        "explanation_en": "Often used for negative changes; add since for since then.",
+        "explanation_ja": "ある出来事を境に元に戻らないことを表す。since を付けると「それ以来」。悪い変化に使うことが多い。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/f96d7d75-6124-4509-a338-af6412fbb72b-headword.mp3",
+    "example_audio": "/audio/f96d7d75-6124-4509-a338-af6412fbb72b-example.mp3"
+  },
+  {
+    "id": "8aec7e33-7ffa-434c-9ec7-b36782a08227",
+    "volume": 1,
+    "position": 63,
+    "phrase": "take a year off",
+    "type": "collocation",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "1年休む",
+    "meaning_en": "to stop working or studying for a year",
+    "explanation_ja": "a year は a day や some time に入れ替えられる。イギリスでは進学前後の1年を gap year と言う。",
+    "explanation_en": "A year can be replaced by a day or some time. In Britain, a year off before or after university is a gap year.",
+    "example_en": "She took a year off to travel around South America.",
+    "example_ja": "彼女は1年休んで南米を旅した。",
+    "senses": [
+      {
+        "sense_id": "ccbf225e-c2dd-43a6-8c5c-e27b63d49045",
+        "example_en": "She took a year off to travel around South America.",
+        "example_ja": "彼女は1年休んで南米を旅した。",
+        "meaning_en": "to stop working or studying for a year",
+        "meaning_ja": "1年休む",
+        "explanation_en": "A year can be replaced by a day or some time. In Britain, a year off before or after university is a gap year.",
+        "explanation_ja": "a year は a day や some time に入れ替えられる。イギリスでは進学前後の1年を gap year と言う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/8aec7e33-7ffa-434c-9ec7-b36782a08227-headword.mp3",
+    "example_audio": "/audio/8aec7e33-7ffa-434c-9ec7-b36782a08227-example.mp3"
+  },
+  {
+    "id": "0c1b5536-dc3c-4864-9098-be24f529cdf1",
+    "volume": 1,
+    "position": 64,
+    "phrase": "stand back",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "下がって",
+    "meaning_en": "to move away from something",
+    "explanation_ja": "危ないものから離れるよう注意するときに使う。比喩的に「一歩引いて全体を見る」の意味もある。",
+    "explanation_en": "Used as a warning; also means to look at a situation from a distance.",
+    "example_en": "Stand back, the oven is very hot.",
+    "example_ja": "下がって、オーブンがすごく熱いから。",
+    "senses": [
+      {
+        "sense_id": "9caaf03e-d917-4b2f-b0f9-bd67f0aef428",
+        "example_en": "Stand back, the oven is very hot.",
+        "example_ja": "下がって、オーブンがすごく熱いから。",
+        "meaning_en": "to move away from something",
+        "meaning_ja": "下がって",
+        "explanation_en": "Used as a warning; also means to look at a situation from a distance.",
+        "explanation_ja": "危ないものから離れるよう注意するときに使う。比喩的に「一歩引いて全体を見る」の意味もある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/0c1b5536-dc3c-4864-9098-be24f529cdf1-headword.mp3",
+    "example_audio": "/audio/0c1b5536-dc3c-4864-9098-be24f529cdf1-example.mp3"
+  },
+  {
+    "id": "e4c650ea-73bc-4efe-a934-d068e12ef120",
+    "volume": 1,
+    "position": 65,
+    "phrase": "mind you",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "とはいえ",
+    "meaning_en": "used to add a comment that slightly changes what you have just said",
+    "explanation_ja": "今言ったことに注意や補足を付け加えるイギリスの口語。文頭にも文末にも置ける。アメリカでは though や then again が近い。",
+    "explanation_en": "British informal; American English often uses though or then again.",
+    "example_en": "Mind you, the weather wasn't great.",
+    "example_ja": "とはいえ、天気はいまいちだったけどね。",
+    "senses": [
+      {
+        "sense_id": "d7afede7-e88c-42f3-b323-482f39d1d4a5",
+        "example_en": "Mind you, the weather wasn't great.",
+        "example_ja": "とはいえ、天気はいまいちだったけどね。",
+        "meaning_en": "used to add a comment that slightly changes what you have just said",
+        "meaning_ja": "とはいえ",
+        "explanation_en": "British informal; American English often uses though or then again.",
+        "explanation_ja": "今言ったことに注意や補足を付け加えるイギリスの口語。文頭にも文末にも置ける。アメリカでは though や then again が近い。"
+      }
+    ],
+    "us_equivalent": "though",
+    "headword_audio": "/audio/e4c650ea-73bc-4efe-a934-d068e12ef120-headword.mp3",
+    "example_audio": "/audio/e4c650ea-73bc-4efe-a934-d068e12ef120-example.mp3"
+  },
+  {
+    "id": "66d1ec24-c07b-4c1b-80ca-419741023ba0",
+    "volume": 1,
+    "position": 66,
+    "phrase": "be mad to do something",
+    "type": "pattern",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "〜するなんてどうかしている",
+    "meaning_en": "to be very foolish to do something",
+    "explanation_ja": "イギリスでは mad を「頭がおかしい」の意味でよく使う。アメリカでは mad は「怒っている」が中心で、be crazy to do something が普通。",
+    "explanation_en": "In British English mad often means crazy; American English usually says be crazy to.",
+    "example_en": "You'd be mad to drive in this snow.",
+    "example_ja": "この雪の中を運転するなんてどうかしてるよ。",
+    "senses": [
+      {
+        "sense_id": "2c40d2ad-9247-4678-a010-94d5db746ef6",
+        "example_en": "You'd be mad to drive in this snow.",
+        "example_ja": "この雪の中を運転するなんてどうかしてるよ。",
+        "meaning_en": "to be very foolish to do something",
+        "meaning_ja": "〜するなんてどうかしている",
+        "explanation_en": "In British English mad often means crazy; American English usually says be crazy to.",
+        "explanation_ja": "イギリスでは mad を「頭がおかしい」の意味でよく使う。アメリカでは mad は「怒っている」が中心で、be crazy to do something が普通。"
+      }
+    ],
+    "us_equivalent": "be crazy to do something",
+    "headword_audio": "/audio/66d1ec24-c07b-4c1b-80ca-419741023ba0-headword.mp3",
+    "example_audio": "/audio/66d1ec24-c07b-4c1b-80ca-419741023ba0-example.mp3"
+  },
+  {
+    "id": "e2364c35-6be6-4e43-9491-5866777d8e7b",
+    "volume": 1,
+    "position": 67,
+    "phrase": "more than one's job's worth",
+    "type": "idiom",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "クビになりかねない",
+    "meaning_en": "used to say you cannot do something because you could lose your job",
+    "explanation_ja": "規則を理由に断るイギリスの言い方。融通のきかない人を jobsworth と呼ぶ。アメリカでは I could lose my job for that のように言う。",
+    "explanation_en": "British; a rule-bound person is called a jobsworth. American English explains it more directly.",
+    "example_en": "It's more than my job's worth to let you in without a ticket.",
+    "example_ja": "チケットなしで入れたら、私がクビになってしまいます。",
+    "senses": [
+      {
+        "sense_id": "8dc05688-06a7-4605-9793-95d8ec993597",
+        "example_en": "It's more than my job's worth to let you in without a ticket.",
+        "example_ja": "チケットなしで入れたら、私がクビになってしまいます。",
+        "meaning_en": "used to say you cannot do something because you could lose your job",
+        "meaning_ja": "クビになりかねない",
+        "explanation_en": "British; a rule-bound person is called a jobsworth. American English explains it more directly.",
+        "explanation_ja": "規則を理由に断るイギリスの言い方。融通のきかない人を jobsworth と呼ぶ。アメリカでは I could lose my job for that のように言う。"
+      }
+    ],
+    "us_equivalent": "I could lose my job for that",
+    "headword_audio": "/audio/e2364c35-6be6-4e43-9491-5866777d8e7b-headword.mp3",
+    "example_audio": "/audio/e2364c35-6be6-4e43-9491-5866777d8e7b-example.mp3"
+  },
+  {
+    "id": "db3f4465-1499-4083-a391-31e74080b182",
+    "volume": 1,
+    "position": 68,
+    "phrase": "be in order",
+    "type": "collocation",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "問題ない",
+    "meaning_en": "to be correct or properly arranged",
+    "explanation_ja": "書類や手続きがきちんとしていることを表す。Congratulations are in order. のような使い方もある。",
+    "explanation_en": "Used for documents and procedures; also in Congratulations are in order.",
+    "example_en": "Your passport is in order, so you can go through.",
+    "example_ja": "パスポートに問題はないので、お通りください。",
+    "senses": [
+      {
+        "sense_id": "13d17106-6ba2-4009-a052-30fbce7573a0",
+        "example_en": "Your passport is in order, so you can go through.",
+        "example_ja": "パスポートに問題はないので、お通りください。",
+        "meaning_en": "to be correct or properly arranged",
+        "meaning_ja": "問題ない",
+        "explanation_en": "Used for documents and procedures; also in Congratulations are in order.",
+        "explanation_ja": "書類や手続きがきちんとしていることを表す。Congratulations are in order. のような使い方もある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/db3f4465-1499-4083-a391-31e74080b182-headword.mp3",
+    "example_audio": "/audio/db3f4465-1499-4083-a391-31e74080b182-example.mp3"
+  },
+  {
+    "id": "3df0dbcc-99a4-4542-a047-be375fd00d5f",
+    "volume": 1,
+    "position": 69,
+    "phrase": "slip off",
+    "type": "phrasal_verb",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "こっそり抜け出す",
+    "meaning_en": "to leave quietly without being noticed",
+    "explanation_ja": "人目につかないようにそっと席を外すこと。「服をするりと脱ぐ」の意味もある。",
+    "explanation_en": "Also means to take off clothes easily.",
+    "example_en": "I slipped off early to catch the last train.",
+    "example_ja": "終電に間に合うよう、早めにそっと抜け出した。",
+    "senses": [
+      {
+        "sense_id": "be21544f-7a4f-4d6b-93c3-aaa0d0f12f36",
+        "example_en": "I slipped off early to catch the last train.",
+        "example_ja": "終電に間に合うよう、早めにそっと抜け出した。",
+        "meaning_en": "to leave quietly without being noticed",
+        "meaning_ja": "こっそり抜け出す",
+        "explanation_en": "Also means to take off clothes easily.",
+        "explanation_ja": "人目につかないようにそっと席を外すこと。「服をするりと脱ぐ」の意味もある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/3df0dbcc-99a4-4542-a047-be375fd00d5f-headword.mp3",
+    "example_audio": "/audio/3df0dbcc-99a4-4542-a047-be375fd00d5f-example.mp3"
+  },
+  {
+    "id": "d6581987-4020-45fe-affd-e33019b0f38c",
+    "volume": 1,
+    "position": 70,
+    "phrase": "might as well",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜してもいいだろう",
+    "meaning_en": "used to say something seems sensible because there is no better option",
+    "explanation_ja": "積極的な理由はないが、やって損はないというニュアンス。あきらめ半分で使うこともある。",
+    "explanation_en": "Suggests there is no strong reason not to.",
+    "example_en": "The bus isn't coming, so we might as well walk.",
+    "example_ja": "バスが来ないから、歩いて行ったほうがよさそうだ。",
+    "senses": [
+      {
+        "sense_id": "e2a664f9-ca73-4f52-a453-76693bb5ac58",
+        "example_en": "The bus isn't coming, so we might as well walk.",
+        "example_ja": "バスが来ないから、歩いて行ったほうがよさそうだ。",
+        "meaning_en": "used to say something seems sensible because there is no better option",
+        "meaning_ja": "〜してもいいだろう",
+        "explanation_en": "Suggests there is no strong reason not to.",
+        "explanation_ja": "積極的な理由はないが、やって損はないというニュアンス。あきらめ半分で使うこともある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/d6581987-4020-45fe-affd-e33019b0f38c-headword.mp3",
+    "example_audio": "/audio/d6581987-4020-45fe-affd-e33019b0f38c-example.mp3"
+  },
+  {
+    "id": "750b8e01-93e5-4502-aeb6-7f19731b6836",
+    "volume": 1,
+    "position": 71,
+    "phrase": "keep one's mouth shut",
+    "type": "idiom",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "黙っている",
+    "meaning_en": "to not say anything, especially about a secret",
+    "explanation_ja": "ふつうは「秘密をしゃべらない」「余計なことを言わない」の意味で使う。",
+    "explanation_en": "Usually means not to reveal a secret or say something unwise.",
+    "example_en": "I should have kept my mouth shut about the surprise party.",
+    "example_ja": "サプライズパーティーのことは黙っておくべきだった。",
+    "senses": [
+      {
+        "sense_id": "1d5dccc7-8488-45b7-9cbe-c8777fd61e54",
+        "example_en": "I should have kept my mouth shut about the surprise party.",
+        "example_ja": "サプライズパーティーのことは黙っておくべきだった。",
+        "meaning_en": "to not say anything, especially about a secret",
+        "meaning_ja": "黙っている",
+        "explanation_en": "Usually means not to reveal a secret or say something unwise.",
+        "explanation_ja": "ふつうは「秘密をしゃべらない」「余計なことを言わない」の意味で使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/750b8e01-93e5-4502-aeb6-7f19731b6836-headword.mp3",
+    "example_audio": "/audio/750b8e01-93e5-4502-aeb6-7f19731b6836-example.mp3"
+  },
+  {
+    "id": "803aaa60-e37c-436a-8365-448ef6655dfc",
+    "volume": 1,
+    "position": 72,
+    "phrase": "i must say",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "正直言って",
+    "meaning_en": "used to emphasise your opinion",
+    "explanation_ja": "ほめるときにも批判するときにも使う。少しかしこまった響きがある。",
+    "explanation_en": "Used for praise or criticism; slightly formal.",
+    "example_en": "I must say, this soup is delicious.",
+    "example_ja": "本当に、このスープはおいしいですね。",
+    "senses": [
+      {
+        "sense_id": "cd7aa00e-55ac-41e3-9af7-e56dbb853f8d",
+        "example_en": "I must say, this soup is delicious.",
+        "example_ja": "本当に、このスープはおいしいですね。",
+        "meaning_en": "used to emphasise your opinion",
+        "meaning_ja": "正直言って",
+        "explanation_en": "Used for praise or criticism; slightly formal.",
+        "explanation_ja": "ほめるときにも批判するときにも使う。少しかしこまった響きがある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/803aaa60-e37c-436a-8365-448ef6655dfc-headword.mp3",
+    "example_audio": "/audio/803aaa60-e37c-436a-8365-448ef6655dfc-example.mp3"
+  },
+  {
+    "id": "1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209",
+    "volume": 1,
+    "position": 73,
+    "phrase": "i say",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "ねえ、ちょっと",
+    "meaning_en": "used to get attention or show surprise",
+    "explanation_ja": "古風なイギリス英語で、上流階級風の響きがある。アメリカでは Hey や Look が近い。",
+    "explanation_en": "Old-fashioned and upper-class British; American English uses hey or look.",
+    "example_en": "I say, isn't that your brother over there?",
+    "example_ja": "おや、あそこにいるのはお兄さんじゃない？",
+    "senses": [
+      {
+        "sense_id": "aaab0dd0-e6db-424f-8480-915bc661ea82",
+        "example_en": "I say, isn't that your brother over there?",
+        "example_ja": "おや、あそこにいるのはお兄さんじゃない？",
+        "meaning_en": "used to get attention or show surprise",
+        "meaning_ja": "ねえ、ちょっと",
+        "explanation_en": "Old-fashioned and upper-class British; American English uses hey or look.",
+        "explanation_ja": "古風なイギリス英語で、上流階級風の響きがある。アメリカでは Hey や Look が近い。"
+      }
+    ],
+    "us_equivalent": "hey",
+    "headword_audio": "/audio/1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209-headword.mp3",
+    "example_audio": "/audio/1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209-example.mp3"
+  },
+  {
+    "id": "71c0590a-fc9f-4aa9-ba3a-3571035d8f90",
+    "volume": 1,
+    "position": 74,
+    "phrase": "bully someone into doing something",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜に無理やり…させる",
+    "meaning_en": "to force someone to do something by pressuring them",
+    "explanation_ja": "bully は「いじめる」。似た形に talk someone into doing something がある。",
+    "explanation_en": "Similar pattern: talk someone into doing something.",
+    "example_en": "They bullied him into signing the contract.",
+    "example_ja": "彼らは彼を脅して契約書にサインさせた。",
+    "senses": [
+      {
+        "sense_id": "b175ca64-16b0-413c-8a21-d357d47a59d2",
+        "example_en": "They bullied him into signing the contract.",
+        "example_ja": "彼らは彼を脅して契約書にサインさせた。",
+        "meaning_en": "to force someone to do something by pressuring them",
+        "meaning_ja": "〜に無理やり…させる",
+        "explanation_en": "Similar pattern: talk someone into doing something.",
+        "explanation_ja": "bully は「いじめる」。似た形に talk someone into doing something がある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/71c0590a-fc9f-4aa9-ba3a-3571035d8f90-headword.mp3",
+    "example_audio": "/audio/71c0590a-fc9f-4aa9-ba3a-3571035d8f90-example.mp3"
+  },
+  {
+    "id": "2c8b39c6-f647-4ef7-a699-ebec80316526",
+    "volume": 1,
+    "position": 75,
+    "phrase": "if that's what you mean",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "そういう意味なら",
+    "meaning_en": "used when answering what you think someone is really asking",
+    "explanation_ja": "相手の遠回しな質問の意図を察して答える言い方。少し冷ややかに聞こえることもある。",
+    "explanation_en": "Can sound cool or slightly annoyed.",
+    "example_en": "I'm not angry, just tired, if that's what you mean.",
+    "example_ja": "怒ってないよ、疲れているだけ、そういう意味ならね。",
+    "senses": [
+      {
+        "sense_id": "ed5fd23b-69ea-4113-8819-48fe39709a60",
+        "example_en": "I'm not angry, just tired, if that's what you mean.",
+        "example_ja": "怒ってないよ、疲れているだけ、そういう意味ならね。",
+        "meaning_en": "used when answering what you think someone is really asking",
+        "meaning_ja": "そういう意味なら",
+        "explanation_en": "Can sound cool or slightly annoyed.",
+        "explanation_ja": "相手の遠回しな質問の意図を察して答える言い方。少し冷ややかに聞こえることもある。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/2c8b39c6-f647-4ef7-a699-ebec80316526-headword.mp3",
+    "example_audio": "/audio/2c8b39c6-f647-4ef7-a699-ebec80316526-example.mp3"
+  },
+  {
+    "id": "2589be90-3425-4c80-a0e9-e35b035bdbaf",
+    "volume": 1,
+    "position": 76,
+    "phrase": "that's someone done",
+    "type": "pattern",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "これで終わり",
+    "meaning_en": "used to say someone's task or service is finished",
+    "explanation_ja": "店員が客の用事が済んだことを伝えるイギリスの口語。That's me done. なら「私はこれで終わり」。アメリカでは You're all set が普通。",
+    "explanation_en": "British; American English usually says You're all set.",
+    "example_en": "That's you done, you can pay at the front.",
+    "example_ja": "これで終わりです、お会計は入口でどうぞ。",
+    "senses": [
+      {
+        "sense_id": "6c2f1a63-06de-4dbf-8aa4-ec8288f0c0f0",
+        "example_en": "That's you done, you can pay at the front.",
+        "example_ja": "これで終わりです、お会計は入口でどうぞ。",
+        "meaning_en": "used to say someone's task or service is finished",
+        "meaning_ja": "これで終わり",
+        "explanation_en": "British; American English usually says You're all set.",
+        "explanation_ja": "店員が客の用事が済んだことを伝えるイギリスの口語。That's me done. なら「私はこれで終わり」。アメリカでは You're all set が普通。"
+      }
+    ],
+    "us_equivalent": "you're all set",
+    "headword_audio": "/audio/2589be90-3425-4c80-a0e9-e35b035bdbaf-headword.mp3",
+    "example_audio": "/audio/2589be90-3425-4c80-a0e9-e35b035bdbaf-example.mp3"
+  },
+  {
+    "id": "e7d873c3-43f9-4956-a03d-d05a4b2034ff",
+    "volume": 1,
+    "position": 77,
+    "phrase": "what's up",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "どうした？",
+    "meaning_en": "used to ask what is wrong",
+    "explanation_ja": "相手の様子がおかしいときに使う。アメリカではあいさつの「やあ」としても使う。",
+    "explanation_en": "Also a greeting in American English.",
+    "example_en": "You look upset, what's up?",
+    "example_ja": "浮かない顔をしているね、どうしたの？",
+    "senses": [
+      {
+        "sense_id": "dea2a6fd-3db1-42a6-991c-b86a2dd14fc3",
+        "example_en": "You look upset, what's up?",
+        "example_ja": "浮かない顔をしているね、どうしたの？",
+        "meaning_en": "used to ask what is wrong",
+        "meaning_ja": "どうした？",
+        "explanation_en": "Also a greeting in American English.",
+        "explanation_ja": "相手の様子がおかしいときに使う。アメリカではあいさつの「やあ」としても使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/e7d873c3-43f9-4956-a03d-d05a4b2034ff-headword.mp3",
+    "example_audio": "/audio/e7d873c3-43f9-4956-a03d-d05a4b2034ff-example.mp3"
+  },
+  {
+    "id": "d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d",
+    "volume": 1,
+    "position": 78,
+    "phrase": "i bet",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "きっと〜だ",
+    "meaning_en": "used to say you are sure something is true",
+    "explanation_ja": "賭けてもいいくらいそう思うという気持ち。I bet! だけなら「だろうね」という相づち。",
+    "explanation_en": "On its own, I bet! means I can imagine.",
+    "example_en": "I bet it'll rain on the day of the picnic.",
+    "example_ja": "きっとピクニックの日に限って雨が降るよ。",
+    "senses": [
+      {
+        "sense_id": "4a7f0991-681a-420d-a974-66faea6e674e",
+        "example_en": "I bet it'll rain on the day of the picnic.",
+        "example_ja": "きっとピクニックの日に限って雨が降るよ。",
+        "meaning_en": "used to say you are sure something is true",
+        "meaning_ja": "きっと〜だ",
+        "explanation_en": "On its own, I bet! means I can imagine.",
+        "explanation_ja": "賭けてもいいくらいそう思うという気持ち。I bet! だけなら「だろうね」という相づち。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d-headword.mp3",
+    "example_audio": "/audio/d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d-example.mp3"
+  },
+  {
+    "id": "f54b9006-0509-4d11-8a0c-85b1f9f98749",
+    "volume": 1,
+    "position": 79,
+    "phrase": "tell you what",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "そうだ、こうしよう",
+    "meaning_en": "used to introduce a suggestion",
+    "explanation_ja": "I'll tell you what を縮めた形。このあとに I'll や Let's が続くのが定番。",
+    "explanation_en": "Short for I'll tell you what; often followed by I'll or Let's.",
+    "example_en": "Tell you what, let's order pizza tonight.",
+    "example_ja": "そうだ、今夜はピザを頼もう。",
+    "senses": [
+      {
+        "sense_id": "3dd010b9-06be-4afe-a599-bb216c42be0f",
+        "example_en": "Tell you what, let's order pizza tonight.",
+        "example_ja": "そうだ、今夜はピザを頼もう。",
+        "meaning_en": "used to introduce a suggestion",
+        "meaning_ja": "そうだ、こうしよう",
+        "explanation_en": "Short for I'll tell you what; often followed by I'll or Let's.",
+        "explanation_ja": "I'll tell you what を縮めた形。このあとに I'll や Let's が続くのが定番。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/f54b9006-0509-4d11-8a0c-85b1f9f98749-headword.mp3",
+    "example_audio": "/audio/f54b9006-0509-4d11-8a0c-85b1f9f98749-example.mp3"
+  },
+  {
+    "id": "d95a8510-2e41-4041-a62d-b6818d875f9f",
+    "volume": 1,
+    "position": 80,
+    "phrase": "dead useful",
+    "type": "collocation",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "すごく便利",
+    "meaning_en": "very useful",
+    "explanation_ja": "dead を形容詞の前に付けて強めるイギリスの口語。dead easy、dead good なども使う。アメリカでは really や super が普通。",
+    "explanation_en": "In British informal English dead means very; American English uses really or super.",
+    "example_en": "This app is dead useful for learning new words.",
+    "example_ja": "このアプリは新しい単語を覚えるのにすごく役立つ。",
+    "senses": [
+      {
+        "sense_id": "9e546113-d9ec-4d65-b65c-49288db50bc9",
+        "example_en": "This app is dead useful for learning new words.",
+        "example_ja": "このアプリは新しい単語を覚えるのにすごく役立つ。",
+        "meaning_en": "very useful",
+        "meaning_ja": "すごく便利",
+        "explanation_en": "In British informal English dead means very; American English uses really or super.",
+        "explanation_ja": "dead を形容詞の前に付けて強めるイギリスの口語。dead easy、dead good なども使う。アメリカでは really や super が普通。"
+      }
+    ],
+    "us_equivalent": "really useful",
+    "headword_audio": "/audio/d95a8510-2e41-4041-a62d-b6818d875f9f-headword.mp3",
+    "example_audio": "/audio/d95a8510-2e41-4041-a62d-b6818d875f9f-example.mp3"
+  },
+  {
+    "id": "645bd93c-2042-4969-b310-3b8569dfa87f",
+    "volume": 1,
+    "position": 81,
+    "phrase": "go out of fashion",
+    "type": "collocation",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "はやらなくなる",
+    "meaning_en": "to stop being popular",
+    "explanation_ja": "服装や物、考え方に使う。反対は come back into fashion。",
+    "explanation_en": "The opposite is come back into fashion.",
+    "example_en": "Flared jeans went out of fashion for years, then came back.",
+    "example_ja": "ベルボトムのジーンズは何年もはやらなかったが、また戻ってきた。",
+    "senses": [
+      {
+        "sense_id": "c3708aa5-d172-4fca-864f-b42065b72ae1",
+        "example_en": "Flared jeans went out of fashion for years, then came back.",
+        "example_ja": "ベルボトムのジーンズは何年もはやらなかったが、また戻ってきた。",
+        "meaning_en": "to stop being popular",
+        "meaning_ja": "はやらなくなる",
+        "explanation_en": "The opposite is come back into fashion.",
+        "explanation_ja": "服装や物、考え方に使う。反対は come back into fashion。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/645bd93c-2042-4969-b310-3b8569dfa87f-headword.mp3",
+    "example_audio": "/audio/645bd93c-2042-4969-b310-3b8569dfa87f-example.mp3"
+  },
+  {
+    "id": "e9956082-b98a-44cd-a899-b58f47d6be9a",
+    "volume": 1,
+    "position": 82,
+    "phrase": "i'm not saying",
+    "type": "pattern",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜と言っているわけではない",
+    "meaning_en": "used before adding a different point or a criticism",
+    "explanation_ja": "I'm not saying ~, but ... の形で、前置きしてから本題を続けるときに使う。",
+    "explanation_en": "Usually followed by but.",
+    "example_en": "I'm not saying you're wrong, but let's check again.",
+    "example_ja": "君が間違っているとは言わないけど、もう一度確かめよう。",
+    "senses": [
+      {
+        "sense_id": "1188184c-e257-4110-b419-fd879a130467",
+        "example_en": "I'm not saying you're wrong, but let's check again.",
+        "example_ja": "君が間違っているとは言わないけど、もう一度確かめよう。",
+        "meaning_en": "used before adding a different point or a criticism",
+        "meaning_ja": "〜と言っているわけではない",
+        "explanation_en": "Usually followed by but.",
+        "explanation_ja": "I'm not saying ~, but ... の形で、前置きしてから本題を続けるときに使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/e9956082-b98a-44cd-a899-b58f47d6be9a-headword.mp3",
+    "example_audio": "/audio/e9956082-b98a-44cd-a899-b58f47d6be9a-example.mp3"
+  },
+  {
+    "id": "5f7015be-1026-4ebe-b790-ea89cf70c5ea",
+    "volume": 1,
+    "position": 83,
+    "phrase": "don't mention it",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": null,
+    "meaning_ja": "どういたしまして",
+    "meaning_en": "used to reply to thanks",
+    "explanation_ja": "You're welcome より気さくな響き。No problem や Not at all も同じ場面で使える。",
+    "explanation_en": "More casual than You're welcome.",
+    "example_en": "Don't mention it, I was happy to help.",
+    "example_ja": "気にしないで、力になれてうれしいよ。",
+    "senses": [
+      {
+        "sense_id": "d0e32aa8-f810-4f0d-b14e-60732fc4b4f6",
+        "example_en": "Don't mention it, I was happy to help.",
+        "example_ja": "気にしないで、力になれてうれしいよ。",
+        "meaning_en": "used to reply to thanks",
+        "meaning_ja": "どういたしまして",
+        "explanation_en": "More casual than You're welcome.",
+        "explanation_ja": "You're welcome より気さくな響き。No problem や Not at all も同じ場面で使える。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/5f7015be-1026-4ebe-b790-ea89cf70c5ea-headword.mp3",
+    "example_audio": "/audio/5f7015be-1026-4ebe-b790-ea89cf70c5ea-example.mp3"
+  },
+  {
+    "id": "09c88785-772a-4f63-b4ff-b10b7879438f",
+    "volume": 1,
+    "position": 84,
+    "phrase": "in the wrong hands",
+    "type": "idiom",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "悪い人の手に渡ると",
+    "meaning_en": "if owned or controlled by someone who might misuse it",
+    "explanation_ja": "危険なものや情報について使う。fall into the wrong hands の形もよく使う。",
+    "explanation_en": "Also in fall into the wrong hands.",
+    "example_en": "Personal data can be dangerous in the wrong hands.",
+    "example_ja": "個人情報は悪い人の手に渡ると危険だ。",
+    "senses": [
+      {
+        "sense_id": "4bc56ea3-2d1a-4418-a843-d2f0d3acd655",
+        "example_en": "Personal data can be dangerous in the wrong hands.",
+        "example_ja": "個人情報は悪い人の手に渡ると危険だ。",
+        "meaning_en": "if owned or controlled by someone who might misuse it",
+        "meaning_ja": "悪い人の手に渡ると",
+        "explanation_en": "Also in fall into the wrong hands.",
+        "explanation_ja": "危険なものや情報について使う。fall into the wrong hands の形もよく使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/09c88785-772a-4f63-b4ff-b10b7879438f-headword.mp3",
+    "example_audio": "/audio/09c88785-772a-4f63-b4ff-b10b7879438f-example.mp3"
+  },
+  {
+    "id": "db3aea73-4dbc-44e1-bbe0-237ddb95cae2",
+    "volume": 1,
+    "position": 85,
+    "phrase": "that will do",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "それで十分",
+    "meaning_en": "used to say something is enough or to tell someone to stop",
+    "explanation_ja": "会話では That'll do と縮めることが多い。言い方しだいでほめ言葉にも注意にもなる。",
+    "explanation_en": "Often shortened to That'll do; can praise or warn.",
+    "example_en": "That will do, thanks, I don't need any more sugar.",
+    "example_ja": "それで十分です、ありがとう、砂糖はもういりません。",
+    "senses": [
+      {
+        "sense_id": "02fce7ee-35d0-44bf-8222-a41e4f32989f",
+        "example_en": "That will do, thanks, I don't need any more sugar.",
+        "example_ja": "それで十分です、ありがとう、砂糖はもういりません。",
+        "meaning_en": "used to say something is enough or to tell someone to stop",
+        "meaning_ja": "それで十分",
+        "explanation_en": "Often shortened to That'll do; can praise or warn.",
+        "explanation_ja": "会話では That'll do と縮めることが多い。言い方しだいでほめ言葉にも注意にもなる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/db3aea73-4dbc-44e1-bbe0-237ddb95cae2-headword.mp3",
+    "example_audio": "/audio/db3aea73-4dbc-44e1-bbe0-237ddb95cae2-example.mp3"
+  },
+  {
+    "id": "4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191",
+    "volume": 1,
+    "position": 86,
+    "phrase": "not to worry",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "心配いらない",
+    "meaning_en": "used to tell someone not to worry",
+    "explanation_ja": "Don't worry より軽く明るい響きのイギリスの口語。アメリカでは No worries や Don't worry about it が近い。",
+    "explanation_en": "British informal; American English often says No worries.",
+    "example_en": "Not to worry, I've got a spare umbrella.",
+    "example_ja": "大丈夫、予備の傘があるから。",
+    "senses": [
+      {
+        "sense_id": "b62078de-ae26-418b-8afd-849815f98246",
+        "example_en": "Not to worry, I've got a spare umbrella.",
+        "example_ja": "大丈夫、予備の傘があるから。",
+        "meaning_en": "used to tell someone not to worry",
+        "meaning_ja": "心配いらない",
+        "explanation_en": "British informal; American English often says No worries.",
+        "explanation_ja": "Don't worry より軽く明るい響きのイギリスの口語。アメリカでは No worries や Don't worry about it が近い。"
+      }
+    ],
+    "us_equivalent": "no worries",
+    "headword_audio": "/audio/4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191-headword.mp3",
+    "example_audio": "/audio/4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191-example.mp3"
+  },
+  {
+    "id": "593e678d-c922-4c07-aa00-c175f37b60cf",
+    "volume": 1,
+    "position": 87,
+    "phrase": "try out",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "試してみる、実際に使って確かめる",
+    "meaning_en": "to test or use something to see if it works or if you like it",
+    "explanation_ja": "tryだけでも「試す」という意味になるが、try outには「効果や適性を確かめるために実際に使ってみる」というニュアンスが加わる。新しい方法・製品・経験などに対して使う。",
+    "explanation_en": "try out emphasises actually putting something into practice to evaluate it, rather than just attempting it. Commonly used for new methods, products, or experiences.",
+    "example_en": "I have been trying out different ways to learn English.",
+    "example_ja": "いろんな英語学習法を試しているところです。",
+    "senses": [
+      {
+        "sense_id": "ec3dcbf6-a111-431a-9169-30e698a42c47",
+        "example_en": "I have been trying out different ways to learn English.",
+        "example_ja": "いろんな英語学習法を試しているところです。",
+        "meaning_en": "to test or use something to see if it works or if you like it",
+        "meaning_ja": "試してみる、実際に使って確かめる",
+        "explanation_en": "try out emphasises actually putting something into practice to evaluate it, rather than just attempting it. Commonly used for new methods, products, or experiences.",
+        "explanation_ja": "tryだけでも「試す」という意味になるが、try outには「効果や適性を確かめるために実際に使ってみる」というニュアンスが加わる。新しい方法・製品・経験などに対して使う。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "b50ae7f8-7dbc-4cb6-af91-8f8619529ba7",
+    "volume": 1,
+    "position": 88,
+    "phrase": "be oneself",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "自然体でいる",
+    "meaning_en": "to behave naturally",
+    "explanation_ja": "Just be yourself. は緊張している相手を励ます定番。I'm not myself today. なら「今日は調子が出ない」。",
+    "explanation_en": "I'm not myself today means I don't feel normal.",
+    "example_en": "Don't be nervous at the interview, just be yourself.",
+    "example_ja": "面接では緊張しないで、自然体でいればいいよ。",
+    "senses": [
+      {
+        "sense_id": "a6fba2e3-3782-4958-8dd3-76a213a8a88d",
+        "example_en": "Don't be nervous at the interview, just be yourself.",
+        "example_ja": "面接では緊張しないで、自然体でいればいいよ。",
+        "meaning_en": "to behave naturally",
+        "meaning_ja": "自然体でいる",
+        "explanation_en": "I'm not myself today means I don't feel normal.",
+        "explanation_ja": "Just be yourself. は緊張している相手を励ます定番。I'm not myself today. なら「今日は調子が出ない」。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/b50ae7f8-7dbc-4cb6-af91-8f8619529ba7-headword.mp3",
+    "example_audio": "/audio/b50ae7f8-7dbc-4cb6-af91-8f8619529ba7-example.mp3"
+  },
+  {
+    "id": "8576cfca-7770-4122-aaab-417d4328a480",
+    "volume": 1,
+    "position": 89,
+    "phrase": "you all right",
+    "type": "fixed_expression",
+    "register": "informal",
+    "locale": "en-GB",
+    "meaning_ja": "大丈夫？",
+    "meaning_en": "used to ask if someone is OK, or as a greeting",
+    "explanation_ja": "Are you all right? の Are が落ちた形。イギリスではあいさつとしても使う。アメリカのあいさつなら How's it going? が近い。",
+    "explanation_en": "In Britain also a greeting; American English uses How's it going?",
+    "example_en": "You look a bit pale, you all right?",
+    "example_ja": "ちょっと顔色が悪いけど、大丈夫？",
+    "senses": [
+      {
+        "sense_id": "237f873d-227f-44f4-b9e6-4d2d22fd90ab",
+        "example_en": "You look a bit pale, you all right?",
+        "example_ja": "ちょっと顔色が悪いけど、大丈夫？",
+        "meaning_en": "used to ask if someone is OK, or as a greeting",
+        "meaning_ja": "大丈夫？",
+        "explanation_en": "In Britain also a greeting; American English uses How's it going?",
+        "explanation_ja": "Are you all right? の Are が落ちた形。イギリスではあいさつとしても使う。アメリカのあいさつなら How's it going? が近い。"
+      }
+    ],
+    "us_equivalent": "how's it going",
+    "headword_audio": "/audio/8576cfca-7770-4122-aaab-417d4328a480-headword.mp3",
+    "example_audio": "/audio/8576cfca-7770-4122-aaab-417d4328a480-example.mp3"
+  },
+  {
+    "id": "adc669f3-6411-4599-9fee-60787e79837d",
+    "volume": 1,
+    "position": 90,
+    "phrase": "single someone out",
+    "type": "phrasal_verb",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜を特別扱いする",
+    "meaning_en": "to choose one person from a group for special attention",
+    "explanation_ja": "ほめるときにも責めるときにも使う。be singled out の受け身がよく使われる。",
+    "explanation_en": "Often used in the passive.",
+    "example_en": "The teacher singled her out for praise.",
+    "example_ja": "先生はクラスの中で彼女だけをほめた。",
+    "senses": [
+      {
+        "sense_id": "357d281e-6580-423f-8e10-f685e75f0f4b",
+        "example_en": "The teacher singled her out for praise.",
+        "example_ja": "先生はクラスの中で彼女だけをほめた。",
+        "meaning_en": "to choose one person from a group for special attention",
+        "meaning_ja": "〜を特別扱いする",
+        "explanation_en": "Often used in the passive.",
+        "explanation_ja": "ほめるときにも責めるときにも使う。be singled out の受け身がよく使われる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": "/audio/adc669f3-6411-4599-9fee-60787e79837d-headword.mp3",
+    "example_audio": "/audio/adc669f3-6411-4599-9fee-60787e79837d-example.mp3"
   }
 ]
