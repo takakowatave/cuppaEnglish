@@ -1,11 +1,11 @@
 export const colors = {
-  primary:      '#009689',   // teal-600 (Figma primary/default)
-  primaryHover: '#005f5a',   // teal-800 (Figma primary/hover)
-  primaryMid:   '#00d5be',   // teal-400 (Figma primary/subdued03)
-  primaryLight: '#cbfbf1',   // teal-100 (Figma primary/subdued02)
-  primarySubtle:'#f0fdfa',   // teal-50  (Figma primary/subtle)
+  primary:      '#55739a',
+  primaryHover: '#3f5b7d',
+  primaryMid:   '#8099b5',
+  primaryLight: '#dbe6f2',
+  primarySubtle:'#eef3f9',
   muted:        '#90a1b9',
-  surface:      '#f8fafc',
+  surface:      '#f5f7fa',
   quizReview:   '#ff8904',
   quizHard:     '#C70036',
 } as const

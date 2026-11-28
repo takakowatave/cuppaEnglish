@@ -3,6 +3,7 @@
 import QuizStatusHelp from '@/components/QuizStatusHelp'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
+import { colors } from '@/lib/colors'
 
 type Props = {
   mastered: number
@@ -42,9 +43,9 @@ export default function TriDonutChart({
         <svg width={size} height={size} style={{ transform: 'rotate(-90deg)' }}>
           {/* background (未習得 track) */}
           <circle cx={cx} cy={cy} r={r} fill="none" stroke="#e2e8f0" strokeWidth={stroke} />
-          {/* 習得済 (teal-mint) */}
+          {/* 習得済 (primary mid) */}
           {mastered > 0 && (
-            <circle cx={cx} cy={cy} r={r} fill="none" stroke="#00d5be" strokeWidth={stroke}
+            <circle cx={cx} cy={cy} r={r} fill="none" stroke={colors.primaryMid} strokeWidth={stroke}
               strokeLinecap="butt"
               strokeDasharray={seg(0, mFrac).strokeDasharray}
               strokeDashoffset={seg(0, mFrac).strokeDashoffset}
