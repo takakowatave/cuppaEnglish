@@ -38,10 +38,33 @@ npm run build      # out/ に静的書き出し
 
 ## ネイティブ
 
-`capacitor.config.ts` の `appId` はストア登録後に変えられないので、確定してから追加する。
+Capacitor 8。appId は `app.cuppaenglish`（ストア登録後は変えられない）。`android/` と `ios/` はリポジトリに入っている。
+Google Play は 2026-08-31 以降、新規アプリに Android 16（API 36）以上のターゲットを求める。`android/variables.gradle` は targetSdk 36。
+
+ビルドは Mac で行う（Android Studio と Xcode が必要）。
 
 ```bash
-npx cap add ios
-npx cap add android
+# .env.local に NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY を書いておく（起動時の表現取得に使う）
+npm ci
 npm run build && npx cap sync
+npx cap open android   # Android Studio で実機・エミュレータ実行
+npx cap open ios       # Xcode で実行（初回は Signing の Team を選ぶ）
 ```
+
+### Android のリリース署名
+
+鍵はリポジトリに置かない。`~/keys/cuppaenglish/cuppaenglish-release.jks` に作り、Play App Signing に登録する。
+パスワード類は `~/.gradle/gradle.properties` に書く（値を画面やログに出さない）。
+
+```
+CUPPA_STORE_FILE=/Users/<you>/keys/cuppaenglish/cuppaenglish-release.jks
+CUPPA_STORE_PASSWORD=...
+CUPPA_KEY_ALIAS=cuppaenglish
+CUPPA_KEY_PASSWORD=...
+```
+
+```bash
+cd android && ./gradlew bundleRelease   # app/build/outputs/bundle/release/app-release.aab を Play Console に上げる
+```
+
+ストアに上げるたびに `android/app/build.gradle` の `versionCode` を 1 つ上げる。
