@@ -24,9 +24,17 @@
         "explanation_ja": "予期しない場所で相手に会ったときに使う、軽い驚きを込めた挨拶。ここでの \"fancy\" は「〜とは意外だ／想像してごらん」を意味する動詞用法で、皮肉やユーモアを匂わせた柔らかい響きになる。友人同士の再会でも、あえてすれ違いを装う軽口としても使える。"
       }
     ],
-    "us_equivalent": null,
+    "us_equivalent": "funny running into you here",
     "headword_audio": "/audio/f445ebdb-42ac-4b3a-b813-a66cac5582b0-headword.mp3",
-    "example_audio": "/audio/f445ebdb-42ac-4b3a-b813-a66cac5582b0-example.mp3"
+    "example_audio": "/audio/f445ebdb-42ac-4b3a-b813-a66cac5582b0-example.mp3",
+    "scene_ja": "知り合いに思いがけない場所で会ったときの会話。友だちにも同僚にも使える。",
+    "us_example_en": "Funny running into you here!",
+    "us_example_ja": "こんなところで会うなんて！",
+    "us_note_ja": "fancy を「〜とは驚き」の意味で使うのはイギリス的。アメリカでは funny running into you here や what a surprise がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
@@ -55,7 +63,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/484b178a-501c-4dcd-98ff-ac4cf224ae18-headword.mp3",
-    "example_audio": "/audio/484b178a-501c-4dcd-98ff-ac4cf224ae18-example.mp3"
+    "example_audio": "/audio/484b178a-501c-4dcd-98ff-ac4cf224ae18-example.mp3",
+    "scene_ja": "会話でも書き言葉でも使う。新聞や演説など、少し改まった文章によく出る。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 4,
+    "scenes": null
   },
   {
     "id": "ce4be844-832d-42fd-88d7-14b975de7c02",
@@ -84,7 +100,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/ce4be844-832d-42fd-88d7-14b975de7c02-headword.mp3",
-    "example_audio": "/audio/ce4be844-832d-42fd-88d7-14b975de7c02-example.mp3"
+    "example_audio": "/audio/ce4be844-832d-42fd-88d7-14b975de7c02-example.mp3",
+    "scene_ja": "レストランや来客のもてなしなど、改まった場面で物を勧めるとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使うが、丁寧すぎる響きになる。ふだんは Would you like ~? がふつう。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 4,
+    "scenes": null
   },
   {
     "id": "65c29e30-7350-48d6-a163-3e15155429fe",
@@ -113,7 +137,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/65c29e30-7350-48d6-a163-3e15155429fe-headword.mp3",
-    "example_audio": "/audio/65c29e30-7350-48d6-a163-3e15155429fe-example.mp3"
+    "example_audio": "/audio/65c29e30-7350-48d6-a163-3e15155429fe-example.mp3",
+    "scene_ja": "ほめられて照れながら返すとき。会話でも手紙でも使える。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "d72d8e09-ba48-4d5f-8a05-767cefa0d923",
@@ -142,7 +174,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/d72d8e09-ba48-4d5f-8a05-767cefa0d923-headword.mp3",
-    "example_audio": "/audio/d72d8e09-ba48-4d5f-8a05-767cefa0d923-example.mp3"
+    "example_audio": "/audio/d72d8e09-ba48-4d5f-8a05-767cefa0d923-example.mp3",
+    "scene_ja": "やり方に問題がある人を「根はいい人」とかばうとき。仕事でも私生活でも使う。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "f88b1b9d-34be-4d74-ad5b-94724614f961",
@@ -169,9 +209,17 @@
         "explanation_ja": "「今すぐではないが、いつか役に立つかもしれない」という含みを持つ英国らしい表現。米では \"come in handy\" が普通で、\"come in useful\" はほぼ英国用法。捨てようとしたモノや、地味なスキル、意外な知識について「取っておくと役立つよ」というニュアンスで使う。"
       }
     ],
-    "us_equivalent": null,
+    "us_equivalent": "come in handy",
     "headword_audio": "/audio/f88b1b9d-34be-4d74-ad5b-94724614f961-headword.mp3",
-    "example_audio": "/audio/f88b1b9d-34be-4d74-ad5b-94724614f961-example.mp3"
+    "example_audio": "/audio/f88b1b9d-34be-4d74-ad5b-94724614f961-example.mp3",
+    "scene_ja": "捨てようとした物や、地味な知識・技術を「取っておくと役に立つ」と言うとき。",
+    "us_example_en": "Keep that old cable in case it comes in handy someday.",
+    "us_example_ja": "いつか役に立つかもしれないから、その古いケーブルは取っておいて。",
+    "us_note_ja": "come in useful はイギリス寄りの言い方。アメリカでは come in handy がふつう（イギリスでも使う）。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "e1c8ef01-2220-4c72-8bea-6b183c97c916",
@@ -200,7 +248,15 @@
     ],
     "us_equivalent": "hurry up",
     "headword_audio": "/audio/e1c8ef01-2220-4c72-8bea-6b183c97c916-headword.mp3",
-    "example_audio": "/audio/e1c8ef01-2220-4c72-8bea-6b183c97c916-example.mp3"
+    "example_audio": "/audio/e1c8ef01-2220-4c72-8bea-6b183c97c916-example.mp3",
+    "scene_ja": "友だちや家族との会話。職場でも同僚どうしなら使える。目上の人には使わない。",
+    "us_example_en": "Hurry up, or we'll miss the train.",
+    "us_example_ja": "急がないと電車に乗り遅れるよ。",
+    "us_note_ja": "get a move on はアメリカでも通じるが、イギリスっぽく聞こえる。アメリカでは hurry up がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "924a3aab-b928-414e-a42c-4be95198397d",
@@ -229,7 +285,15 @@
     ],
     "us_equivalent": "take care of someone",
     "headword_audio": "/audio/924a3aab-b928-414e-a42c-4be95198397d-headword.mp3",
-    "example_audio": "/audio/924a3aab-b928-414e-a42c-4be95198397d-example.mp3"
+    "example_audio": "/audio/924a3aab-b928-414e-a42c-4be95198397d-example.mp3",
+    "scene_ja": "人やペット、物の世話を頼むとき。会話でも書き言葉でも使う。",
+    "us_example_en": "Could you take care of my cat while I'm away?",
+    "us_example_ja": "留守の間、猫の世話をしてくれる？",
+    "us_note_ja": "look after はアメリカでも通じるが、take care of のほうがふつう。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "df2b9322-753d-4c0e-bfee-ab2e233004cc",
@@ -258,7 +322,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/df2b9322-753d-4c0e-bfee-ab2e233004cc-headword.mp3",
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "相手に「絶対にやめて」と強く言うとき。親しい相手なら冗談めかしても使う。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "906b1b27-38a6-4b56-8ab3-204c85747419",
@@ -287,7 +359,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/906b1b27-38a6-4b56-8ab3-204c85747419-headword.mp3",
-    "example_audio": "/audio/906b1b27-38a6-4b56-8ab3-204c85747419-example.mp3"
+    "example_audio": "/audio/906b1b27-38a6-4b56-8ab3-204c85747419-example.mp3",
+    "scene_ja": "提案や手直しをしたあと、相手が納得するか確かめるとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。How does that sound? と言うことも多い。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "9829f48f-53dd-4251-91e3-bc38f175ac3c",
@@ -316,7 +396,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/9829f48f-53dd-4251-91e3-bc38f175ac3c-headword.mp3",
-    "example_audio": "/audio/9829f48f-53dd-4251-91e3-bc38f175ac3c-example.mp3"
+    "example_audio": "/audio/9829f48f-53dd-4251-91e3-bc38f175ac3c-example.mp3",
+    "scene_ja": "食べ放題やチケットなど、払った分を楽しみ尽くす話をするとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "c1ec67e9-bda6-4828-afc3-34bef2eef62b",
@@ -345,7 +433,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "しぶしぶ受け入れるときや、話をまとめるときの返事。親しい相手との会話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。Okay then もよく使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "916c75d7-8ab4-41c7-89e7-48b4ee1608da",
@@ -374,7 +470,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/916c75d7-8ab4-41c7-89e7-48b4ee1608da-headword.mp3",
-    "example_audio": "/audio/916c75d7-8ab4-41c7-89e7-48b4ee1608da-example.mp3"
+    "example_audio": "/audio/916c75d7-8ab4-41c7-89e7-48b4ee1608da-example.mp3",
+    "scene_ja": "驚いたり慌てたりしたときのひとこと。乱暴な言葉を避けたいときに。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。Oh my God より穏やかで、少し古風に聞こえる。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "530c42e9-dee8-4345-9329-9d39485053db",
@@ -403,7 +507,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/530c42e9-dee8-4345-9329-9d39485053db-headword.mp3",
-    "example_audio": "/audio/530c42e9-dee8-4345-9329-9d39485053db-example.mp3"
+    "example_audio": "/audio/530c42e9-dee8-4345-9329-9d39485053db-example.mp3",
+    "scene_ja": "相手の遠慮やおわびに「気にしないで」と返すとき。親しい相手との会話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "c7628e5c-f70a-4f9d-aae5-c286425fc4d3",
@@ -432,7 +544,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/c7628e5c-f70a-4f9d-aae5-c286425fc4d3-headword.mp3",
-    "example_audio": "/audio/c7628e5c-f70a-4f9d-aae5-c286425fc4d3-example.mp3"
+    "example_audio": "/audio/c7628e5c-f70a-4f9d-aae5-c286425fc4d3-example.mp3",
+    "scene_ja": "次々に問題が起きていら立ったとき。ひとり言でも使う。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "3fb6650d-eb8b-407f-a6e9-0c67f6596b17",
@@ -461,7 +581,15 @@
     ],
     "us_equivalent": "on vacation",
     "headword_audio": "/audio/3fb6650d-eb8b-407f-a6e9-0c67f6596b17-headword.mp3",
-    "example_audio": "/audio/3fb6650d-eb8b-407f-a6e9-0c67f6596b17-example.mp3"
+    "example_audio": "/audio/3fb6650d-eb8b-407f-a6e9-0c67f6596b17-example.mp3",
+    "scene_ja": "会話でもメールの自動返信でも使う。",
+    "us_example_en": "She's on vacation until next Monday.",
+    "us_example_ja": "彼女は来週の月曜まで休暇中です。",
+    "us_note_ja": "アメリカで holiday は「祝日」の意味が中心なので、on holiday だと伝わりにくいことがある。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "77e1d6d7-fb62-4bf6-9703-7123171d5eb3",
@@ -490,7 +618,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/77e1d6d7-fb62-4bf6-9703-7123171d5eb3-headword.mp3",
-    "example_audio": "/audio/77e1d6d7-fb62-4bf6-9703-7123171d5eb3-example.mp3"
+    "example_audio": "/audio/77e1d6d7-fb62-4bf6-9703-7123171d5eb3-example.mp3",
+    "scene_ja": "物を貸すときや相手を信用しきれないときに「変なまねはするな」と釘を刺す。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "c192df4e-52c9-41cf-8821-a37423dc730a",
@@ -519,7 +655,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/c192df4e-52c9-41cf-8821-a37423dc730a-headword.mp3",
-    "example_audio": "/audio/c192df4e-52c9-41cf-8821-a37423dc730a-example.mp3"
+    "example_audio": "/audio/c192df4e-52c9-41cf-8821-a37423dc730a-example.mp3",
+    "scene_ja": "相手に「やったらただじゃおかない」と念を押すとき。怒っている場面。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "6d82c66d-466d-4eda-9b38-9648071a46cc",
@@ -548,7 +692,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/6d82c66d-466d-4eda-9b38-9648071a46cc-headword.mp3",
-    "example_audio": "/audio/6d82c66d-466d-4eda-9b38-9648071a46cc-example.mp3"
+    "example_audio": "/audio/6d82c66d-466d-4eda-9b38-9648071a46cc-example.mp3",
+    "scene_ja": "急いでいるときに、道をふさぐ人をどかすぶっきらぼうな言い方。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。Move! だけで言うことも多い。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "2aae9136-8165-45e6-89a9-4c15993b37bb",
@@ -577,7 +729,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/2aae9136-8165-45e6-89a9-4c15993b37bb-headword.mp3",
-    "example_audio": "/audio/2aae9136-8165-45e6-89a9-4c15993b37bb-example.mp3"
+    "example_audio": "/audio/2aae9136-8165-45e6-89a9-4c15993b37bb-example.mp3",
+    "scene_ja": "犯罪やいじめなど、社会からなくしたいものの話。ニュースや公式な文章にもよく出る。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "c7fc8154-8c02-4fa5-a820-76e0e86d6d23",
@@ -606,7 +766,15 @@
     ],
     "us_equivalent": "I won't put up with ~",
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "親が子どもを叱るときなど、許さないとはっきり言う場面。",
+    "us_example_en": "I won't put up with that kind of language in this house.",
+    "us_example_ja": "この家でそんな言葉づかいは許しません。",
+    "us_note_ja": "I'm not having it はイギリスの口語らしい言い方。アメリカでは I won't put up with ~ や I won't stand for ~ が近い。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "7a1d372d-f16f-4bbd-b5e6-b310ad7fc12e",
@@ -635,7 +803,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "驚きやいら立ちを強めたいとき。乱暴な言葉を使わずに済む。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "ce6391c0-118b-4135-828d-555a302036b1",
@@ -664,7 +840,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/ce6391c0-118b-4135-828d-555a302036b1-headword.mp3",
-    "example_audio": "/audio/ce6391c0-118b-4135-828d-555a302036b1-example.mp3"
+    "example_audio": "/audio/ce6391c0-118b-4135-828d-555a302036b1-example.mp3",
+    "scene_ja": "我慢の限界を超えて、思い切った行動に出ると宣言するとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "19121759-86d0-4181-af6e-6c91887cd0f2",
@@ -693,7 +877,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/19121759-86d0-4181-af6e-6c91887cd0f2-headword.mp3",
-    "example_audio": "/audio/19121759-86d0-4181-af6e-6c91887cd0f2-example.mp3"
+    "example_audio": "/audio/19121759-86d0-4181-af6e-6c91887cd0f2-example.mp3",
+    "scene_ja": "追ってくる人を振り切る話。風邪や悪い習慣を振り払う意味でも使う。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "86ed87b0-c644-4586-867b-d794c1227ade",
@@ -722,7 +914,15 @@
     ],
     "us_equivalent": "go crazy",
     "headword_audio": "/audio/86ed87b0-c644-4586-867b-d794c1227ade-headword.mp3",
-    "example_audio": "/audio/86ed87b0-c644-4586-867b-d794c1227ade-example.mp3"
+    "example_audio": "/audio/86ed87b0-c644-4586-867b-d794c1227ade-example.mp3",
+    "scene_ja": "退屈やいら立ちで「おかしくなりそう」と大げさに言うとき。",
+    "us_example_en": "I'll go crazy if I have to wait another hour.",
+    "us_example_ja": "あと1時間待たされたら、おかしくなりそう。",
+    "us_note_ja": "アメリカで mad は「怒っている」の意味が中心なので、go mad は「怒り出す」に聞こえることがある。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae",
@@ -751,7 +951,15 @@
     ],
     "us_equivalent": "could use something",
     "headword_audio": "/audio/3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae-headword.mp3",
-    "example_audio": "/audio/3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae-example.mp3"
+    "example_audio": "/audio/3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae-example.mp3",
+    "scene_ja": "「〜が欲しい」を控えめに言うとき。疲れたときの一杯の紅茶など。",
+    "us_example_en": "I could use a cup of tea.",
+    "us_example_ja": "紅茶が1杯あるとありがたいな。",
+    "us_note_ja": "アメリカでは could use ~ がふつう。could do with も通じるがイギリスっぽく聞こえる。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "81ca5116-f053-42b2-8148-61ab50cbb349",
@@ -780,7 +988,15 @@
     ],
     "us_equivalent": "scoot over",
     "headword_audio": "/audio/81ca5116-f053-42b2-8148-61ab50cbb349-headword.mp3",
-    "example_audio": "/audio/81ca5116-f053-42b2-8148-61ab50cbb349-example.mp3"
+    "example_audio": "/audio/81ca5116-f053-42b2-8148-61ab50cbb349-example.mp3",
+    "scene_ja": "ベンチやソファで、座っている人に詰めてもらうとき。親しい相手に。",
+    "us_example_en": "Can you scoot over a bit so I can sit down?",
+    "us_example_ja": "座りたいから、少し詰めてくれる？",
+    "us_note_ja": "budge up はイギリスの口語。アメリカでは scoot over や move over がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d",
@@ -809,7 +1025,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d-headword.mp3",
-    "example_audio": "/audio/559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d-example.mp3"
+    "example_audio": "/audio/559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d-example.mp3",
+    "scene_ja": "勧められたものを控えめに受けるとき。おかわりなど。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "7989a402-4f8b-4c04-a69b-5baa2721b838",
@@ -838,7 +1062,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/7989a402-4f8b-4c04-a69b-5baa2721b838-headword.mp3",
-    "example_audio": "/audio/7989a402-4f8b-4c04-a69b-5baa2721b838-example.mp3"
+    "example_audio": "/audio/7989a402-4f8b-4c04-a69b-5baa2721b838-example.mp3",
+    "scene_ja": "ニュースや警察・裁判の話。日常会話ではあまり使わない。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "written",
+    "formality": 4,
+    "scenes": null
   },
   {
     "id": "b69edcd4-33f2-4f00-ab22-b2e730735dda",
@@ -867,7 +1099,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "信じられない、あきれたという気持ちで問いただすとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "d104a34d-bd57-4c66-95e9-0abf8a497da8",
@@ -896,7 +1136,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/d104a34d-bd57-4c66-95e9-0abf8a497da8-headword.mp3",
-    "example_audio": "/audio/d104a34d-bd57-4c66-95e9-0abf8a497da8-example.mp3"
+    "example_audio": "/audio/d104a34d-bd57-4c66-95e9-0abf8a497da8-example.mp3",
+    "scene_ja": "友だちとの会話で、話をぼかしたいとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "27804114-2a18-4e3a-9944-60e7c34893ea",
@@ -925,7 +1173,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "秘密や悪い知らせを人に知らせずにおく話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "8449ef36-f172-4685-a190-a0f72a4a452f",
@@ -954,7 +1210,15 @@
     ],
     "us_equivalent": "get lost",
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "しつこい相手を追い払うとき。今では冗談めかして言うことが多い。",
+    "us_example_en": "If he asks for money again, tell him to get lost.",
+    "us_example_ja": "また金を貸してと言ってきたら、あっち行けと言ってやって。",
+    "us_note_ja": "go boil your head はイギリスの口語で、少し古風でおどけた響きがある。アメリカでは get lost や take a hike がふつう。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "3c07033a-1ced-4388-8c54-43b2fcb5f15d",
@@ -983,7 +1247,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/3c07033a-1ced-4388-8c54-43b2fcb5f15d-headword.mp3",
-    "example_audio": "/audio/3c07033a-1ced-4388-8c54-43b2fcb5f15d-example.mp3"
+    "example_audio": "/audio/3c07033a-1ced-4388-8c54-43b2fcb5f15d-example.mp3",
+    "scene_ja": "続いている困ったことを止めさせる話。職場や学校のルールなど。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "62b4f40b-ed64-4dca-a1cd-ddd3103b4b01",
@@ -1012,7 +1284,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "電話や来客で話が途切れたあと、続きに戻るとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "6dc18e32-4479-4089-a67c-6e7ac3684e77",
@@ -1041,7 +1321,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/6dc18e32-4479-4089-a67c-6e7ac3684e77-headword.mp3",
-    "example_audio": "/audio/6dc18e32-4479-4089-a67c-6e7ac3684e77-example.mp3"
+    "example_audio": "/audio/6dc18e32-4479-4089-a67c-6e7ac3684e77-example.mp3",
+    "scene_ja": "相手の話で用事を思い出したとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "f44e5cd4-523c-4cc9-b7fa-6bf6d1441bda",
@@ -1070,7 +1358,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "できれば避けたいことを言うとき。否定の文と組み合わせる。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "411b0feb-aaf6-434f-91f3-0bbeef886a26",
@@ -1099,7 +1395,15 @@
     ],
     "us_equivalent": "come to a bad end",
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "無茶をする人の末路を予言するように言うとき。冗談めかすことも多い。",
+    "us_example_en": "If he keeps driving like that, he'll come to a bad end.",
+    "us_example_ja": "あんな運転を続けていたら、ろくな目にあわないよ。",
+    "us_note_ja": "sticky end はイギリスの言い方。アメリカでは come to a bad end や end up in trouble が近い。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "c6a332f3-059d-4406-9b0f-26fddabce0d1",
@@ -1128,7 +1432,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/c6a332f3-059d-4406-9b0f-26fddabce0d1-headword.mp3",
-    "example_audio": "/audio/c6a332f3-059d-4406-9b0f-26fddabce0d1-example.mp3"
+    "example_audio": "/audio/c6a332f3-059d-4406-9b0f-26fddabce0d1-example.mp3",
+    "scene_ja": "悪い仲間や厄介ごとに関わってしまった話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "13461e30-40f3-4faa-9029-af5e785f5b36",
@@ -1157,7 +1469,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/13461e30-40f3-4faa-9029-af5e785f5b36-headword.mp3",
-    "example_audio": "/audio/13461e30-40f3-4faa-9029-af5e785f5b36-example.mp3"
+    "example_audio": "/audio/13461e30-40f3-4faa-9029-af5e785f5b36-example.mp3",
+    "scene_ja": "失恋した友だちを励ますときの定番。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "1cdaf17c-6861-4615-9911-5cc7590ecca3",
@@ -1186,7 +1506,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/1cdaf17c-6861-4615-9911-5cc7590ecca3-headword.mp3",
-    "example_audio": "/audio/1cdaf17c-6861-4615-9911-5cc7590ecca3-example.mp3"
+    "example_audio": "/audio/1cdaf17c-6861-4615-9911-5cc7590ecca3-example.mp3",
+    "scene_ja": "叱ったり、強く言い聞かせたりする前に。目上の人には使わない。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。Now listen や Look here も近い。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "4aebbcfa-6322-4def-9932-228b67208447",
@@ -1215,7 +1543,15 @@
     ],
     "us_equivalent": "a load of nonsense",
     "headword_audio": "/audio/4aebbcfa-6322-4def-9932-228b67208447-headword.mp3",
-    "example_audio": "/audio/4aebbcfa-6322-4def-9932-228b67208447-example.mp3"
+    "example_audio": "/audio/4aebbcfa-6322-4def-9932-228b67208447-example.mp3",
+    "scene_ja": "相手の話や記事を「でたらめだ」と切り捨てるとき。親しい相手との会話。",
+    "us_example_en": "That article is a load of nonsense.",
+    "us_example_ja": "あの記事はでたらめばかりだ。",
+    "us_note_ja": "tosh はイギリスの口語で、アメリカではほとんど使わない。nonsense や garbage がふつう。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "bcd8e361-acdb-40a3-8e83-fb8a4db3c87e",
@@ -1244,7 +1580,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "認めたくないことも含めて「確かにそうだ」と認めるとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "133de761-9dcd-42c0-8411-1e6793b72eb4",
@@ -1273,7 +1617,15 @@
     ],
     "us_equivalent": "keep going",
     "headword_audio": "/audio/133de761-9dcd-42c0-8411-1e6793b72eb4-headword.mp3",
-    "example_audio": "/audio/133de761-9dcd-42c0-8411-1e6793b72eb4-example.mp3"
+    "example_audio": "/audio/133de761-9dcd-42c0-8411-1e6793b72eb4-example.mp3",
+    "scene_ja": "話や作業を続けてもらうとき。割り込んだあとに「どうぞ続けて」と促すときにも。",
+    "us_example_en": "Please go on with your story.",
+    "us_example_ja": "どうぞ話を続けてください。",
+    "us_note_ja": "carry on はアメリカでも通じるが、イギリスでとくによく使う。アメリカでは go on や keep going が多い。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "3f116ecf-008c-4830-b721-11043d67e4b2",
@@ -1302,7 +1654,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/3f116ecf-008c-4830-b721-11043d67e4b2-headword.mp3",
-    "example_audio": "/audio/3f116ecf-008c-4830-b721-11043d67e4b2-example.mp3"
+    "example_audio": "/audio/3f116ecf-008c-4830-b721-11043d67e4b2-example.mp3",
+    "scene_ja": "予定外のことが起きたとき、hadn't counted on ~（〜は計算外だった）の形でよく使う。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "ad6eb64b-0b12-40eb-9d01-855e8f04255c",
@@ -1331,7 +1691,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "細かいけれど正確なことを言うとき。会話でも文章でも。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 4,
+    "scenes": null
   },
   {
     "id": "62c753d0-1526-41bb-b49e-4a048ac4c731",
@@ -1360,7 +1728,15 @@
     ],
     "us_equivalent": "and stuff",
     "headword_audio": "/audio/62c753d0-1526-41bb-b49e-4a048ac4c731-headword.mp3",
-    "example_audio": "/audio/62c753d0-1526-41bb-b49e-4a048ac4c731-example.mp3"
+    "example_audio": "/audio/62c753d0-1526-41bb-b49e-4a048ac4c731-example.mp3",
+    "scene_ja": "友だちとの会話で、話をぼかしたいとき。",
+    "us_example_en": "We need bread and milk and stuff.",
+    "us_example_ja": "パンと牛乳とか買わなきゃ。",
+    "us_note_ja": "and that はイギリスの口語。アメリカでは and stuff や and everything がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "39b86274-b530-4ed5-8b84-711dd3f79e32",
@@ -1389,7 +1765,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/39b86274-b530-4ed5-8b84-711dd3f79e32-headword.mp3",
-    "example_audio": "/audio/39b86274-b530-4ed5-8b84-711dd3f79e32-example.mp3"
+    "example_audio": "/audio/39b86274-b530-4ed5-8b84-711dd3f79e32-example.mp3",
+    "scene_ja": "怒ってしまったことを謝ったり、反省したりするとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "8b80068f-a1e1-4892-b6a2-ab2d83036f69",
@@ -1418,7 +1802,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/8b80068f-a1e1-4892-b6a2-ab2d83036f69-headword.mp3",
-    "example_audio": "/audio/8b80068f-a1e1-4892-b6a2-ab2d83036f69-example.mp3"
+    "example_audio": "/audio/8b80068f-a1e1-4892-b6a2-ab2d83036f69-example.mp3",
+    "scene_ja": "話を切り上げたいときや、そろそろ帰りたいとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "1d91f1d3-e11b-4754-bd24-ad447b5e53ef",
@@ -1447,7 +1839,15 @@
     ],
     "us_equivalent": "be eager to do something",
     "headword_audio": "/audio/1d91f1d3-e11b-4754-bd24-ad447b5e53ef-headword.mp3",
-    "example_audio": "/audio/1d91f1d3-e11b-4754-bd24-ad447b5e53ef-example.mp3"
+    "example_audio": "/audio/1d91f1d3-e11b-4754-bd24-ad447b5e53ef-example.mp3",
+    "scene_ja": "やる気や意欲を伝えるとき。仕事の話でも使える。",
+    "us_example_en": "She's eager to start her new job.",
+    "us_example_ja": "彼女は新しい仕事を始めたくてたまらない。",
+    "us_note_ja": "keen はアメリカではあまり使わない。eager to や really want to がふつう。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "d4013ee7-f4ea-46c8-8f1a-b9c8b771b537",
@@ -1476,7 +1876,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/d4013ee7-f4ea-46c8-8f1a-b9c8b771b537-headword.mp3",
-    "example_audio": "/audio/d4013ee7-f4ea-46c8-8f1a-b9c8b771b537-example.mp3"
+    "example_audio": "/audio/d4013ee7-f4ea-46c8-8f1a-b9c8b771b537-example.mp3",
+    "scene_ja": "相手の知らない事実を付け加えるときや、思い込みをやんわり訂正するとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "66584b89-7f6b-41be-8674-491cda9653a9",
@@ -1505,7 +1913,15 @@
     ],
     "us_equivalent": "I'd better get going",
     "headword_audio": "/audio/66584b89-7f6b-41be-8674-491cda9653a9-headword.mp3",
-    "example_audio": "/audio/66584b89-7f6b-41be-8674-491cda9653a9-example.mp3"
+    "example_audio": "/audio/66584b89-7f6b-41be-8674-491cda9653a9-example.mp3",
+    "scene_ja": "その場を去るときのあいさつ代わり。親しい相手との会話。",
+    "us_example_en": "It's getting dark, so I'd better get going.",
+    "us_example_ja": "暗くなってきたから、そろそろ行かなきゃ。",
+    "us_note_ja": "アメリカでは I'd better get going や I should head out がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "f3010900-88a1-4e20-baa2-e8d3c9ff2df0",
@@ -1534,7 +1950,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/f3010900-88a1-4e20-baa2-e8d3c9ff2df0-headword.mp3",
-    "example_audio": "/audio/f3010900-88a1-4e20-baa2-e8d3c9ff2df0-example.mp3"
+    "example_audio": "/audio/f3010900-88a1-4e20-baa2-e8d3c9ff2df0-example.mp3",
+    "scene_ja": "もったいない、残念だという気持ちを伝えるとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6",
@@ -1563,7 +1987,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6-headword.mp3",
-    "example_audio": "/audio/cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6-example.mp3"
+    "example_audio": "/audio/cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6-example.mp3",
+    "scene_ja": "人や物事を「そっとしておくのが一番」と助言するとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "b78b2175-163b-45ee-a98d-d461519128fd",
@@ -1592,7 +2024,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/b78b2175-163b-45ee-a98d-d461519128fd-headword.mp3",
-    "example_audio": "/audio/b78b2175-163b-45ee-a98d-d461519128fd-example.mp3"
+    "example_audio": "/audio/b78b2175-163b-45ee-a98d-d461519128fd-example.mp3",
+    "scene_ja": "手に入りにくいものを手に入れた話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "f17adf26-2764-483d-8ce8-84512c2a014f",
@@ -1621,7 +2061,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/f17adf26-2764-483d-8ce8-84512c2a014f-headword.mp3",
-    "example_audio": "/audio/f17adf26-2764-483d-8ce8-84512c2a014f-example.mp3"
+    "example_audio": "/audio/f17adf26-2764-483d-8ce8-84512c2a014f-example.mp3",
+    "scene_ja": "失敗や台無しにした話。I messed up. だけで「やらかした」。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "aa338f23-63a2-4597-ac75-7b2c841b7d16",
@@ -1650,7 +2098,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/aa338f23-63a2-4597-ac75-7b2c841b7d16-headword.mp3",
-    "example_audio": "/audio/aa338f23-63a2-4597-ac75-7b2c841b7d16-example.mp3"
+    "example_audio": "/audio/aa338f23-63a2-4597-ac75-7b2c841b7d16-example.mp3",
+    "scene_ja": "作業や手続きを早めてほしいとき。仕事でも使える。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "76183445-1236-4782-b8bd-a2dc3dbca65f",
@@ -1679,7 +2135,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/76183445-1236-4782-b8bd-a2dc3dbca65f-headword.mp3",
-    "example_audio": "/audio/76183445-1236-4782-b8bd-a2dc3dbca65f-example.mp3"
+    "example_audio": "/audio/76183445-1236-4782-b8bd-a2dc3dbca65f-example.mp3",
+    "scene_ja": "感謝や喜びの強さを伝えるとき。お礼のメールにも使える。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "afee68fc-3874-4d9e-b82a-eb39663f8c1b",
@@ -1708,7 +2172,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/afee68fc-3874-4d9e-b82a-eb39663f8c1b-headword.mp3",
-    "example_audio": "/audio/afee68fc-3874-4d9e-b82a-eb39663f8c1b-example.mp3"
+    "example_audio": "/audio/afee68fc-3874-4d9e-b82a-eb39663f8c1b-example.mp3",
+    "scene_ja": "驚いたときのひとこと。今使うと、年配の人のまねのようなおどけた響きになる。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも古風な言い方として通じる。ふだんなら Oh my gosh や Wow。",
+    "era": "old_fashioned",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "95cea5b5-4748-4f66-8cc4-62e268a4e791",
@@ -1737,7 +2209,15 @@
     ],
     "us_equivalent": "all worked up",
     "headword_audio": "/audio/95cea5b5-4748-4f66-8cc4-62e268a4e791-headword.mp3",
-    "example_audio": "/audio/95cea5b5-4748-4f66-8cc4-62e268a4e791-example.mp3"
+    "example_audio": "/audio/95cea5b5-4748-4f66-8cc4-62e268a4e791-example.mp3",
+    "scene_ja": "デートや発表の前など、緊張でそわそわしている様子を言うとき。",
+    "us_example_en": "She was all worked up before her first date.",
+    "us_example_ja": "彼女は初デートの前にそわそわしていた。",
+    "us_note_ja": "all of a flutter はイギリス的で少し古風。アメリカでは all worked up や all excited がふつう。",
+    "era": "dated",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "16476005-d7ed-4ac0-8055-1685f74ee352",
@@ -1766,7 +2246,15 @@
     ],
     "us_equivalent": "I've got to get going",
     "headword_audio": "/audio/16476005-d7ed-4ac0-8055-1685f74ee352-headword.mp3",
-    "example_audio": "/audio/16476005-d7ed-4ac0-8055-1685f74ee352-example.mp3"
+    "example_audio": "/audio/16476005-d7ed-4ac0-8055-1685f74ee352-example.mp3",
+    "scene_ja": "立ち話を切り上げるとき。親しい相手にも少し丁寧な相手にも使える。",
+    "us_example_en": "Great to see you, but I've got to get going.",
+    "us_example_ja": "会えてうれしかったけど、そろそろ行かないと。",
+    "us_note_ja": "アメリカでは I've got to get going や I've got to run がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "f96d7d75-6124-4509-a338-af6412fbb72b",
@@ -1795,7 +2283,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/f96d7d75-6124-4509-a338-af6412fbb72b-headword.mp3",
-    "example_audio": "/audio/f96d7d75-6124-4509-a338-af6412fbb72b-example.mp3"
+    "example_audio": "/audio/f96d7d75-6124-4509-a338-af6412fbb72b-example.mp3",
+    "scene_ja": "ある出来事を境に、元に戻らなくなった話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "8aec7e33-7ffa-434c-9ec7-b36782a08227",
@@ -1824,7 +2320,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/8aec7e33-7ffa-434c-9ec7-b36782a08227-headword.mp3",
-    "example_audio": "/audio/8aec7e33-7ffa-434c-9ec7-b36782a08227-example.mp3"
+    "example_audio": "/audio/8aec7e33-7ffa-434c-9ec7-b36782a08227-example.mp3",
+    "scene_ja": "仕事や学校を1年休んで、旅行や別のことをする話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "0c1b5536-dc3c-4864-9098-be24f529cdf1",
@@ -1853,7 +2357,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/0c1b5536-dc3c-4864-9098-be24f529cdf1-headword.mp3",
-    "example_audio": "/audio/0c1b5536-dc3c-4864-9098-be24f529cdf1-example.mp3"
+    "example_audio": "/audio/0c1b5536-dc3c-4864-9098-be24f529cdf1-example.mp3",
+    "scene_ja": "危ないものから離れるよう注意するとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "e4c650ea-73bc-4efe-a934-d068e12ef120",
@@ -1882,7 +2394,15 @@
     ],
     "us_equivalent": "though",
     "headword_audio": "/audio/e4c650ea-73bc-4efe-a934-d068e12ef120-headword.mp3",
-    "example_audio": "/audio/e4c650ea-73bc-4efe-a934-d068e12ef120-example.mp3"
+    "example_audio": "/audio/e4c650ea-73bc-4efe-a934-d068e12ef120-example.mp3",
+    "scene_ja": "今言ったことに注意や補足を付け足すとき。会話のつなぎに。",
+    "us_example_en": "The weather wasn't great, though.",
+    "us_example_ja": "天気はいまいちだったけどね。",
+    "us_note_ja": "mind you はイギリスの口語。アメリカでは文末の though や then again が近い。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "66d1ec24-c07b-4c1b-80ca-419741023ba0",
@@ -1911,7 +2431,15 @@
     ],
     "us_equivalent": "be crazy to do something",
     "headword_audio": "/audio/66d1ec24-c07b-4c1b-80ca-419741023ba0-headword.mp3",
-    "example_audio": "/audio/66d1ec24-c07b-4c1b-80ca-419741023ba0-example.mp3"
+    "example_audio": "/audio/66d1ec24-c07b-4c1b-80ca-419741023ba0-example.mp3",
+    "scene_ja": "無茶なことをしようとする人を止めるとき。",
+    "us_example_en": "You'd be crazy to drive in this snow.",
+    "us_example_ja": "この雪の中を運転するなんてどうかしてるよ。",
+    "us_note_ja": "アメリカで mad は「怒っている」の意味が中心。「どうかしている」なら crazy を使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "e2364c35-6be6-4e43-9491-5866777d8e7b",
@@ -1940,7 +2468,15 @@
     ],
     "us_equivalent": "I could lose my job for that",
     "headword_audio": "/audio/e2364c35-6be6-4e43-9491-5866777d8e7b-headword.mp3",
-    "example_audio": "/audio/e2364c35-6be6-4e43-9491-5866777d8e7b-example.mp3"
+    "example_audio": "/audio/e2364c35-6be6-4e43-9491-5866777d8e7b-example.mp3",
+    "scene_ja": "規則を理由に頼みを断るとき。店員や係員のせりふによく出る。",
+    "us_example_en": "I could lose my job if I let you in without a ticket.",
+    "us_example_ja": "チケットなしで入れたら、クビになりかねません。",
+    "us_note_ja": "アメリカにはぴったりの決まり文句がなく、I could lose my job ~ のように言う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "db3f4465-1499-4083-a391-31e74080b182",
@@ -1969,7 +2505,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/db3f4465-1499-4083-a391-31e74080b182-headword.mp3",
-    "example_audio": "/audio/db3f4465-1499-4083-a391-31e74080b182-example.mp3"
+    "example_audio": "/audio/db3f4465-1499-4083-a391-31e74080b182-example.mp3",
+    "scene_ja": "書類や手続きが整っているかを確かめる場面。空港や役所など。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 4,
+    "scenes": null
   },
   {
     "id": "3df0dbcc-99a4-4542-a047-be375fd00d5f",
@@ -1998,7 +2542,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/3df0dbcc-99a4-4542-a047-be375fd00d5f-headword.mp3",
-    "example_audio": "/audio/3df0dbcc-99a4-4542-a047-be375fd00d5f-example.mp3"
+    "example_audio": "/audio/3df0dbcc-99a4-4542-a047-be375fd00d5f-example.mp3",
+    "scene_ja": "パーティーや会議をこっそり抜け出す話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "d6581987-4020-45fe-affd-e33019b0f38c",
@@ -2027,7 +2579,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/d6581987-4020-45fe-affd-e33019b0f38c-headword.mp3",
-    "example_audio": "/audio/d6581987-4020-45fe-affd-e33019b0f38c-example.mp3"
+    "example_audio": "/audio/d6581987-4020-45fe-affd-e33019b0f38c-example.mp3",
+    "scene_ja": "ほかに手がないので「〜しようか」と決めるとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "750b8e01-93e5-4502-aeb6-7f19731b6836",
@@ -2056,7 +2616,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/750b8e01-93e5-4502-aeb6-7f19731b6836-headword.mp3",
-    "example_audio": "/audio/750b8e01-93e5-4502-aeb6-7f19731b6836-example.mp3"
+    "example_audio": "/audio/750b8e01-93e5-4502-aeb6-7f19731b6836-example.mp3",
+    "scene_ja": "秘密を守る、余計なことを言わないという話。くだけた言い方。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "803aaa60-e37c-436a-8365-448ef6655dfc",
@@ -2085,7 +2653,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/803aaa60-e37c-436a-8365-448ef6655dfc-headword.mp3",
-    "example_audio": "/audio/803aaa60-e37c-436a-8365-448ef6655dfc-example.mp3"
+    "example_audio": "/audio/803aaa60-e37c-436a-8365-448ef6655dfc-example.mp3",
+    "scene_ja": "感想をはっきり伝える前置き。ほめるときにも批判するときにも。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使うが、少しかしこまった響き。ふだんは I have to say がよく使われる。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209",
@@ -2114,7 +2690,15 @@
     ],
     "us_equivalent": "hey",
     "headword_audio": "/audio/1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209-headword.mp3",
-    "example_audio": "/audio/1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209-example.mp3"
+    "example_audio": "/audio/1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209-example.mp3",
+    "scene_ja": "人の注意を引くとき。今使うと、昔の上流階級のまねのような響きになる。",
+    "us_example_en": "Hey, isn't that your brother over there?",
+    "us_example_ja": "ねえ、あそこにいるのは君のお兄さんじゃない？",
+    "us_note_ja": "アメリカでは使わない。イギリスでも今は古風に聞こえる。",
+    "era": "old_fashioned",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "71c0590a-fc9f-4aa9-ba3a-3571035d8f90",
@@ -2143,7 +2727,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/71c0590a-fc9f-4aa9-ba3a-3571035d8f90-headword.mp3",
-    "example_audio": "/audio/71c0590a-fc9f-4aa9-ba3a-3571035d8f90-example.mp3"
+    "example_audio": "/audio/71c0590a-fc9f-4aa9-ba3a-3571035d8f90-example.mp3",
+    "scene_ja": "脅したり圧力をかけたりして、人に無理やり何かをさせた話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "2c8b39c6-f647-4ef7-a699-ebec80316526",
@@ -2172,7 +2764,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/2c8b39c6-f647-4ef7-a699-ebec80316526-headword.mp3",
-    "example_audio": "/audio/2c8b39c6-f647-4ef7-a699-ebec80316526-example.mp3"
+    "example_audio": "/audio/2c8b39c6-f647-4ef7-a699-ebec80316526-example.mp3",
+    "scene_ja": "相手の遠回しな質問の意図をくんで答えるとき。少し冷ややかに聞こえることもある。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "2589be90-3425-4c80-a0e9-e35b035bdbaf",
@@ -2201,7 +2801,15 @@
     ],
     "us_equivalent": "you're all set",
     "headword_audio": "/audio/2589be90-3425-4c80-a0e9-e35b035bdbaf-headword.mp3",
-    "example_audio": "/audio/2589be90-3425-4c80-a0e9-e35b035bdbaf-example.mp3"
+    "example_audio": "/audio/2589be90-3425-4c80-a0e9-e35b035bdbaf-example.mp3",
+    "scene_ja": "店員が客に「これで終わりです」と伝えるとき。美容院やレジなど。",
+    "us_example_en": "You're all set, you can pay at the front.",
+    "us_example_ja": "これで終わりです、お会計は入口でどうぞ。",
+    "us_note_ja": "アメリカのお店では You're all set がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "e7d873c3-43f9-4956-a03d-d05a4b2034ff",
@@ -2230,7 +2838,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/e7d873c3-43f9-4956-a03d-d05a4b2034ff-headword.mp3",
-    "example_audio": "/audio/e7d873c3-43f9-4956-a03d-d05a4b2034ff-example.mp3"
+    "example_audio": "/audio/e7d873c3-43f9-4956-a03d-d05a4b2034ff-example.mp3",
+    "scene_ja": "相手の様子がおかしいときに、何があったか聞く。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。アメリカでは「やあ」というあいさつとしてもよく使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d",
@@ -2259,7 +2875,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d-headword.mp3",
-    "example_audio": "/audio/d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d-example.mp3"
+    "example_audio": "/audio/d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d-example.mp3",
+    "scene_ja": "きっとそうだと思うことを言うとき。I bet! だけなら相づち。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "f54b9006-0509-4d11-8a0c-85b1f9f98749",
@@ -2288,7 +2912,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/f54b9006-0509-4d11-8a0c-85b1f9f98749-headword.mp3",
-    "example_audio": "/audio/f54b9006-0509-4d11-8a0c-85b1f9f98749-example.mp3"
+    "example_audio": "/audio/f54b9006-0509-4d11-8a0c-85b1f9f98749-example.mp3",
+    "scene_ja": "思いついた提案を切り出すとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "d95a8510-2e41-4041-a62d-b6818d875f9f",
@@ -2317,7 +2949,15 @@
     ],
     "us_equivalent": "really useful",
     "headword_audio": "/audio/d95a8510-2e41-4041-a62d-b6818d875f9f-headword.mp3",
-    "example_audio": "/audio/d95a8510-2e41-4041-a62d-b6818d875f9f-example.mp3"
+    "example_audio": "/audio/d95a8510-2e41-4041-a62d-b6818d875f9f-example.mp3",
+    "scene_ja": "友だちとの会話で「すごく便利」と言うとき。",
+    "us_example_en": "This app is super useful for learning new words.",
+    "us_example_ja": "このアプリ、新しい単語を覚えるのにすごく便利。",
+    "us_note_ja": "dead で強めるのはイギリスの口語。アメリカでは super や really がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "645bd93c-2042-4969-b310-3b8569dfa87f",
@@ -2346,7 +2986,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/645bd93c-2042-4969-b310-3b8569dfa87f-headword.mp3",
-    "example_audio": "/audio/645bd93c-2042-4969-b310-3b8569dfa87f-example.mp3"
+    "example_audio": "/audio/645bd93c-2042-4969-b310-3b8569dfa87f-example.mp3",
+    "scene_ja": "服装や物、考え方がはやらなくなった話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも使う。go out of style もよく使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "e9956082-b98a-44cd-a899-b58f47d6be9a",
@@ -2375,7 +3023,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/e9956082-b98a-44cd-a899-b58f47d6be9a-headword.mp3",
-    "example_audio": "/audio/e9956082-b98a-44cd-a899-b58f47d6be9a-example.mp3"
+    "example_audio": "/audio/e9956082-b98a-44cd-a899-b58f47d6be9a-example.mp3",
+    "scene_ja": "相手を否定しすぎないように前置きしてから、本題を言うとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "5f7015be-1026-4ebe-b790-ea89cf70c5ea",
@@ -2404,7 +3060,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/5f7015be-1026-4ebe-b790-ea89cf70c5ea-headword.mp3",
-    "example_audio": "/audio/5f7015be-1026-4ebe-b790-ea89cf70c5ea-example.mp3"
+    "example_audio": "/audio/5f7015be-1026-4ebe-b790-ea89cf70c5ea-example.mp3",
+    "scene_ja": "お礼を言われたときの気さくな返事。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "09c88785-772a-4f63-b4ff-b10b7879438f",
@@ -2433,7 +3097,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/09c88785-772a-4f63-b4ff-b10b7879438f-headword.mp3",
-    "example_audio": "/audio/09c88785-772a-4f63-b4ff-b10b7879438f-example.mp3"
+    "example_audio": "/audio/09c88785-772a-4f63-b4ff-b10b7879438f-example.mp3",
+    "scene_ja": "危険なものや個人情報が悪用される心配を話すとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "db3aea73-4dbc-44e1-bbe0-237ddb95cae2",
@@ -2462,7 +3134,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/db3aea73-4dbc-44e1-bbe0-237ddb95cae2-headword.mp3",
-    "example_audio": "/audio/db3aea73-4dbc-44e1-bbe0-237ddb95cae2-example.mp3"
+    "example_audio": "/audio/db3aea73-4dbc-44e1-bbe0-237ddb95cae2-example.mp3",
+    "scene_ja": "「それで十分」と伝えるとき。言い方しだいで「もうやめなさい」にもなる。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191",
@@ -2491,7 +3171,15 @@
     ],
     "us_equivalent": "no worries",
     "headword_audio": "/audio/4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191-headword.mp3",
-    "example_audio": "/audio/4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191-example.mp3"
+    "example_audio": "/audio/4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191-example.mp3",
+    "scene_ja": "相手の心配を軽く打ち消すとき。",
+    "us_example_en": "No worries, I've got a spare umbrella.",
+    "us_example_ja": "心配いらないよ、予備の傘があるから。",
+    "us_note_ja": "アメリカでは No worries や Don't worry about it がふつう。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 2,
+    "scenes": null
   },
   {
     "id": "593e678d-c922-4c07-aa00-c175f37b60cf",
@@ -2520,7 +3208,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": null,
-    "example_audio": null
+    "example_audio": null,
+    "scene_ja": "新しい方法や製品を試してみた話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "b50ae7f8-7dbc-4cb6-af91-8f8619529ba7",
@@ -2549,7 +3245,15 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/b50ae7f8-7dbc-4cb6-af91-8f8619529ba7-headword.mp3",
-    "example_audio": "/audio/b50ae7f8-7dbc-4cb6-af91-8f8619529ba7-example.mp3"
+    "example_audio": "/audio/b50ae7f8-7dbc-4cb6-af91-8f8619529ba7-example.mp3",
+    "scene_ja": "緊張している人を励ますとき。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   },
   {
     "id": "8576cfca-7770-4122-aaab-417d4328a480",
@@ -2578,7 +3282,15 @@
     ],
     "us_equivalent": "how's it going",
     "headword_audio": "/audio/8576cfca-7770-4122-aaab-417d4328a480-headword.mp3",
-    "example_audio": "/audio/8576cfca-7770-4122-aaab-417d4328a480-example.mp3"
+    "example_audio": "/audio/8576cfca-7770-4122-aaab-417d4328a480-example.mp3",
+    "scene_ja": "具合が悪そうな人を気づかうとき。イギリスではあいさつ代わりにも使う。",
+    "us_example_en": "You look a bit pale, are you okay?",
+    "us_example_ja": "ちょっと顔色が悪いけど、大丈夫？",
+    "us_note_ja": "体調を気づかうならアメリカでは Are you okay? がふつう。あいさつなら How's it going? が近い。",
+    "era": "standard",
+    "mode": "spoken",
+    "formality": 1,
+    "scenes": null
   },
   {
     "id": "adc669f3-6411-4599-9fee-60787e79837d",
@@ -2607,6 +3319,14 @@
     ],
     "us_equivalent": null,
     "headword_audio": "/audio/adc669f3-6411-4599-9fee-60787e79837d-headword.mp3",
-    "example_audio": "/audio/adc669f3-6411-4599-9fee-60787e79837d-example.mp3"
+    "example_audio": "/audio/adc669f3-6411-4599-9fee-60787e79837d-example.mp3",
+    "scene_ja": "大勢の中から一人を選んで、ほめたり責めたりする話。",
+    "us_example_en": null,
+    "us_example_ja": null,
+    "us_note_ja": "アメリカでも同じように使う。",
+    "era": "standard",
+    "mode": "both",
+    "formality": 3,
+    "scenes": null
   }
 ]
