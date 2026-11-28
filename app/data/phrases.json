@@ -1,0 +1,89 @@
+[
+  {
+    "id": "f445ebdb-42ac-4b3a-b813-a66cac5582b0",
+    "volume": 1,
+    "position": 1,
+    "phrase": "fancy seeing you here",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "こんなところで会うとは",
+    "meaning_en": "what a surprise to run into you here",
+    "explanation_ja": "予期しない場所で相手に会ったときに使う、軽い驚きを込めた挨拶。ここでの \"fancy\" は「〜とは意外だ／想像してごらん」を意味する動詞用法で、皮肉やユーモアを匂わせた柔らかい響きになる。友人同士の再会でも、あえてすれ違いを装う軽口としても使える。",
+    "explanation_en": "A light, faintly humorous greeting used when you unexpectedly bump into someone. \"fancy\" here is used as an exclamatory verb meaning \"imagine that / how surprising\".",
+    "example_en": "Fancy seeing you here!",
+    "example_ja": "こんなところで会うなんて！",
+    "senses": [
+      {
+        "sense_id": "635357c5-9c47-4fe7-b789-07295507d983",
+        "example_en": "Fancy seeing you here!",
+        "example_ja": "こんなところで会うなんて！",
+        "meaning_en": "what a surprise to run into you here",
+        "meaning_ja": "こんなところで会うとは",
+        "explanation_en": "A light, faintly humorous greeting used when you unexpectedly bump into someone. \"fancy\" here is used as an exclamatory verb meaning \"imagine that / how surprising\".",
+        "explanation_ja": "予期しない場所で相手に会ったときに使う、軽い驚きを込めた挨拶。ここでの \"fancy\" は「〜とは意外だ／想像してごらん」を意味する動詞用法で、皮肉やユーモアを匂わせた柔らかい響きになる。友人同士の再会でも、あえてすれ違いを装う軽口としても使える。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
+    "volume": 1,
+    "position": 2,
+    "phrase": "precious little",
+    "type": "collocation",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "ほとんど〜ない、わずかしかない",
+    "meaning_en": "very little; hardly any",
+    "explanation_ja": "\"precious\" は本来「大切な」だが、\"little\" や \"few\" の前で強意副詞として使われ、「わずかしか〜ない・ほとんど〜ない」の意味になる。会話でも書き言葉でも使われるが、やや格調高い響きがあり、フォーマルな新聞・政治スピーチ・文学作品でよく見られる。単に \"very little\" と言うより「本来あるべきものが少ない」という残念さや皮肉のニュアンスが加わる。",
+    "explanation_en": "Here \"precious\" works as an intensifier before \"little\" or \"few\", meaning \"very little\" or \"hardly any\", often with an undertone of regret or irony that there should have been more.",
+    "example_en": "We had precious little time to prepare for the meeting.",
+    "example_ja": "打ち合わせの準備時間はほとんどなかった。",
+    "senses": [
+      {
+        "sense_id": "099bf8b4-8220-48a5-aed8-ea1438e1429c",
+        "example_en": "We had precious little time to prepare for the meeting.",
+        "example_ja": "打ち合わせの準備時間はほとんどなかった。",
+        "meaning_en": "very little; hardly any",
+        "meaning_ja": "ほとんど〜ない、わずかしかない",
+        "explanation_en": "Here \"precious\" works as an intensifier before \"little\" or \"few\", meaning \"very little\" or \"hardly any\", often with an undertone of regret or irony that there should have been more.",
+        "explanation_ja": "\"precious\" は本来「大切な」だが、\"little\" や \"few\" の前で強意副詞として使われ、「わずかしか〜ない・ほとんど〜ない」の意味になる。会話でも書き言葉でも使われるが、やや格調高い響きがあり、フォーマルな新聞・政治スピーチ・文学作品でよく見られる。単に \"very little\" と言うより「本来あるべきものが少ない」という残念さや皮肉のニュアンスが加わる。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  },
+  {
+    "id": "ce4be844-832d-42fd-88d7-14b975de7c02",
+    "volume": 1,
+    "position": 3,
+    "phrase": "would you care for something",
+    "type": "fixed_expression",
+    "register": "neutral",
+    "locale": null,
+    "meaning_ja": "〜はいかがですか",
+    "meaning_en": "would you like something (polite offer)",
+    "explanation_ja": "物や飲食物を丁寧に勧めるときの定型表現。\"do you want ~?\" や \"would you like ~?\" よりさらに格式張った響きで、レストラン・執事・年配の人物のセリフによく登場する。日常会話ではやや古風だが、フォーマルな場面や、真剣な話の途中で唐突にキャンディを差し出すようなお茶目な使い方でも今も生きている。",
+    "explanation_en": "A formal, gently old-fashioned way of offering something. Slightly more polished than \"would you like ~?\", common in restaurants, in the mouth of butlers or elderly characters, or used humorously to lighten a tense moment.",
+    "example_en": "Would you care for a cup of tea before we begin?",
+    "example_ja": "始める前に、お茶はいかがですか。",
+    "senses": [
+      {
+        "sense_id": "2aef41fb-1962-4d65-b1f7-a20131fda983",
+        "example_en": "Would you care for a cup of tea before we begin?",
+        "example_ja": "始める前に、お茶はいかがですか。",
+        "meaning_en": "would you like something (polite offer)",
+        "meaning_ja": "〜はいかがですか",
+        "explanation_en": "A formal, gently old-fashioned way of offering something. Slightly more polished than \"would you like ~?\", common in restaurants, in the mouth of butlers or elderly characters, or used humorously to lighten a tense moment.",
+        "explanation_ja": "物や飲食物を丁寧に勧めるときの定型表現。\"do you want ~?\" や \"would you like ~?\" よりさらに格式張った響きで、レストラン・執事・年配の人物のセリフによく登場する。日常会話ではやや古風だが、フォーマルな場面や、真剣な話の途中で唐突にキャンディを差し出すようなお茶目な使い方でも今も生きている。"
+      }
+    ],
+    "us_equivalent": null,
+    "headword_audio": null,
+    "example_audio": null
+  }
+]

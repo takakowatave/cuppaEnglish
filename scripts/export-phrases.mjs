@@ -1,0 +1,106 @@
+#!/usr/bin/env node
+// RootLink の Supabase から Cuppa デッキの表現を書き出し、アプリに同梱する。
+//   - app/data/phrases.json  : 表現データ
+//   - public/audio/*.mp3     : 見出し語・例文の音声 (既に生成済みのものだけ)
+//
+// 使い方:
+//   SUPABASE_URL=... SUPABASE_ANON_KEY=... node scripts/export-phrases.mjs
+// キーはコマンドラインに直接書かず、env ファイル等から読み込むこと。
+// 読むのは公開読み取りのテーブル・公開バケットだけ (anon / publishable key で足りる)。
+
+import { mkdir, writeFile, access } from 'node:fs/promises'
+import path from 'node:path'
+
+const DECK_SLUG = 'cuppa-british-english'
+const VOLUME = 1
+
+const SUPABASE_URL = process.env.SUPABASE_URL
+const KEY = process.env.SUPABASE_ANON_KEY
+if (!SUPABASE_URL || !KEY) {
+  console.error('SUPABASE_URL / SUPABASE_ANON_KEY が未設定です')
+  process.exit(1)
+}
+
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+const audioDir = path.join(root, 'public', 'audio')
+
+async function rest(query) {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${query}`, {
+    headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },
+  })
+  if (!res.ok) throw new Error(`${res.status} ${await res.text()}`)
+  return res.json()
+}
+
+async function exists(p) {
+  try { await access(p); return true } catch { return false }
+}
+
+// audio_path は "phrase-audio/<id>.mp3" 形式 (先頭がバケット名)。
+async function downloadAudio(storagePath, fileName) {
+  if (!storagePath) return null
+  const dest = path.join(audioDir, fileName)
+  if (!(await exists(dest))) {
+    const res = await fetch(`${SUPABASE_URL}/storage/v1/object/public/${storagePath}`)
+    if (!res.ok) {
+      console.warn(`音声取得失敗 ${storagePath}: ${res.status}`)
+      return null
+    }
+    await writeFile(dest, Buffer.from(await res.arrayBuffer()))
+  }
+  return `/audio/${fileName}`
+}
+
+const decks = await rest(`decks?select=id&slug=eq.${DECK_SLUG}&limit=1`)
+if (decks.length === 0) throw new Error(`deck ${DECK_SLUG} が見つかりません`)
+const deckId = decks[0].id
+
+const rows = await rest(
+  `deck_words?select=position,phrase_card_id&deck_id=eq.${deckId}&phrase_card_id=not.is.null&order=position.asc&limit=1000`,
+)
+const ids = rows.map((r) => r.phrase_card_id)
+
+const cards = []
+for (let i = 0; i < ids.length; i += 50) {
+  const chunk = ids.slice(i, i + 50)
+  const got = await rest(
+    `phrase_cards?select=id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason&id=in.(${chunk.join(',')})&limit=50`,
+  )
+  cards.push(...got)
+}
+const byId = new Map(cards.map((c) => [c.id, c]))
+
+await mkdir(audioDir, { recursive: true })
+
+const phrases = []
+let missingAudio = 0
+for (const row of rows) {
+  const c = byId.get(row.phrase_card_id)
+  if (!c || c.skip_reason) continue
+  const headwordAudio = await downloadAudio(c.headword_audio_path, `${c.id}-headword.mp3`)
+  const exampleAudio = await downloadAudio(c.audio_path, `${c.id}-example.mp3`)
+  if (!headwordAudio || !exampleAudio) missingAudio++
+  phrases.push({
+    id: c.id,
+    volume: VOLUME,
+    position: row.position,
+    phrase: c.phrase,
+    type: c.type,
+    register: c.register,
+    locale: c.locale,
+    meaning_ja: c.meaning_ja,
+    meaning_en: c.meaning_en,
+    explanation_ja: c.explanation_ja,
+    explanation_en: c.explanation_en,
+    example_en: c.example_en,
+    example_ja: c.example_ja,
+    senses: c.senses,
+    us_equivalent: c.us_equivalent,
+    headword_audio: headwordAudio,
+    example_audio: exampleAudio,
+  })
+}
+
+await mkdir(path.join(root, 'app', 'data'), { recursive: true })
+await writeFile(path.join(root, 'app', 'data', 'phrases.json'), JSON.stringify(phrases, null, 2) + '\n')
+console.log(`表現 ${phrases.length} 件を書き出しました (音声が欠けている表現: ${missingAudio} 件)`)
