@@ -6,7 +6,8 @@ import CardShell from '@/components/CardShell'
 import CardHeader from '@/components/CardHeader'
 import SenseRow from '@/components/SenseRow'
 import Badge from '@/components/Badge'
-import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, pickLabel } from '@/lib/phraseLabels'
+import PhraseExplanation from '@/components/PhraseExplanation'
+import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, ERA_LABEL, MODE_LABEL, FORMALITY_LABEL, pickLabel } from '@/lib/phraseLabels'
 import { displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAudio } from '@/lib/useAudio'
 import type { Phrase, PhraseSense } from '@/types/Phrase'
@@ -38,7 +39,12 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
     : null
   const localeLabel = pickLabel(LOCALE_LABEL, phrase.locale, LOCALE)
   const highlights = phraseHighlightTerms(phrase.phrase)
-  const usEquivalent = phrase.locale === 'en-GB' ? phrase.us_equivalent : null
+  // 新しさ・口語/文語・硬さ。硬さが入っていれば旧 register ラベルより優先する
+  const eraLabel = phrase.era ? ERA_LABEL[phrase.era] : null
+  const modeLabel = phrase.mode ? MODE_LABEL[phrase.mode] : null
+  const formalityLabel = phrase.formality ? FORMALITY_LABEL[phrase.formality] : null
+  const labels = [typeLabel, localeLabel, eraLabel, modeLabel, formalityLabel ?? registerLabel]
+    .filter((l): l is string => !!l)
 
   return (
     <div className="bg-surface">
@@ -50,11 +56,9 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
           headingLevel="h1"
         />
 
-        {(typeLabel || localeLabel || registerLabel) && (
+        {labels.length > 0 && (
           <div className="flex flex-wrap items-center gap-2 mb-2">
-            {typeLabel && <Badge>{typeLabel}</Badge>}
-            {localeLabel && <Badge>{localeLabel}</Badge>}
-            {registerLabel && <Badge>{registerLabel}</Badge>}
+            {labels.map((l) => <Badge key={l}>{l}</Badge>)}
           </div>
         )}
 
@@ -72,12 +76,12 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
                 onPlayExample={hasExampleAudio ? example.play : undefined}
                 highlights={highlights}
                 phrase={phrase.phrase}
-                explanation={sense.explanation_ja ?? sense.explanation_en}
-                usEquivalent={idx === 0 ? usEquivalent : null}
               />
             )
           })}
         </div>
+
+        <PhraseExplanation phrase={phrase} />
       </CardShell>
     </div>
   )

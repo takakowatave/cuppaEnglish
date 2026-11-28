@@ -11,6 +11,7 @@ import { MdArrowBackIosNew } from 'react-icons/md'
 import Button from '@/components/Button'
 import ModalShell from '@/components/ModalShell'
 import PhraseDetail from '@/components/PhraseDetail'
+import PhraseExplanation from '@/components/PhraseExplanation'
 import { colors } from '@/lib/colors'
 import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
@@ -141,6 +142,7 @@ function CardView({
   autoPlayHeadwordAudio?: boolean
 }) {
   const [revealed, setRevealed] = useState(false)
+  const phrase = getPhrase(card.id)
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
   const q = messages[locale].quiz
@@ -214,6 +216,13 @@ function CardView({
         {revealed && card.exampleJa && (
           <p className="text-gray-600 text-base mt-2 leading-relaxed">{renderJaHighlighted(card.exampleJa)}</p>
         )}
+        {revealed && (
+          <div className="mt-5 pt-4 border-t border-line">
+            <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
+            <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+            {phrase && <PhraseExplanation phrase={phrase} />}
+          </div>
+        )}
       </div>
     )
   }
@@ -266,6 +275,7 @@ function CardView({
                     {card.exampleJa && <p className="text-gray-400 mt-1.5 leading-relaxed">{card.exampleJa}</p>}
                   </div>
                 )}
+                {phrase && <PhraseExplanation phrase={phrase} />}
               </div>
             )}
           </div>

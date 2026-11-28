@@ -41,7 +41,18 @@ type PhraseCardRow = {
   audio_path: string | null
   headword_audio_path: string | null
   skip_reason: string | null
+  us_example_en?: string | null
+  us_example_ja?: string | null
+  us_note_ja?: string | null
+  scene_ja?: string | null
+  era?: Phrase['era']
+  mode?: Phrase['mode']
+  formality?: number | null
 }
+
+const BASE_COLUMNS = 'id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason'
+// 解説強化の列。phrase_cards に未追加の間は PostgREST が 400 を返すので、そのときは BASE_COLUMNS で取り直す
+const EXTRA_COLUMNS = 'us_example_en,us_example_ja,us_note_ja,scene_ja,era,mode,formality'
 
 async function rest<T>(query: string, signal: AbortSignal): Promise<T> {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${query}`, {
@@ -67,13 +78,22 @@ async function fetchRemote(): Promise<Phrase[] | null> {
       `deck_words?select=position,phrase_card_id&deck_id=eq.${decks[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=1000`,
       controller.signal,
     )
-    const cards: PhraseCardRow[] = []
-    for (let i = 0; i < rows.length; i += 50) {
-      const ids = rows.slice(i, i + 50).map((r) => r.phrase_card_id)
-      cards.push(...await rest<PhraseCardRow[]>(
-        `phrase_cards?select=id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason&id=in.(${ids.join(',')})&limit=50`,
-        controller.signal,
-      ))
+    const fetchCards = async (columns: string) => {
+      const out: PhraseCardRow[] = []
+      for (let i = 0; i < rows.length; i += 50) {
+        const ids = rows.slice(i, i + 50).map((r) => r.phrase_card_id)
+        out.push(...await rest<PhraseCardRow[]>(
+          `phrase_cards?select=${columns}&id=in.(${ids.join(',')})&limit=50`,
+          controller.signal,
+        ))
+      }
+      return out
+    }
+    let cards: PhraseCardRow[]
+    try {
+      cards = await fetchCards(`${BASE_COLUMNS},${EXTRA_COLUMNS}`)
+    } catch {
+      cards = await fetchCards(BASE_COLUMNS)
     }
     const byId = new Map(cards.map((c) => [c.id, c]))
     const bundledById = new Map(BUNDLED_PHRASES.map((p) => [p.id, p]))
@@ -100,6 +120,13 @@ async function fetchRemote(): Promise<Phrase[] | null> {
         us_equivalent: c.us_equivalent,
         headword_audio: local?.headword_audio ?? storageUrl(c.headword_audio_path),
         example_audio: local?.example_audio ?? storageUrl(c.audio_path),
+        us_example_en: c.us_example_en ?? null,
+        us_example_ja: c.us_example_ja ?? null,
+        us_note_ja: c.us_note_ja ?? null,
+        scene_ja: c.scene_ja ?? null,
+        era: c.era ?? null,
+        mode: c.mode ?? null,
+        formality: c.formality ?? null,
       })
     }
     // 空配列は異常とみなして採用しない (同梱データで動かす)

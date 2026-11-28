@@ -27,4 +27,15 @@ export type Phrase = {
   us_equivalent: string | null
   headword_audio: string | null
   example_audio: string | null
+  // 解説強化用 (phrase_cards に列追加後に入る。未追加・未入力なら undefined / null)
+  us_example_en?: string | null
+  us_example_ja?: string | null
+  us_note_ja?: string | null
+  scene_ja?: string | null
+  era?: PhraseEra | null
+  mode?: PhraseMode | null
+  formality?: number | null
 }
+
+export type PhraseEra = 'new' | 'standard' | 'dated' | 'old_fashioned'
+export type PhraseMode = 'spoken' | 'written' | 'both'

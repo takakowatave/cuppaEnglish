@@ -31,3 +31,25 @@ export function pickLabel(map: Record<string, LocalizedLabel>, key: string | nul
   if (!entry) return key
   return locale === 'ja' ? entry.ja : entry.en
 }
+
+// Cuppa English: 新しさ・口語/文語・硬さのラベル (日本語のみ)
+export const ERA_LABEL: Record<string, string> = {
+  new: '新しい表現',
+  standard: '定番',
+  dated: 'やや古風',
+  old_fashioned: '古風',
+}
+
+export const MODE_LABEL: Record<string, string> = {
+  spoken: '口語',
+  written: '文語',
+  both: '口語・文語',
+}
+
+export const FORMALITY_LABEL: Record<number, string> = {
+  1: 'とてもくだけた',
+  2: 'くだけた',
+  3: '普通',
+  4: '硬め',
+  5: 'とても硬い',
+}

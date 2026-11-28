@@ -60,13 +60,25 @@ const rows = await rest(
 )
 const ids = rows.map((r) => r.phrase_card_id)
 
-const cards = []
-for (let i = 0; i < ids.length; i += 50) {
-  const chunk = ids.slice(i, i + 50)
-  const got = await rest(
-    `phrase_cards?select=id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason&id=in.(${chunk.join(',')})&limit=50`,
-  )
-  cards.push(...got)
+const BASE_COLUMNS = 'id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason'
+// 解説強化の列 (phrase_cards に未追加なら 400 になるので BASE_COLUMNS で取り直す)
+const EXTRA_COLUMNS = 'us_example_en,us_example_ja,us_note_ja,scene_ja,era,mode,formality'
+
+async function fetchCards(columns) {
+  const out = []
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50)
+    out.push(...await rest(`phrase_cards?select=${columns}&id=in.(${chunk.join(',')})&limit=50`))
+  }
+  return out
+}
+
+let cards
+try {
+  cards = await fetchCards(`${BASE_COLUMNS},${EXTRA_COLUMNS}`)
+} catch {
+  console.warn('解説強化の列がまだ無いので、既存の列だけで書き出します')
+  cards = await fetchCards(BASE_COLUMNS)
 }
 const byId = new Map(cards.map((c) => [c.id, c]))
 
@@ -98,6 +110,13 @@ for (const row of rows) {
     us_equivalent: c.us_equivalent,
     headword_audio: headwordAudio,
     example_audio: exampleAudio,
+    us_example_en: c.us_example_en ?? null,
+    us_example_ja: c.us_example_ja ?? null,
+    us_note_ja: c.us_note_ja ?? null,
+    scene_ja: c.scene_ja ?? null,
+    era: c.era ?? null,
+    mode: c.mode ?? null,
+    formality: c.formality ?? null,
   })
 }
 
