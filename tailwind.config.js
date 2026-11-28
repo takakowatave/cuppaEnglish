@@ -8,12 +8,12 @@ module.exports = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#009689',  // teal-600 (Figma primary/default)
-          hover:   '#005f5a',  // teal-800 (Figma primary/hover)
-          light:   '#cbfbf1',  // teal-100 (Figma primary/subdued02)
-          subtle:  '#f0fdfa',  // teal-50  (Figma primary/subtle)
-          dark:    '#00786f',  // teal-700 (Figma color/teal/700, 解説テキスト)
-          mid:     '#00d5be',  // teal-400 (Figma primary/subdued03)
+          DEFAULT: '#4C77A3',  // dusty blue (旧 teal-600 #009689)
+          hover:   '#2F5277',  // dusty blue dark (旧 teal-800)
+          light:   '#DCE7F3',  // dusty blue 100 (旧 teal-100)
+          subtle:  '#F1F5FA',  // dusty blue 50 (旧 teal-50)
+          dark:    '#3A6088',  // dusty blue 700 解説テキスト (旧 teal-700)
+          mid:     '#7FA3C9',  // Cuppa dusty blue #7FA3C9 (旧 teal-400)
         },
         muted:   '#90a1b9',    // subdued icons and text (IPA, pin, labels)
         surface: '#f8fafc',    // page background

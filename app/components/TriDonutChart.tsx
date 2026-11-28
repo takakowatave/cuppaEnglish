@@ -42,9 +42,9 @@ export default function TriDonutChart({
         <svg width={size} height={size} style={{ transform: 'rotate(-90deg)' }}>
           {/* background (未習得 track) */}
           <circle cx={cx} cy={cy} r={r} fill="none" stroke="#e2e8f0" strokeWidth={stroke} />
-          {/* 習得済 (teal-mint) */}
+          {/* 習得済 (dusty blue) */}
           {mastered > 0 && (
-            <circle cx={cx} cy={cy} r={r} fill="none" stroke="#00d5be" strokeWidth={stroke}
+            <circle cx={cx} cy={cy} r={r} fill="none" stroke="#7FA3C9" strokeWidth={stroke}
               strokeLinecap="butt"
               strokeDasharray={seg(0, mFrac).strokeDasharray}
               strokeDashoffset={seg(0, mFrac).strokeDashoffset}
