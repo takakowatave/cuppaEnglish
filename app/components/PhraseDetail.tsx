@@ -11,6 +11,9 @@ import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, ERA_LABEL, MODE_LABEL, FORMAL
 import { displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAudio } from '@/lib/useAudio'
 import type { Phrase, PhraseSense } from '@/types/Phrase'
+import phraseImages from '@/data/phraseImages.json'
+
+const WITH_IMAGE = new Set<string>(phraseImages as string[])
 
 const LOCALE = 'ja' as const
 
@@ -49,6 +52,15 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
   return (
     <div className="bg-surface">
       <CardShell>
+        {WITH_IMAGE.has(phrase.id) && (
+          // イラストは正方形。上下の余白を少し落として 4:3 で見せる
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={`/phrases/${phrase.id}.jpg`}
+            alt=""
+            className="w-full aspect-[4/3] object-cover rounded-xl bg-surface mb-4"
+          />
+        )}
         <CardHeader
           title={displayPhrase(phrase.phrase)}
           onPlayAudio={headword.play}
