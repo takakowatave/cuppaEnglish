@@ -10,6 +10,8 @@ export const TYPE_LABEL: Record<string, LocalizedLabel> = {
   collocation:       { en: 'Collocation',       ja: 'コロケーション' },
   pattern:           { en: 'Pattern',           ja: '構文パターン' },
   slang:             { en: 'Slang',             ja: 'スラング' },
+  // イギリス特有の単語単体（blimey, bloke など）。phrase_cards の type='word'
+  word:              { en: 'Word',              ja: '単語' },
 }
 
 export const REGISTER_LABEL: Record<string, LocalizedLabel> = {
