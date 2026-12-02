@@ -13,7 +13,7 @@ import ModalShell from '@/components/ModalShell'
 import PhraseDetail from '@/components/PhraseDetail'
 import PhraseExplanation from '@/components/PhraseExplanation'
 import { colors } from '@/lib/colors'
-import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
+import { displayPhrase, splitByPhrase } from '@/lib/phraseDisplay'
 import { jaHighlightMatches } from '@/lib/jaHighlight'
 import { useAudio } from '@/lib/useAudio'
 import { getPhrase } from '@/lib/phrases'
@@ -190,23 +190,15 @@ function CardView({
   const renderExample = () => {
     const text = card.example
     if (!text) return null
-    // 活用形もハイライトする（run→ran/running, shove→shoving/shoved 等）。
-    // サーバ側 exampleContainsHeadword と同じ語幹戦略：短語は完全語＋短い接尾辞、長語は先頭 stem 前方一致。
-    // フレーズはスロット語（something / somebody / one's など）で分割し、非スロット部分を
-    // それぞれ \b で囲んだ alternation にする。これで例文側がスロットを具体に置き換えても
-    // 残った部分がすべて強調される。
-    const pattern = buildPhraseSpanRegex(card.word.toLowerCase().trim())
-    const regex = new RegExp(`(${pattern})`, 'gi')
-    const parts = text.split(regex)
-    const isMatch = (s: string) => new RegExp(`^(?:${pattern})$`, 'i').test(s)
+    // 例文中の表現を 1 か所だけ強調する。活用形（get→got）・one's→his・don't・語の間の挿入語などは
+    // findPhraseSpan 側で吸収し、余計な語の少ない一致を選ぶ。
+    const [before, hit, after] = splitByPhrase(card.word, text)
     return (
       <div>
         <p className="text-2xl font-bold text-gray-800 leading-relaxed">
-          {parts.map((part, i) =>
-            isMatch(part)
-              ? <span key={i} className="text-quiz-review">{part}</span>
-              : part
-          )}
+          {before}
+          {hit && <span className="text-quiz-review">{hit}</span>}
+          {after}
         </p>
         <div className="mt-2 h-5 text-gray-400">
           <button onClick={example.play} disabled={example.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
