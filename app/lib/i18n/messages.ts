@@ -151,7 +151,9 @@ export type Messages = {
     settingsTitle: string
     settingsOpen: string
     defaultModeLabel: string
+    defaultModeCompose: string
     defaultModeExample: string
+    composeHintLabel: string
     defaultModeWord: string
     questionCountLabel: string
     autoPlayExampleLabel: string
@@ -163,6 +165,7 @@ export type Messages = {
     back: string
     quit: string
     reveal: string
+    revealAnswer: string
     hide: string
     notYet: string
     gotIt: string
@@ -404,7 +407,9 @@ const ja: Messages = {
     settingsTitle: '出題形式の設定',
     settingsOpen: '出題形式の設定',
     defaultModeLabel: 'デフォルト表示設定',
+    defaultModeCompose: '英作文',
     defaultModeExample: '例文',
+    composeHintLabel: '頭文字ヒント',
     defaultModeWord: '単語',
     questionCountLabel: '一回の問題数',
     autoPlayExampleLabel: '例文音声の自動再生',
@@ -416,6 +421,7 @@ const ja: Messages = {
     back: '戻る',
     quit: '終了',
     reveal: '解説を見る',
+    revealAnswer: '答えを見る',
     hide: '解説を閉じる',
     notYet: 'まだ',
     gotIt: '覚えた',
@@ -426,7 +432,7 @@ const ja: Messages = {
     correct: (n: number) => `わかった（${n}語）`,
     retry: (n: number) => `${n}問を復習`,
     howToTitle: '使い方',
-    howToBody: '単語や例文を見て意味を思い出したら「覚えた」、思い出せなかったら「まだ」を押しましょう。間違えた単語だけ再挑戦することもできます。',
+    howToBody: '日本語を見て、空欄の英語を言ってみましょう。「答えを見る」で確認し、言えたら「覚えた」、言えなかったら「まだ」を押します。間違えた表現だけ再挑戦することもできます。',
     howToStart: 'はじめる',
     loading: '読み込み中...',
     noSavedWords: '保存した単語がありません',
@@ -669,7 +675,9 @@ const en: Messages = {
     settingsTitle: 'Quiz settings',
     settingsOpen: 'Quiz settings',
     defaultModeLabel: 'Default side',
+    defaultModeCompose: 'Compose',
     defaultModeExample: 'Example',
+    composeHintLabel: 'First-letter hint',
     defaultModeWord: 'Word',
     questionCountLabel: 'Questions per round',
     autoPlayExampleLabel: 'Auto-play example audio',
@@ -681,6 +689,7 @@ const en: Messages = {
     back: 'Back',
     quit: 'Quit',
     reveal: 'Show details',
+    revealAnswer: 'Show answer',
     hide: 'Hide details',
     notYet: 'Not yet',
     gotIt: 'Got it',
@@ -691,7 +700,7 @@ const en: Messages = {
     correct: (n: number) => `Correct (${n})`,
     retry: (n: number) => `Review ${n}`,
     howToTitle: 'How it works',
-    howToBody: 'Look at the word or example and tap "Got it" if you remember the meaning, or "Not yet" if not. You can retry only the words you missed.',
+    howToBody: 'Read the Japanese and say the missing English. Check the answer, then tap "Got it" if you said it, or "Not yet" if not. You can retry only the ones you missed.',
     howToStart: 'Start',
     loading: 'Loading...',
     noSavedWords: 'No saved words yet',

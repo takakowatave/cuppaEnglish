@@ -87,6 +87,8 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
         initialMode={settings.defaultMode}
         autoPlayExampleAudio={settings.autoPlayAudio}
         autoPlayHeadwordAudio={settings.autoPlayHeadword}
+        composeHint={settings.composeHint}
+        onComposeHintChange={(v) => updateSettings({ composeHint: v })}
       />
     )
   }
@@ -136,6 +138,8 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
           onAutoPlayAudioChange: (v) => updateSettings({ autoPlayAudio: v }),
           autoPlayHeadword: settings.autoPlayHeadword,
           onAutoPlayHeadwordChange: (v) => updateSettings({ autoPlayHeadword: v }),
+          composeHint: settings.composeHint,
+          onComposeHintChange: (v) => updateSettings({ composeHint: v }),
         } : undefined}
         afterSettings={
           <CardShell>

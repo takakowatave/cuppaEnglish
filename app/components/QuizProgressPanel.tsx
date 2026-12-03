@@ -12,7 +12,7 @@ import Button from '@/components/Button'
 import { useDisplayLocale } from '@/lib/useDisplayLocale'
 import { messages } from '@/lib/i18n/messages'
 
-export type QuizDefaultMode = 'example' | 'word'
+export type QuizDefaultMode = 'compose' | 'example' | 'word'
 
 type Props = {
   header?: ReactNode
@@ -52,6 +52,8 @@ type Props = {
     onAutoPlayAudioChange: (v: boolean) => void
     autoPlayHeadword: boolean
     onAutoPlayHeadwordChange: (v: boolean) => void
+    composeHint: boolean
+    onComposeHintChange: (v: boolean) => void
   }
 }
 
@@ -64,26 +66,25 @@ function ModeSegmented({
 }) {
   const locale = useDisplayLocale()
   const q = messages[locale].quiz
+  const options: { key: QuizDefaultMode; label: string }[] = [
+    { key: 'compose', label: q.defaultModeCompose },
+    { key: 'example', label: q.defaultModeExample },
+    { key: 'word', label: q.defaultModeWord },
+  ]
   return (
     <div className="inline-flex border border-divider rounded-[4px] overflow-hidden">
-      <button
-        type="button"
-        onClick={() => onChange('example')}
-        className={`px-6 h-8 text-sm font-bold transition-colors ${
-          value === 'example' ? 'bg-primary-light text-primary-hover' : 'bg-white text-dim'
-        }`}
-      >
-        {q.defaultModeExample}
-      </button>
-      <button
-        type="button"
-        onClick={() => onChange('word')}
-        className={`px-6 h-8 text-sm transition-colors ${
-          value === 'word' ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'
-        }`}
-      >
-        {q.defaultModeWord}
-      </button>
+      {options.map(o => (
+        <button
+          key={o.key}
+          type="button"
+          onClick={() => onChange(o.key)}
+          className={`px-4 h-8 text-sm transition-colors ${
+            value === o.key ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'
+          }`}
+        >
+          {o.label}
+        </button>
+      ))}
     </div>
   )
 }
@@ -270,6 +271,18 @@ export default function QuizProgressPanel({
                     <ModeSegmented
                       value={settings.defaultMode}
                       onChange={settings.onDefaultModeChange}
+                    />
+                  }
+                />
+              </CardShell>
+              <CardShell>
+                <SettingRow
+                  label={q.composeHintLabel}
+                  control={
+                    <ToggleSwitch
+                      checked={settings.composeHint}
+                      onChange={settings.onComposeHintChange}
+                      label={q.composeHintLabel}
                     />
                   }
                 />

@@ -68,7 +68,24 @@ export function shuffleCards<T>(arr: T[]): T[] {
 
 // ─── Internal sub-components ──────────────────────────────────────────────────
 
-type QuizMode = 'example' | 'word'
+type QuizMode = 'compose' | 'example' | 'word'
+
+// 英作文モードの空欄。ヒント ON は頭文字だけ残す (might as well → m____ a_ w___)、
+// OFF は 1 語 = ___ 。アポストロフィ・ハイフンは残す (don't → d__'_)。
+export function blankPhrase(hit: string, hint: boolean): string {
+  return hit
+    .split(/\s+/)
+    .filter(Boolean)
+    .map(w => {
+      if (!hint) return (w.match(/^[^A-Za-z0-9]*/)?.[0] ?? '') + '___'
+      let first = true
+      return w.replace(/[A-Za-z0-9]/g, c => {
+        if (first) { first = false; return c }
+        return '_'
+      })
+    })
+    .join(' ')
+}
 
 const SPARKLE_COLORS = [colors.primary, colors.primaryMid, colors.primaryLight, '#FFD700', '#FF9F43', '#a29bfe', '#fd79a8']
 
@@ -130,6 +147,7 @@ export function PhraseDetailModal({ phraseId, onBack }: { phraseId: string; onBa
 
 function CardView({
   card, onAnswer, current, total, mode, onModeChange, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
+  composeHint, onComposeHintChange,
 }: {
   card: QuizCard
   onAnswer: (correct: boolean) => void
@@ -140,6 +158,8 @@ function CardView({
   onQuit: () => void
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
+  composeHint: boolean
+  onComposeHintChange: (v: boolean) => void
 }) {
   const [revealed, setRevealed] = useState(false)
   const phrase = getPhrase(card.id)
@@ -152,7 +172,9 @@ function CardView({
 
   useEffect(() => {
     setRevealed(false)
-    if (!card.example) onModeChange('word')
+    if (!card.example && mode !== 'word') onModeChange('word')
+    // mode は切替のたびに見直す必要がないので依存に含めない
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, card.example, onModeChange])
 
   // 例文モードで自動再生 ON のとき、カード切替のたびに例文音声を再生する。
@@ -182,6 +204,57 @@ function CardView({
           hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
+    )
+  }
+
+  // 英作文: 和文を出題し、英文の表現部分を空欄にする。答えを見ると空欄が英語に戻り例文音声が流れる。
+  const reveal = () => {
+    const next = !revealed
+    setRevealed(next)
+    if (next && mode === 'compose') example.play().catch(() => {})
+  }
+
+  const renderCompose = () => {
+    const text = card.example
+    if (!text) return null
+    const [before, hit, after] = splitByPhrase(card.word, text)
+    return (
+      <div>
+        {card.exampleJa && (
+          <p className="text-2xl font-bold text-gray-800 leading-relaxed">{renderJaHighlighted(card.exampleJa)}</p>
+        )}
+        <p className="mt-4 text-xl text-gray-700 leading-relaxed">
+          {before}
+          {hit && (revealed
+            ? <span className="font-bold text-quiz-review">{hit}</span>
+            : <span className="font-bold text-quiz-review tracking-[0.15em] whitespace-nowrap">{blankPhrase(hit, composeHint)}</span>)}
+          {after}
+        </p>
+        <div className="mt-2 flex items-center justify-between h-7 text-gray-400">
+          {revealed ? (
+            <button onClick={example.play} disabled={example.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
+              <HiSpeakerWave className="size-5" />
+            </button>
+          ) : <span />}
+          <button
+            type="button"
+            onClick={() => onComposeHintChange(!composeHint)}
+            aria-pressed={composeHint}
+            className={`h-7 px-3 rounded-full border text-xs transition-colors ${
+              composeHint ? 'border-primary-light bg-primary-light text-primary-hover font-bold' : 'border-gray-300 bg-transparent text-gray-400'
+            }`}
+          >
+            {q.composeHintLabel} {composeHint ? 'ON' : 'OFF'}
+          </button>
+        </div>
+        {revealed && (
+          <div className="mt-5 pt-4 border-t border-line">
+            <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
+            <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+            {phrase && <PhraseExplanation phrase={phrase} />}
+          </div>
+        )}
+      </div>
     )
   }
 
@@ -237,16 +310,21 @@ function CardView({
               PC は下部に静的配置なので最低限の余白のみ。 */}
           <div className="flex-1 min-h-0 overflow-y-auto p-5 pb-[calc(8rem+env(safe-area-inset-bottom))] md:pb-5">
             <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
-              <button onClick={() => card.example && onModeChange('example')} disabled={!card.example}
-                className={`px-6 h-8 text-base font-bold transition-colors ${mode === 'example' ? 'bg-primary-light text-primary-hover' : !card.example ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim'}`}>
-                {q.defaultModeExample}
-              </button>
-              <button onClick={() => onModeChange('word')}
-                className={`px-6 h-8 text-base transition-colors ${mode === 'word' ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'}`}>
-                {q.defaultModeWord}
-              </button>
+              {([
+                { key: 'compose', label: q.defaultModeCompose, needsExample: true },
+                { key: 'example', label: q.defaultModeExample, needsExample: true },
+                { key: 'word', label: q.defaultModeWord, needsExample: false },
+              ] as const).map(o => {
+                const disabled = o.needsExample && !card.example
+                return (
+                  <button key={o.key} onClick={() => !disabled && onModeChange(o.key)} disabled={disabled}
+                    className={`px-4 h-8 text-base transition-colors ${mode === o.key ? 'bg-primary-light text-primary-hover font-bold' : disabled ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim font-normal'}`}>
+                    {o.label}
+                  </button>
+                )
+              })}
             </div>
-            {mode === 'example' && card.example ? renderExample() : (
+            {mode === 'compose' && card.example ? renderCompose() : mode === 'example' && card.example ? renderExample() : (
               <div>
                 <p className="text-4xl font-bold text-gray-800 tracking-wide">{displayPhrase(card.word)}</p>
                 <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
@@ -279,10 +357,10 @@ function CardView({
               bg-primary-subtle + text-primary + rounded-full + h-10、text-sm 中央寄せ。
               回答ボタンに「ベッタリ」付けるため mb-2 のみ。 */}
           <button
-            onClick={() => setRevealed(r => !r)}
+            onClick={reveal}
             className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
           >
-            {revealed ? t.hide : t.reveal}
+            {revealed ? t.hide : mode === 'compose' && card.example ? t.revealAnswer : t.reveal}
           </button>
           <div className="flex gap-3">
             <Button onClick={() => onAnswer(false)} variant="secondary" size="lg" className="flex-1">{t.notYet}</Button>
@@ -367,12 +445,20 @@ type Props = {
   initialMode?: QuizMode
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
+  composeHint?: boolean
+  onComposeHintChange?: (v: boolean) => void
 }
 
 export default function QuizSession({
   initialCards, onQuit, onAnswer,
-  initialMode = 'example', autoPlayExampleAudio = false, autoPlayHeadwordAudio = false,
+  initialMode = 'compose', autoPlayExampleAudio = false, autoPlayHeadwordAudio = false,
+  composeHint: initialComposeHint = true, onComposeHintChange,
 }: Props) {
+  const [composeHint, setComposeHint] = useState(initialComposeHint)
+  const handleComposeHintChange = useCallback((v: boolean) => {
+    setComposeHint(v)
+    onComposeHintChange?.(v)
+  }, [onComposeHintChange])
   const tSession = messages[useDisplayLocale()].quizSession
   const [cards, setCards] = useState<QuizCard[]>(initialCards)
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -445,6 +531,8 @@ export default function QuizSession({
         onQuit={onQuit}
         autoPlayExampleAudio={autoPlayExampleAudio}
         autoPlayHeadwordAudio={autoPlayHeadwordAudio}
+        composeHint={composeHint}
+        onComposeHintChange={handleComposeHintChange}
       />
       {detailModal}
       {tutorialVisible && (
