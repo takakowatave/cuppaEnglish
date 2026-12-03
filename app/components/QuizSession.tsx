@@ -4,7 +4,7 @@
 // 変更点: Supabase / Cloud Run 音声 / 語源表示 / 単語ページを外し、
 // 同梱データ (app/data/phrases.json) と同梱 mp3 を使う。カードの見た目は RootLink と同じ。
 
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { HiX } from 'react-icons/hi'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import { MdArrowBackIosNew } from 'react-icons/md'
@@ -146,36 +146,32 @@ export function PhraseDetailModal({ phraseId, onBack }: { phraseId: string; onBa
 }
 
 function CardView({
-  card, onAnswer, current, total, mode, onModeChange, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
-  composeHint, onComposeHintChange,
+  card, onAnswer, current, total, mode: sessionMode, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
+  composeHint,
 }: {
   card: QuizCard
   onAnswer: (correct: boolean) => void
   current: number
   total: number
   mode: QuizMode
-  onModeChange: (m: QuizMode) => void
   onQuit: () => void
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
   composeHint: boolean
-  onComposeHintChange: (v: boolean) => void
 }) {
+  // 形式はクイズ前の設定で決める。例文のないカードだけ単語で出す。
+  const mode: QuizMode = card.example ? sessionMode : 'word'
   const [revealed, setRevealed] = useState(false)
   const phrase = getPhrase(card.id)
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
-  const q = messages[locale].quiz
 
   const headword = useAudio(card.headwordAudio)
   const example = useAudio(card.exampleAudio, 1.2)
 
   useEffect(() => {
     setRevealed(false)
-    if (!card.example && mode !== 'word') onModeChange('word')
-    // mode は切替のたびに見直す必要がないので依存に含めない
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current, card.example, onModeChange])
+  }, [current])
 
   // 例文モードで自動再生 ON のとき、カード切替のたびに例文音声を再生する。
   useEffect(() => {
@@ -230,23 +226,13 @@ function CardView({
             : <span className="font-bold text-quiz-review tracking-[0.15em] whitespace-nowrap">{blankPhrase(hit, composeHint)}</span>)}
           {after}
         </p>
-        <div className="mt-2 flex items-center justify-between h-7 text-gray-400">
-          {revealed ? (
+        {revealed && (
+          <div className="mt-2 h-5 text-gray-400">
             <button onClick={example.play} disabled={example.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
               <HiSpeakerWave className="size-5" />
             </button>
-          ) : <span />}
-          <button
-            type="button"
-            onClick={() => onComposeHintChange(!composeHint)}
-            aria-pressed={composeHint}
-            className={`h-7 px-3 rounded-full border text-xs transition-colors ${
-              composeHint ? 'border-primary-light bg-primary-light text-primary-hover font-bold' : 'border-gray-300 bg-transparent text-gray-400'
-            }`}
-          >
-            {q.composeHintLabel} {composeHint ? 'ON' : 'OFF'}
-          </button>
-        </div>
+          </div>
+        )}
         {revealed && (
           <div className="mt-5 pt-4 border-t border-line">
             <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
@@ -309,21 +295,6 @@ function CardView({
               見えるように下部余白を広めに取る (解説ボタン h-10 + 回答ボタン lg + 境界 + safe-area)。
               PC は下部に静的配置なので最低限の余白のみ。 */}
           <div className="flex-1 min-h-0 overflow-y-auto p-5 pb-[calc(8rem+env(safe-area-inset-bottom))] md:pb-5">
-            <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
-              {([
-                { key: 'compose', label: q.defaultModeCompose, needsExample: true },
-                { key: 'example', label: q.defaultModeExample, needsExample: true },
-                { key: 'word', label: q.defaultModeWord, needsExample: false },
-              ] as const).map(o => {
-                const disabled = o.needsExample && !card.example
-                return (
-                  <button key={o.key} onClick={() => !disabled && onModeChange(o.key)} disabled={disabled}
-                    className={`px-4 h-8 text-base transition-colors ${mode === o.key ? 'bg-primary-light text-primary-hover font-bold' : disabled ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim font-normal'}`}>
-                    {o.label}
-                  </button>
-                )
-              })}
-            </div>
             {mode === 'compose' && card.example ? renderCompose() : mode === 'example' && card.example ? renderExample() : (
               <div>
                 <p className="text-4xl font-bold text-gray-800 tracking-wide">{displayPhrase(card.word)}</p>
@@ -446,25 +417,19 @@ type Props = {
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
   composeHint?: boolean
-  onComposeHintChange?: (v: boolean) => void
 }
 
 export default function QuizSession({
   initialCards, onQuit, onAnswer,
   initialMode = 'compose', autoPlayExampleAudio = false, autoPlayHeadwordAudio = false,
-  composeHint: initialComposeHint = true, onComposeHintChange,
+  composeHint = true,
 }: Props) {
-  const [composeHint, setComposeHint] = useState(initialComposeHint)
-  const handleComposeHintChange = useCallback((v: boolean) => {
-    setComposeHint(v)
-    onComposeHintChange?.(v)
-  }, [onComposeHintChange])
   const tSession = messages[useDisplayLocale()].quizSession
   const [cards, setCards] = useState<QuizCard[]>(initialCards)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [results, setResults] = useState<boolean[]>([])
   const [done, setDone] = useState(false)
-  const [mode, setMode] = useState<QuizMode>(initialMode)
+  const mode = initialMode
   const [tutorialVisible, setTutorialVisible] = useState(false)
   const [detailId, setDetailId] = useState<string | null>(null)
 
@@ -492,7 +457,6 @@ export default function QuizSession({
     setDone(false)
   }
 
-  const handleModeChange = useCallback((m: QuizMode) => setMode(m), [])
 
   const finishTutorial = () => {
     writeJson(QUIZ_CARD_TUTORIAL_KEY, true)
@@ -527,12 +491,10 @@ export default function QuizSession({
         current={currentIndex + 1}
         total={cards.length}
         mode={mode}
-        onModeChange={handleModeChange}
         onQuit={onQuit}
         autoPlayExampleAudio={autoPlayExampleAudio}
         autoPlayHeadwordAudio={autoPlayHeadwordAudio}
         composeHint={composeHint}
-        onComposeHintChange={handleComposeHintChange}
       />
       {detailModal}
       {tutorialVisible && (

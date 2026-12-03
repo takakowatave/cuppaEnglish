@@ -275,6 +275,7 @@ export default function QuizProgressPanel({
                   }
                 />
               </CardShell>
+              {settings.defaultMode === 'compose' && (
               <CardShell>
                 <SettingRow
                   label={q.composeHintLabel}
@@ -287,6 +288,7 @@ export default function QuizProgressPanel({
                   }
                 />
               </CardShell>
+              )}
               <CardShell>
                 <SettingRow
                   label={q.questionCountLabel}

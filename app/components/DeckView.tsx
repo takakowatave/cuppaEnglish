@@ -88,7 +88,6 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
         autoPlayExampleAudio={settings.autoPlayAudio}
         autoPlayHeadwordAudio={settings.autoPlayHeadword}
         composeHint={settings.composeHint}
-        onComposeHintChange={(v) => updateSettings({ composeHint: v })}
       />
     )
   }
