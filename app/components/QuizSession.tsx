@@ -4,7 +4,7 @@
 // 変更点: Supabase / Cloud Run 音声 / 語源表示 / 単語ページを外し、
 // 同梱データ (app/data/phrases.json) と同梱 mp3 を使う。カードの見た目は RootLink と同じ。
 
-import { useCallback, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { HiX } from 'react-icons/hi'
 import { HiSpeakerWave } from 'react-icons/hi2'
 import { MdArrowBackIosNew } from 'react-icons/md'
@@ -13,8 +13,8 @@ import ModalShell from '@/components/ModalShell'
 import PhraseDetail from '@/components/PhraseDetail'
 import PhraseExplanation from '@/components/PhraseExplanation'
 import { colors } from '@/lib/colors'
-import { buildPhraseSpanRegex, displayPhrase } from '@/lib/phraseDisplay'
-import { jaHighlightMatches } from '@/lib/jaHighlight'
+import { displayPhrase, splitByPhrase } from '@/lib/phraseDisplay'
+import { splitJaHighlight } from '@/lib/jaHighlight'
 import { useAudio } from '@/lib/useAudio'
 import { getPhrase } from '@/lib/phrases'
 import { readJson, writeJson } from '@/lib/storage'
@@ -68,7 +68,24 @@ export function shuffleCards<T>(arr: T[]): T[] {
 
 // ─── Internal sub-components ──────────────────────────────────────────────────
 
-type QuizMode = 'example' | 'word'
+type QuizMode = 'compose' | 'example' | 'word'
+
+// 英作文モードの空欄。ヒント ON は頭文字だけ残す (might as well → m____ a_ w___)、
+// OFF は 1 語 = ___ 。アポストロフィ・ハイフンは残す (don't → d__'_)。
+export function blankPhrase(hit: string, hint: boolean): string {
+  return hit
+    .split(/\s+/)
+    .filter(Boolean)
+    .map(w => {
+      if (!hint) return (w.match(/^[^A-Za-z0-9]*/)?.[0] ?? '') + '___'
+      let first = true
+      return w.replace(/[A-Za-z0-9]/g, c => {
+        if (first) { first = false; return c }
+        return '_'
+      })
+    })
+    .join(' ')
+}
 
 const SPARKLE_COLORS = [colors.primary, colors.primaryMid, colors.primaryLight, '#FFD700', '#FF9F43', '#a29bfe', '#fd79a8']
 
@@ -129,31 +146,32 @@ export function PhraseDetailModal({ phraseId, onBack }: { phraseId: string; onBa
 }
 
 function CardView({
-  card, onAnswer, current, total, mode, onModeChange, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
+  card, onAnswer, current, total, mode: sessionMode, onQuit, autoPlayExampleAudio, autoPlayHeadwordAudio,
+  composeHint,
 }: {
   card: QuizCard
   onAnswer: (correct: boolean) => void
   current: number
   total: number
   mode: QuizMode
-  onModeChange: (m: QuizMode) => void
   onQuit: () => void
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
+  composeHint: boolean
 }) {
+  // 形式はクイズ前の設定で決める。例文のないカードだけ単語で出す。
+  const mode: QuizMode = card.example ? sessionMode : 'word'
   const [revealed, setRevealed] = useState(false)
   const phrase = getPhrase(card.id)
   const locale = useDisplayLocale()
   const t = messages[locale].quizSession
-  const q = messages[locale].quiz
 
   const headword = useAudio(card.headwordAudio)
   const example = useAudio(card.exampleAudio, 1.2)
 
   useEffect(() => {
     setRevealed(false)
-    if (!card.example) onModeChange('word')
-  }, [current, card.example, onModeChange])
+  }, [current])
 
   // 例文モードで自動再生 ON のとき、カード切替のたびに例文音声を再生する。
   useEffect(() => {
@@ -173,40 +191,71 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio])
 
+  // 和訳は jaHighlightRanges で、語のまとまり・活用（急ぐ→急いで）ごとに光らせる
   const renderJaHighlighted = (ja: string) => {
     if (!card.meaning) return <>{ja}</>
-    const matches = jaHighlightMatches(card.meaning, ja)
-    if (matches.length === 0) return <>{ja}</>
-    const hiRegex = new RegExp(`(${matches.map(m => m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'g')
     return (
       <>
-        {ja.split(hiRegex).map((p, i) =>
-          matches.includes(p) ? <span key={i} className="text-quiz-review">{p}</span> : p
+        {splitJaHighlight(card.meaning, ja).map(([t, hit], i) =>
+          hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
+    )
+  }
+
+  // 英作文: 和文を出題し、英文の表現部分を空欄にする。答えを見ると空欄が英語に戻り例文音声が流れる。
+  const reveal = () => {
+    const next = !revealed
+    setRevealed(next)
+    if (next && mode === 'compose') example.play().catch(() => {})
+  }
+
+  const renderCompose = () => {
+    const text = card.example
+    if (!text) return null
+    const [before, hit, after] = splitByPhrase(card.word, text)
+    return (
+      <div>
+        {card.exampleJa && (
+          <p className="text-2xl font-bold text-gray-800 leading-relaxed">{renderJaHighlighted(card.exampleJa)}</p>
+        )}
+        <p className="mt-4 text-xl text-gray-700 leading-relaxed">
+          {before}
+          {hit && (revealed
+            ? <span className="font-bold text-quiz-review">{hit}</span>
+            : <span className="font-bold text-quiz-review tracking-[0.15em] whitespace-nowrap">{blankPhrase(hit, composeHint)}</span>)}
+          {after}
+        </p>
+        {revealed && (
+          <div className="mt-2 h-5 text-gray-400">
+            <button onClick={example.play} disabled={example.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
+              <HiSpeakerWave className="size-5" />
+            </button>
+          </div>
+        )}
+        {revealed && (
+          <div className="mt-5 pt-4 border-t border-line">
+            <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
+            <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+            {phrase && <PhraseExplanation phrase={phrase} />}
+          </div>
+        )}
+      </div>
     )
   }
 
   const renderExample = () => {
     const text = card.example
     if (!text) return null
-    // 活用形もハイライトする（run→ran/running, shove→shoving/shoved 等）。
-    // サーバ側 exampleContainsHeadword と同じ語幹戦略：短語は完全語＋短い接尾辞、長語は先頭 stem 前方一致。
-    // フレーズはスロット語（something / somebody / one's など）で分割し、非スロット部分を
-    // それぞれ \b で囲んだ alternation にする。これで例文側がスロットを具体に置き換えても
-    // 残った部分がすべて強調される。
-    const pattern = buildPhraseSpanRegex(card.word.toLowerCase().trim())
-    const regex = new RegExp(`(${pattern})`, 'gi')
-    const parts = text.split(regex)
-    const isMatch = (s: string) => new RegExp(`^(?:${pattern})$`, 'i').test(s)
+    // 例文中の表現を 1 か所だけ強調する。活用形（get→got）・one's→his・don't・語の間の挿入語などは
+    // findPhraseSpan 側で吸収し、余計な語の少ない一致を選ぶ。
+    const [before, hit, after] = splitByPhrase(card.word, text)
     return (
       <div>
         <p className="text-2xl font-bold text-gray-800 leading-relaxed">
-          {parts.map((part, i) =>
-            isMatch(part)
-              ? <span key={i} className="text-quiz-review">{part}</span>
-              : part
-          )}
+          {before}
+          {hit && <span className="text-quiz-review">{hit}</span>}
+          {after}
         </p>
         <div className="mt-2 h-5 text-gray-400">
           <button onClick={example.play} disabled={example.unavailable} className="p-1 hover:text-primary-dark transition-colors disabled:opacity-50">
@@ -246,17 +295,7 @@ function CardView({
               見えるように下部余白を広めに取る (解説ボタン h-10 + 回答ボタン lg + 境界 + safe-area)。
               PC は下部に静的配置なので最低限の余白のみ。 */}
           <div className="flex-1 min-h-0 overflow-y-auto p-5 pb-[calc(8rem+env(safe-area-inset-bottom))] md:pb-5">
-            <div className="inline-flex border border-divider rounded-[4px] overflow-hidden mb-4">
-              <button onClick={() => card.example && onModeChange('example')} disabled={!card.example}
-                className={`px-6 h-8 text-base font-bold transition-colors ${mode === 'example' ? 'bg-primary-light text-primary-hover' : !card.example ? 'bg-white text-gray-300 cursor-not-allowed' : 'bg-white text-dim'}`}>
-                {q.defaultModeExample}
-              </button>
-              <button onClick={() => onModeChange('word')}
-                className={`px-6 h-8 text-base transition-colors ${mode === 'word' ? 'bg-primary-light text-primary-hover font-bold' : 'bg-white text-dim font-normal'}`}>
-                {q.defaultModeWord}
-              </button>
-            </div>
-            {mode === 'example' && card.example ? renderExample() : (
+            {mode === 'compose' && card.example ? renderCompose() : mode === 'example' && card.example ? renderExample() : (
               <div>
                 <p className="text-4xl font-bold text-gray-800 tracking-wide">{displayPhrase(card.word)}</p>
                 <div className="flex items-center gap-2 mt-2 h-5 text-gray-400">
@@ -289,10 +328,10 @@ function CardView({
               bg-primary-subtle + text-primary + rounded-full + h-10、text-sm 中央寄せ。
               回答ボタンに「ベッタリ」付けるため mb-2 のみ。 */}
           <button
-            onClick={() => setRevealed(r => !r)}
+            onClick={reveal}
             className="w-full h-10 rounded-full bg-primary-subtle text-primary text-sm font-medium px-6 mb-2 transition-colors active:scale-[0.98]"
           >
-            {revealed ? t.hide : t.reveal}
+            {revealed ? t.hide : mode === 'compose' && card.example ? t.revealAnswer : t.reveal}
           </button>
           <div className="flex gap-3">
             <Button onClick={() => onAnswer(false)} variant="secondary" size="lg" className="flex-1">{t.notYet}</Button>
@@ -377,18 +416,20 @@ type Props = {
   initialMode?: QuizMode
   autoPlayExampleAudio?: boolean
   autoPlayHeadwordAudio?: boolean
+  composeHint?: boolean
 }
 
 export default function QuizSession({
   initialCards, onQuit, onAnswer,
-  initialMode = 'example', autoPlayExampleAudio = false, autoPlayHeadwordAudio = false,
+  initialMode = 'compose', autoPlayExampleAudio = false, autoPlayHeadwordAudio = false,
+  composeHint = true,
 }: Props) {
   const tSession = messages[useDisplayLocale()].quizSession
   const [cards, setCards] = useState<QuizCard[]>(initialCards)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [results, setResults] = useState<boolean[]>([])
   const [done, setDone] = useState(false)
-  const [mode, setMode] = useState<QuizMode>(initialMode)
+  const mode = initialMode
   const [tutorialVisible, setTutorialVisible] = useState(false)
   const [detailId, setDetailId] = useState<string | null>(null)
 
@@ -416,7 +457,6 @@ export default function QuizSession({
     setDone(false)
   }
 
-  const handleModeChange = useCallback((m: QuizMode) => setMode(m), [])
 
   const finishTutorial = () => {
     writeJson(QUIZ_CARD_TUTORIAL_KEY, true)
@@ -451,10 +491,10 @@ export default function QuizSession({
         current={currentIndex + 1}
         total={cards.length}
         mode={mode}
-        onModeChange={handleModeChange}
         onQuit={onQuit}
         autoPlayExampleAudio={autoPlayExampleAudio}
         autoPlayHeadwordAudio={autoPlayHeadwordAudio}
+        composeHint={composeHint}
       />
       {detailModal}
       {tutorialVisible && (
