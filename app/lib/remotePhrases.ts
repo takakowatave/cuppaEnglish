@@ -114,6 +114,9 @@ async function fetchRemote(): Promise<Phrase[] | null> {
       const c = byId.get(row.phrase_card_id)
       if (!c || c.skip_reason) continue
       const local = bundledById.get(c.id)
+      // 音声のそろっていない表現は出さない (同梱分か、見出しと例文の音声が両方ある表現だけ)。
+      // デッキに先に入れて音声生成が後になっても、アプリに中途半端な表現が出ないようにする
+      if (!local && (!c.headword_audio_path || !c.audio_path)) continue
       result.push({
         id: c.id,
         volume: local?.volume ?? 1,
