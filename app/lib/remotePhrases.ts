@@ -12,7 +12,9 @@ import { COLLECTIONS } from '@/lib/collections'
 import type { CollectionKey, Phrase, PhraseSense } from '@/types/Phrase'
 
 const CACHE_KEY = 'cuppa.remotePhrases.v2'
-const TIMEOUT_MS = 8000
+// 2,000 件近くを 50 件ずつ読むので、並列にしたうえで余裕を持たせる (超えたら同梱 / 前回分のまま)
+const TIMEOUT_MS = 20000
+const PARALLEL = 6
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL
 const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
@@ -98,13 +100,14 @@ async function fetchRemote(): Promise<Phrase[] | null> {
     }
     if (rows.length === 0) return null
     const fetchCards = async (columns: string) => {
+      const chunks: string[][] = []
+      for (let i = 0; i < rows.length; i += 50) chunks.push(rows.slice(i, i + 50).map((r) => r.phrase_card_id))
       const out: PhraseCardRow[] = []
-      for (let i = 0; i < rows.length; i += 50) {
-        const ids = rows.slice(i, i + 50).map((r) => r.phrase_card_id)
-        out.push(...await rest<PhraseCardRow[]>(
-          `phrase_cards?select=${columns}&id=in.(${ids.join(',')})&limit=50`,
-          controller.signal,
+      for (let i = 0; i < chunks.length; i += PARALLEL) {
+        const results = await Promise.all(chunks.slice(i, i + PARALLEL).map((ids) =>
+          rest<PhraseCardRow[]>(`phrase_cards?select=${columns}&id=in.(${ids.join(',')})&limit=50`, controller.signal),
         ))
+        results.forEach((r) => out.push(...r))
       }
       return out
     }
