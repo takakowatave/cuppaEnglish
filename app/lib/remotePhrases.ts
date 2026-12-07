@@ -8,10 +8,10 @@
 
 import bundled from '@/data/phrases.json'
 import { readJson, writeJson } from '@/lib/storage'
-import type { Phrase, PhraseSense } from '@/types/Phrase'
+import { COLLECTIONS } from '@/lib/collections'
+import type { CollectionKey, Phrase, PhraseSense } from '@/types/Phrase'
 
-const DECK_SLUG = 'cuppa-british-english'
-const CACHE_KEY = 'cuppa.remotePhrases.v1'
+const CACHE_KEY = 'cuppa.remotePhrases.v2'
 const TIMEOUT_MS = 8000
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL
@@ -23,7 +23,7 @@ function sortPhrases(list: Phrase[]): Phrase[] {
   return list.slice().sort((a, b) => a.volume - b.volume || a.position - b.position)
 }
 
-type DeckWordRow = { position: number; phrase_card_id: string }
+type DeckWordRow = { position: number; phrase_card_id: string; deck: CollectionKey }
 type PhraseCardRow = {
   id: string
   phrase: string
@@ -80,12 +80,23 @@ async function fetchRemote(): Promise<Phrase[] | null> {
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS)
   try {
-    const decks = await rest<{ id: string }[]>(`decks?select=id&slug=eq.${DECK_SLUG}&limit=1`, controller.signal)
-    if (decks.length === 0) return null
-    const rows = await rest<DeckWordRow[]>(
-      `deck_words?select=position,phrase_card_id&deck_id=eq.${decks[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=1000`,
-      controller.signal,
-    )
+    // 読むデッキは lib/collections.ts の一覧。同じ表現が複数デッキにあれば先のデッキを採用する
+    const rows: DeckWordRow[] = []
+    const seen = new Set<string>()
+    for (const col of COLLECTIONS) {
+      const decks = await rest<{ id: string }[]>(`decks?select=id&slug=eq.${col.deckSlug}&limit=1`, controller.signal)
+      if (decks.length === 0) continue
+      const deckRows = await rest<Omit<DeckWordRow, 'deck'>[]>(
+        `deck_words?select=position,phrase_card_id&deck_id=eq.${decks[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=3000`,
+        controller.signal,
+      )
+      for (const r of deckRows) {
+        if (seen.has(r.phrase_card_id)) continue
+        seen.add(r.phrase_card_id)
+        rows.push({ ...r, deck: col.key })
+      }
+    }
+    if (rows.length === 0) return null
     const fetchCards = async (columns: string) => {
       const out: PhraseCardRow[] = []
       for (let i = 0; i < rows.length; i += 50) {
@@ -119,7 +130,7 @@ async function fetchRemote(): Promise<Phrase[] | null> {
       if (!local && (!c.headword_audio_path || !c.audio_path)) continue
       result.push({
         id: c.id,
-        volume: local?.volume ?? 1,
+        volume: COLLECTIONS.find((col) => col.key === row.deck)?.order ?? 1,
         position: row.position,
         phrase: c.phrase,
         type: c.type,
@@ -143,6 +154,7 @@ async function fetchRemote(): Promise<Phrase[] | null> {
         mode: c.mode ?? null,
         formality: c.formality ?? null,
         scenes: c.scenes ?? null,
+        deck: row.deck,
       })
     }
     // 空配列は異常とみなして採用しない (同梱データで動かす)

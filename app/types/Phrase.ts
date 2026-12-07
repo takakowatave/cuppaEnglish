@@ -37,7 +37,11 @@ export type Phrase = {
   formality?: number | null
   // シーン別デッキのタグ (lib/scenes.ts のスラッグ)。未分類なら null
   scenes?: string[] | null
+  // どのデッキの表現か (lib/collections.ts)。同梱データの古い書き出しには無いので、無ければ british 扱い
+  deck?: CollectionKey | null
 }
+
+export type CollectionKey = 'british' | 'office'
 
 export type PhraseEra = 'new' | 'standard' | 'dated' | 'old_fashioned'
 export type PhraseMode = 'spoken' | 'written' | 'both'
