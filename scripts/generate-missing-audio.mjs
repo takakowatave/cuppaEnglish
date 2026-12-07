@@ -23,8 +23,10 @@ const dryRun = args.includes('--dry-run')
 const maxCalls = parseInt(get('--max') ?? '50', 10)
 const delayMs = parseInt(get('--delay') ?? '400', 10)
 
-if (!SUPABASE_URL || !KEY) {
-  console.error('NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY が未設定です')
+// --ids <file>: 対象を JSON [{id, endpoint}] で渡す (Supabase を読まないので env 不要)
+const idsFile = get('--ids')
+if (!idsFile && (!SUPABASE_URL || !KEY)) {
+  console.error('NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY が未設定です (または --ids で対象を渡す)')
   process.exit(1)
 }
 
@@ -36,7 +38,11 @@ async function rest(q) {
 
 const todo = []
 const seen = new Set()
-for (const slug of DECKS) {
+if (idsFile) {
+  const { readFileSync } = await import('node:fs')
+  for (const t of JSON.parse(readFileSync(idsFile, 'utf8'))) todo.push({ id: t.id, phrase: t.id, endpoint: t.endpoint })
+}
+for (const slug of idsFile ? [] : DECKS) {
   const decks = await rest(`decks?select=id&slug=eq.${slug}&limit=1`)
   if (!decks.length) { console.warn(`deck ${slug} なし`); continue }
   const rows = await rest(`deck_words?select=phrase_card_id&deck_id=eq.${decks[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=3000`)
