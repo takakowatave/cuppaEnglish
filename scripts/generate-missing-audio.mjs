@@ -63,6 +63,7 @@ for (const t of todo) {
   try {
     const res = await fetch(`${API}${t.endpoint}`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phrase_card_id: t.id }),
+      signal: AbortSignal.timeout(60000), // 応答が返らないまま止まらないよう 60 秒で打ち切る
     })
     const data = await res.json().catch(() => null)
     if (data?.ok) { ok++; failStreak = 0 } else { failed.push(`${t.id} ${t.endpoint} ${res.status} ${data?.reason ?? ''}`); failStreak++ }
