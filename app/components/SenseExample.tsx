@@ -19,6 +19,8 @@ type Props = {
   phrase?: string | null
   // meaning_ja。渡すと splitJaHighlight で translation 側もハイライトする。
   meaning?: string | null
+  // 和訳の強調部分（senses[].example_ja_highlight）。あれば meaning からの推定より優先する
+  translationHighlight?: string[] | null
 }
 
 function renderExampleWithPhrase(text: string, phrase: string): React.ReactNode {
@@ -26,13 +28,13 @@ function renderExampleWithPhrase(text: string, phrase: string): React.ReactNode 
   return <>{before}{hit && <span className="font-bold text-primary">{hit}</span>}{after}</>
 }
 
-function renderTranslationWithMeaning(ja: string, meaning: string): React.ReactNode {
-  return splitJaHighlight(meaning, ja).map(([t, hit], i) => hit
+function renderTranslationWithMeaning(ja: string, meaning: string, explicit?: string[] | null): React.ReactNode {
+  return splitJaHighlight(meaning, ja, explicit).map(([t, hit], i) => hit
     ? <span key={i} className="font-bold text-primary">{t}</span>
     : <span key={i}>{t}</span>)
 }
 
-export default function SenseExample({ example, translation, displayLocale, onPlay, isLoading, highlights, phrase, meaning }: Props) {
+export default function SenseExample({ example, translation, displayLocale, onPlay, isLoading, highlights, phrase, meaning, translationHighlight }: Props) {
   const showTranslation = displayLocale === 'ja' && !!translation
   if (!example && !showTranslation) return null
 
@@ -62,7 +64,7 @@ export default function SenseExample({ example, translation, displayLocale, onPl
       {showTranslation && translation && (
         <p>
           {meaning
-            ? renderTranslationWithMeaning(translation, meaning)
+            ? renderTranslationWithMeaning(translation, meaning, translationHighlight)
             : translation}
         </p>
       )}

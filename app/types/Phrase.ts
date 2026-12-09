@@ -6,6 +6,8 @@ export type PhraseSense = {
   explanation_en: string | null
   example_en: string | null
   example_ja: string | null
+  // 和訳の中で光らせる部分（表現に対応する日本語）。前から順に探す。無ければアプリ側の推定で光らせる
+  example_ja_highlight?: string[] | null
 }
 
 // scripts/export-phrases.mjs が書き出す app/data/phrases.json の 1 件

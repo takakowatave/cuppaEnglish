@@ -33,6 +33,8 @@ export type QuizCard = {
   meaningEn: string
   example?: string
   exampleJa?: string
+  // 和訳の強調部分（データで指定。無ければ meaning から推定）
+  exampleJaHighlight?: string[] | null
   headwordAudio: string | null
   exampleAudio: string | null
 }
@@ -49,6 +51,7 @@ export function buildQuizCards(phrases: Phrase[]): QuizCard[] {
       meaningEn: p.meaning_en ?? '',
       example: p.example_en ?? undefined,
       exampleJa: p.example_ja ?? undefined,
+      exampleJaHighlight: (p.senses ?? []).find((s) => s.example_ja === p.example_ja)?.example_ja_highlight ?? null,
       headwordAudio: p.headword_audio,
       exampleAudio: p.example_audio,
     })
@@ -191,12 +194,12 @@ function CardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, mode, autoPlayHeadwordAudio])
 
-  // 和訳は jaHighlightRanges で、語のまとまり・活用（急ぐ→急いで）ごとに光らせる
+  // 和訳はデータの強調部分（example_ja_highlight）で光らせる。無いカードだけ jaHighlightRanges で推定する
   const renderJaHighlighted = (ja: string) => {
-    if (!card.meaning) return <>{ja}</>
+    if (!card.meaning && !card.exampleJaHighlight) return <>{ja}</>
     return (
       <>
-        {splitJaHighlight(card.meaning, ja).map(([t, hit], i) =>
+        {splitJaHighlight(card.meaning, ja, card.exampleJaHighlight).map(([t, hit], i) =>
           hit ? <span key={i} className="text-quiz-review">{t}</span> : <span key={i}>{t}</span>
         )}
       </>
