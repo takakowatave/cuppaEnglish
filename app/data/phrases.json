@@ -61,7 +61,11 @@
         "meaning_en": "very little; hardly any",
         "meaning_ja": "ほとんど〜ない、わずかしかない",
         "explanation_en": "Here \"precious\" works as an intensifier before \"little\" or \"few\", meaning \"very little\" or \"hardly any\", often with an undertone of regret or irony that there should have been more.",
-        "explanation_ja": "\"precious\" は本来「大切な」だが、\"little\" や \"few\" の前で強意副詞として使われ、「わずかしか〜ない・ほとんど〜ない」の意味になる。会話でも書き言葉でも使われるが、やや格調高い響きがあり、フォーマルな新聞・政治スピーチ・文学作品でよく見られる。単に \"very little\" と言うより「本来あるべきものが少ない」という残念さや皮肉のニュアンスが加わる。"
+        "explanation_ja": "\"precious\" は本来「大切な」だが、\"little\" や \"few\" の前で強意副詞として使われ、「わずかしか〜ない・ほとんど〜ない」の意味になる。会話でも書き言葉でも使われるが、やや格調高い響きがあり、フォーマルな新聞・政治スピーチ・文学作品でよく見られる。単に \"very little\" と言うより「本来あるべきものが少ない」という残念さや皮肉のニュアンスが加わる。",
+        "example_ja_highlight": [
+          "ほとんど",
+          "なかった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -302,7 +306,10 @@
         "meaning_en": "to take care of someone or something",
         "meaning_ja": "〜の世話をする",
         "explanation_en": "Common in British English; American English often says take care of.",
-        "explanation_ja": "人や物の面倒を見るときに使う。イギリスでよく使い、アメリカでは take care of が普通。"
+        "explanation_ja": "人や物の面倒を見るときに使う。イギリスでよく使い、アメリカでは take care of が普通。",
+        "example_ja_highlight": [
+          "世話をして"
+        ]
       }
     ],
     "us_equivalent": "take care of someone",
@@ -342,7 +349,10 @@
         "meaning_en": "used to tell someone strongly not to do something",
         "meaning_ja": "絶対に〜しないで",
         "explanation_en": "A strong warning not to do something, sometimes used jokingly among friends.",
-        "explanation_ja": "相手に何かをしないよう強く禁じる言い方。怒りや脅しをこめた口調になるが、親しい間では冗談めかして使うこともある。Don't you dare! だけでも使う。"
+        "explanation_ja": "相手に何かをしないよう強く禁じる言い方。怒りや脅しをこめた口調になるが、親しい間では冗談めかして使うこともある。Don't you dare! だけでも使う。",
+        "example_ja_highlight": [
+          "絶対に言わないで"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -423,7 +433,10 @@
         "meaning_en": "to get full value for the money you have paid",
         "meaning_ja": "払った分の元を取る",
         "explanation_en": "Used when you make full use of something you have paid for.",
-        "explanation_ja": "食べ放題やチケットなど、お金を払ったものを十分に楽しむときに使う。欲張りな人をからかう言い方にもなる。"
+        "explanation_ja": "食べ放題やチケットなど、お金を払ったものを十分に楽しむときに使う。欲張りな人をからかう言い方にもなる。",
+        "example_ja_highlight": [
+          "元を取ろう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -584,7 +597,10 @@
         "meaning_en": "used to ask what has happened or what to do next, often with annoyance",
         "meaning_ja": "さて、どうする？",
         "explanation_en": "Expresses annoyance or uncertainty about what comes next.",
-        "explanation_ja": "次々に問題が起きていら立ったときや、次にどうするか困ったときに使う。"
+        "explanation_ja": "次々に問題が起きていら立ったときや、次にどうするか困ったときに使う。",
+        "example_ja_highlight": [
+          "さて、どうする"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -825,7 +841,10 @@
         "meaning_en": "I won't allow or accept something",
         "meaning_ja": "〜は許さない",
         "explanation_en": "Here \"have\" means \"accept or tolerate\". A firm, very British way of refusing to put up with something; \"I'm not having it\" is a common colloquial phrase.",
-        "explanation_ja": "have が「受け入れる」の意味になり、強くはねつける言い方です。I'm not having it. はイギリスの口語の定番です。"
+        "explanation_ja": "have が「受け入れる」の意味になり、強くはねつける言い方です。I'm not having it. はイギリスの口語の定番です。",
+        "example_ja_highlight": [
+          "許しません"
+        ]
       }
     ],
     "us_equivalent": "I won't put up with ~",
@@ -1067,7 +1086,10 @@
         "meaning_en": "to move along to make room for someone to sit",
         "meaning_ja": "詰めて座る",
         "explanation_en": "Used when asking someone to move to make space on a seat.",
-        "explanation_ja": "イギリスの口語。座っている人に「詰めて」と頼むくだけた言い方で、ベンチやソファ、座席で使う。"
+        "explanation_ja": "イギリスの口語。座っている人に「詰めて」と頼むくだけた言い方で、ベンチやソファ、座席で使う。",
+        "example_ja_highlight": [
+          "詰めて"
+        ]
       }
     ],
     "us_equivalent": "scoot over",
@@ -1147,7 +1169,10 @@
         "meaning_en": "the crime of entering a building illegally by force",
         "meaning_ja": "不法侵入",
         "explanation_en": "A legal term for forcing your way into a building.",
-        "explanation_ja": "戸や窓を破って他人の建物に押し入る犯罪を表す法律用語。ニュースでよく使う。"
+        "explanation_ja": "戸や窓を破って他人の建物に押し入る犯罪を表す法律用語。ニュースでよく使う。",
+        "example_ja_highlight": [
+          "住居侵入"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -1467,7 +1492,10 @@
         "meaning_en": "if I can avoid it",
         "meaning_ja": "できることなら（〜したくない）",
         "explanation_en": "Used with a negative to say you will avoid something if possible.",
-        "explanation_ja": "help が「避ける」の意味になる。否定の文と組み合わせて使う。"
+        "explanation_ja": "help が「避ける」の意味になる。否定の文と組み合わせて使う。",
+        "example_ja_highlight": [
+          "できることなら"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -1748,7 +1776,10 @@
         "meaning_en": "to continue",
         "meaning_ja": "続ける",
         "explanation_en": "A common spoken way of saying continue.",
-        "explanation_ja": "とくにイギリスでよく使う。continue と同じ意味で、Carry on. だけで「どうぞ続けて」。話に割り込んだあとで、相手に続きを促すときにも使う。"
+        "explanation_ja": "とくにイギリスでよく使う。continue と同じ意味で、Carry on. だけで「どうぞ続けて」。話に割り込んだあとで、相手に続きを促すときにも使う。",
+        "example_ja_highlight": [
+          "続けて"
+        ]
       }
     ],
     "us_equivalent": "keep going",
@@ -2189,7 +2220,10 @@
         "meaning_en": "to manage to get something, especially something hard to obtain",
         "meaning_ja": "〜を手に入れる",
         "explanation_en": "Suggests that the thing is hard to get.",
-        "explanation_ja": "なかなか手に入らないものを苦労して入手するニュアンスがある。"
+        "explanation_ja": "なかなか手に入らないものを苦労して入手するニュアンスがある。",
+        "example_ja_highlight": [
+          "手に入れた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -2229,7 +2263,10 @@
         "meaning_en": "to spoil something or do it badly",
         "meaning_ja": "〜を台無しにする",
         "explanation_en": "Used for plans, rooms, hair and so on. I messed up means I made a mistake.",
-        "explanation_ja": "計画や部屋、髪型など整っていたものを乱すときに使う。I messed up. だけで「やらかした」。"
+        "explanation_ja": "計画や部屋、髪型など整っていたものを乱すときに使う。I messed up. だけで「やらかした」。",
+        "example_ja_highlight": [
+          "台無しにして"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -2269,7 +2306,10 @@
         "meaning_en": "to make something happen or move faster",
         "meaning_ja": "〜を早める",
         "explanation_en": "Used for vehicles, processes and work. The opposite is slow something down.",
-        "explanation_ja": "乗り物だけでなく手続きや作業にも使う。speed things up で「ことを早く進める」。反対は slow something down。"
+        "explanation_ja": "乗り物だけでなく手続きや作業にも使う。speed things up で「ことを早く進める」。反対は slow something down。",
+        "example_ja_highlight": [
+          "早めて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -2631,7 +2671,10 @@
         "meaning_en": "to be very foolish to do something",
         "meaning_ja": "〜するなんてどうかしている",
         "explanation_en": "In British English mad often means crazy; American English usually says be crazy to.",
-        "explanation_ja": "イギリスでは mad を「頭がおかしい」の意味でよく使う。アメリカでは mad は「怒っている」が中心で、be crazy to do something が普通。"
+        "explanation_ja": "イギリスでは mad を「頭がおかしい」の意味でよく使う。アメリカでは mad は「怒っている」が中心で、be crazy to do something が普通。",
+        "example_ja_highlight": [
+          "するなんてどうかしてる"
+        ]
       }
     ],
     "us_equivalent": "be crazy to do something",
@@ -2671,7 +2714,10 @@
         "meaning_en": "used to say you cannot do something because you could lose your job",
         "meaning_ja": "（規則を破るのは）自分の仕事を賭けるほどの価値はない、やったら職を失いかねない",
         "explanation_en": "British; a rule-bound person is called a jobsworth. American English explains it more directly.",
-        "explanation_ja": "直訳は「自分の仕事の価値（job's worth）以上のことだ」。規則を破ってまでやる価値はない、やったら職を失う、という理屈で頼みを断るイギリスの言い方。融通のきかない人を jobsworth と呼ぶ。アメリカでは I could lose my job for that のように言う。"
+        "explanation_ja": "直訳は「自分の仕事の価値（job's worth）以上のことだ」。規則を破ってまでやる価値はない、やったら職を失う、という理屈で頼みを断るイギリスの言い方。融通のきかない人を jobsworth と呼ぶ。アメリカでは I could lose my job for that のように言う。",
+        "example_ja_highlight": [
+          "職を失いかねません"
+        ]
       }
     ],
     "us_equivalent": "I could lose my job for that",
@@ -2712,7 +2758,10 @@
         "meaning_en": "to be correct or properly arranged",
         "meaning_ja": "問題ない",
         "explanation_en": "Used for documents and procedures; also in Congratulations are in order.",
-        "explanation_ja": "書類や手続きがきちんとしていることを表す。Congratulations are in order. のような使い方もある。"
+        "explanation_ja": "書類や手続きがきちんとしていることを表す。Congratulations are in order. のような使い方もある。",
+        "example_ja_highlight": [
+          "問題はない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -2832,7 +2881,10 @@
         "meaning_en": "to not say anything, especially about a secret",
         "meaning_ja": "黙っている",
         "explanation_en": "Usually means not to reveal a secret or say something unwise.",
-        "explanation_ja": "ふつうは「秘密をしゃべらない」「余計なことを言わない」の意味で使う。"
+        "explanation_ja": "ふつうは「秘密をしゃべらない」「余計なことを言わない」の意味で使う。",
+        "example_ja_highlight": [
+          "黙っておく"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -3193,7 +3245,10 @@
         "meaning_en": "very useful",
         "meaning_ja": "すごく便利",
         "explanation_en": "In British informal English dead means very; American English uses really or super.",
-        "explanation_ja": "dead を形容詞の前に付けて強めるイギリスの口語。dead easy、dead good なども使う。アメリカでは really や super が普通。"
+        "explanation_ja": "dead を形容詞の前に付けて強めるイギリスの口語。dead easy、dead good なども使う。アメリカでは really や super が普通。",
+        "example_ja_highlight": [
+          "すごく役立つ"
+        ]
       }
     ],
     "us_equivalent": "really useful",
@@ -3515,7 +3570,10 @@
         "meaning_en": "to behave naturally",
         "meaning_ja": "自然体でいる",
         "explanation_en": "I'm not myself today means I don't feel normal.",
-        "explanation_ja": "Just be yourself. は緊張している相手を励ます定番。I'm not myself today. なら「今日は調子が出ない」。"
+        "explanation_ja": "Just be yourself. は緊張している相手を励ます定番。I'm not myself today. なら「今日は調子が出ない」。",
+        "example_ja_highlight": [
+          "自然体でいれば"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -3677,7 +3735,10 @@
         "meaning_en": "to say things that are silly or untrue",
         "meaning_ja": "ばかなことを言う",
         "explanation_en": "Used to dismiss what someone says as nonsense, often in a friendly way.",
-        "explanation_ja": "相手の言うことを「くだらない」「そんなわけない」と打ち消す。親しい間柄なら軽いツッコミ、口調次第ではきつくもなる。Rubbish! 一言でも同じ気持ちを表せる。イギリス英語らしい言い方。"
+        "explanation_ja": "相手の言うことを「くだらない」「そんなわけない」と打ち消す。親しい間柄なら軽いツッコミ、口調次第ではきつくもなる。Rubbish! 一言でも同じ気持ちを表せる。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "ばかなこと言わないで"
+        ]
       }
     ],
     "us_equivalent": "talk nonsense",
@@ -3718,7 +3779,10 @@
         "meaning_en": "completely crazy",
         "meaning_ja": "完全にどうかしている",
         "explanation_en": "A humorous, exaggerated way to say someone is crazy.",
-        "explanation_ja": "「頭がおかしい」をおおげさに言う。本気の悪口より、あきれや冗談まじりで使うことが多い。barking だけでも同じ意味になる。イギリス英語らしい言い方。"
+        "explanation_ja": "「頭がおかしい」をおおげさに言う。本気の悪口より、あきれや冗談まじりで使うことが多い。barking だけでも同じ意味になる。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "どうかしてる"
+        ]
       }
     ],
     "us_equivalent": "crazy / nuts",
@@ -3920,7 +3984,10 @@
         "meaning_en": "used to encourage someone to do something",
         "meaning_ja": "さあ、どうぞ（遠慮しないで）",
         "explanation_en": "Used to encourage someone, or (Go on then) to accept an offer.",
-        "explanation_ja": "ためらう相手の背中を押す「ほら、いいから」。勧められた側が Go on then. と言えば「じゃあ、いただこうかな」になる。"
+        "explanation_ja": "ためらう相手の背中を押す「ほら、いいから」。勧められた側が Go on then. と言えば「じゃあ、いただこうかな」になる。",
+        "example_ja_highlight": [
+          "遠慮しないで"
+        ]
       }
     ],
     "us_equivalent": "go ahead / come on",
@@ -4001,7 +4068,10 @@
         "meaning_en": "very",
         "meaning_ja": "とても、本当に",
         "explanation_en": "A warm, slightly old-fashioned way of saying very.",
-        "explanation_ja": "very をやわらかく、気持ちをこめて言う感じ。とくにお礼の Thanks ever so much. で耳にする。少し古風で、温かい響きがある。イギリス英語らしい言い方。"
+        "explanation_ja": "very をやわらかく、気持ちをこめて言う感じ。とくにお礼の Thanks ever so much. で耳にする。少し古風で、温かい響きがある。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "本当に"
+        ]
       }
     ],
     "us_equivalent": "so / really",
@@ -4041,7 +4111,10 @@
         "meaning_en": "to gradually affect someone through contact",
         "meaning_ja": "（性格や癖が）人にうつる",
         "explanation_en": "Used when someone's habits or qualities pass to another person over time.",
-        "explanation_ja": "一緒にいるうちに、考え方や癖が自然に移ること。良い意味にも悪い意味にも使う。"
+        "explanation_ja": "一緒にいるうちに、考え方や癖が自然に移ること。良い意味にも悪い意味にも使う。",
+        "example_ja_highlight": [
+          "うつった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -4204,7 +4277,10 @@
         "meaning_en": "to make yourself or a place look neater",
         "meaning_ja": "身なりを整える",
         "explanation_en": "To make yourself or somewhere look tidier and more presentable.",
-        "explanation_ja": "服装や髪をきちんとして見栄えをよくすること。smarten yourself up / smarten the place up のように、人にも場所にも使う。イギリス英語らしい言い方。"
+        "explanation_ja": "服装や髪をきちんとして見栄えをよくすること。smarten yourself up / smarten the place up のように、人にも場所にも使う。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "身なりを整えた"
+        ]
       }
     ],
     "us_equivalent": "clean up / spruce up",
@@ -4325,7 +4401,10 @@
         "meaning_en": "used to advise someone that they should do something",
         "meaning_ja": "〜したほうが身のためだ",
         "explanation_en": "A formal way of giving firm advice, sometimes as a warning.",
-        "explanation_ja": "遠回しだがきっぱりした忠告。上の立場から言うことが多く、皮肉や警告の響きを帯びることもある。"
+        "explanation_ja": "遠回しだがきっぱりした忠告。上の立場から言うことが多く、皮肉や警告の響きを帯びることもある。",
+        "example_ja_highlight": [
+          "ほうが身のため"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -4657,7 +4736,10 @@
         "meaning_en": "to talk about something for a long time in a boring way",
         "meaning_ja": "〜のことをくどくど話す",
         "explanation_en": "To keep talking about something in an annoying way.",
-        "explanation_ja": "同じ話をしつこく続けること。聞く側がうんざりしている気持ちがこもる。What are you going on about?（何をぶつぶつ言ってるの）とも。イギリス英語らしい言い方。"
+        "explanation_ja": "同じ話をしつこく続けること。聞く側がうんざりしている気持ちがこもる。What are you going on about?（何をぶつぶつ言ってるの）とも。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "くどくど話して"
+        ]
       }
     ],
     "us_equivalent": "go on and on about something",
@@ -4697,7 +4779,10 @@
         "meaning_en": "to make someone extremely bored",
         "meaning_ja": "人をうんざりするほど退屈させる",
         "explanation_en": "An informal, exaggerated way to say someone is very boring.",
-        "explanation_ja": "退屈さをおおげさに言う。bore someone to death / to tears と同じ意味で、よりくだけた響き。イギリス英語らしい言い方。"
+        "explanation_ja": "退屈さをおおげさに言う。bore someone to death / to tears と同じ意味で、よりくだけた響き。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "死ぬほど退屈"
+        ]
       }
     ],
     "us_equivalent": "bore someone to death",
@@ -4737,7 +4822,10 @@
         "meaning_en": "to leave quietly, especially to avoid work",
         "meaning_ja": "こっそり抜け出す",
         "explanation_en": "To leave quietly, usually to avoid something.",
-        "explanation_ja": "仕事やつまらない場から、目立たないように立ち去ること。後ろめたさや怠けのニュアンスがある。イギリス英語らしい言い方。"
+        "explanation_ja": "仕事やつまらない場から、目立たないように立ち去ること。後ろめたさや怠けのニュアンスがある。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "こっそり抜けて"
+        ]
       }
     ],
     "us_equivalent": "sneak off / slip away",
@@ -4980,7 +5068,10 @@
         "meaning_en": "to treat someone badly by changing plans or not being honest",
         "meaning_ja": "人を振り回す、いいかげんに扱う",
         "explanation_en": "To cause someone trouble by being unreliable or dishonest.",
-        "explanation_ja": "予定をころころ変えたり、はっきりしなかったりして相手を困らせること。Stop messing me about.（振り回さないで）の形が多い。イギリス英語らしい言い方。"
+        "explanation_ja": "予定をころころ変えたり、はっきりしなかったりして相手を困らせること。Stop messing me about.（振り回さないで）の形が多い。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "振り回されて"
+        ]
       }
     ],
     "us_equivalent": "jerk someone around",
@@ -5182,7 +5273,10 @@
         "meaning_en": "to speak angrily to someone because they have done something wrong",
         "meaning_ja": "人を叱る",
         "explanation_en": "To speak angrily to someone about something they did wrong.",
-        "explanation_ja": "悪いことをした人を叱ること。get told off（叱られる）の形でもよく使う。scold よりずっと日常的。"
+        "explanation_ja": "悪いことをした人を叱ること。get told off（叱られる）の形でもよく使う。scold よりずっと日常的。",
+        "example_ja_highlight": [
+          "叱られた"
+        ]
       }
     ],
     "us_equivalent": "yell at someone / chew someone out",
@@ -5263,7 +5357,10 @@
         "meaning_en": "to think someone is capable of doing something bad",
         "meaning_ja": "あの人ならやりかねない",
         "explanation_en": "To believe someone would be capable of doing something bad.",
-        "explanation_ja": "直訳は「その人ならそれをしないとは思わない」。悪いことや意外なことを、その人ならやってもおかしくないと思うこと。皮肉まじりに使う。"
+        "explanation_ja": "直訳は「その人ならそれをしないとは思わない」。悪いことや意外なことを、その人ならやってもおかしくないと思うこと。皮肉まじりに使う。",
+        "example_ja_highlight": [
+          "やりかねない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -5507,7 +5604,10 @@
         "meaning_en": "used before an adjective to say something is pleasantly so",
         "meaning_ja": "とても〜で気持ちいい",
         "explanation_en": "Used before an adjective to say something is pleasantly that way.",
-        "explanation_ja": "lovely and warm / lovely and quiet のように、形容詞の前に付けて「心地よく〜」と言う。ほめ言葉として温かい響き。イギリス英語らしい言い方。"
+        "explanation_ja": "lovely and warm / lovely and quiet のように、形容詞の前に付けて「心地よく〜」と言う。ほめ言葉として温かい響き。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "ぽかぽかで気持ちよかった"
+        ]
       }
     ],
     "us_equivalent": "nice and something",
@@ -5671,7 +5771,10 @@
         "meaning_en": "to laugh a lot and loudly",
         "meaning_ja": "笑い転げる",
         "explanation_en": "To laugh uncontrollably.",
-        "explanation_ja": "直訳は「笑ってあちこちに倒れる」。おなかを抱えて大笑いする様子。fall about だけでも同じ意味になる。イギリス英語らしい言い方。"
+        "explanation_ja": "直訳は「笑ってあちこちに倒れる」。おなかを抱えて大笑いする様子。fall about だけでも同じ意味になる。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "笑い転げた"
+        ]
       }
     ],
     "us_equivalent": "crack up / be in stitches",
@@ -5712,7 +5815,11 @@
         "meaning_en": "to make someone stop feeling pleased with themselves",
         "meaning_ja": "人の得意げな顔を消す、鼻を明かす",
         "explanation_en": "To make someone stop looking smug or pleased.",
-        "explanation_ja": "にやにやしている相手を、何かで黙らせること。Wipe that smile off your face!（にやにやするな）と叱るときにも。"
+        "explanation_ja": "にやにやしている相手を、何かで黙らせること。Wipe that smile off your face!（にやにやするな）と叱るときにも。",
+        "example_ja_highlight": [
+          "得意げな顔",
+          "消える"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -5873,7 +5980,10 @@
         "meaning_en": "used to ask why someone is behaving strangely",
         "meaning_ja": "〜はいったいどうしたんだ",
         "explanation_en": "Used when someone is acting unusually.",
-        "explanation_ja": "いつもと様子が違う人に「どうしちゃったの」と驚くときの言い方。What's got into you?"
+        "explanation_ja": "いつもと様子が違う人に「どうしちゃったの」と驚くときの言い方。What's got into you?",
+        "example_ja_highlight": [
+          "いったいどうしたんだろう"
+        ]
       }
     ],
     "us_equivalent": "what's gotten into someone",
@@ -5994,7 +6104,10 @@
         "meaning_en": "to avoid talking about what is important",
         "meaning_ja": "遠回しに言う",
         "explanation_en": "To avoid saying something directly.",
-        "explanation_ja": "直訳は「茂みの周りをたたく」。狩りで、獲物のいる茂みを直接たたかず周りばかりたたくことから。本題に入らず、遠回しな言い方をすること。Don't beat about the bush.（はっきり言って）の形が多い。イギリス英語らしい言い方。"
+        "explanation_ja": "直訳は「茂みの周りをたたく」。狩りで、獲物のいる茂みを直接たたかず周りばかりたたくことから。本題に入らず、遠回しな言い方をすること。Don't beat about the bush.（はっきり言って）の形が多い。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "遠回しに言わないで"
+        ]
       }
     ],
     "us_equivalent": "beat around the bush",
@@ -6035,7 +6148,10 @@
         "meaning_en": "to refuse to allow something",
         "meaning_ja": "（〜するなんて）とんでもないと聞き入れない",
         "explanation_en": "To refuse to allow or consider something.",
-        "explanation_ja": "直訳は「そんなことは聞こうともしない」。相手の申し出や提案をきっぱり断ること。遠慮や好意から断る場面でもよく使う（支払いを申し出たのに「とんでもない」と言われる、など）。"
+        "explanation_ja": "直訳は「そんなことは聞こうともしない」。相手の申し出や提案をきっぱり断ること。遠慮や好意から断る場面でもよく使う（支払いを申し出たのに「とんでもない」と言われる、など）。",
+        "example_ja_highlight": [
+          "とんでもないと聞き入れなかった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -6157,7 +6273,10 @@
         "meaning_en": "all at the same time",
         "meaning_ja": "一度に、一気に",
         "explanation_en": "Doing something all at once rather than in parts.",
-        "explanation_ja": "分けずに一回で済ませること。読み切る・飲み干す・払うなど何にでも使える。イギリス英語らしい言い方。"
+        "explanation_ja": "分けずに一回で済ませること。読み切る・飲み干す・払うなど何にでも使える。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "一気に"
+        ]
       }
     ],
     "us_equivalent": "in one sitting / all at once",
@@ -6318,7 +6437,10 @@
         "meaning_en": "to do your share of the work",
         "meaning_ja": "自分の役割を果たす",
         "explanation_en": "To do your share of a shared task.",
-        "explanation_ja": "bit は「自分の分け前、分担」。みんなで取り組むことの中で、自分の分担をこなすこと。環境や地域活動の文脈でもよく使う。イギリス英語らしい言い方。"
+        "explanation_ja": "bit は「自分の分け前、分担」。みんなで取り組むことの中で、自分の分担をこなすこと。環境や地域活動の文脈でもよく使う。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "自分の役割を果たさ"
+        ]
       }
     ],
     "us_equivalent": "do one's part",
@@ -6359,7 +6481,10 @@
         "meaning_en": "to speak to someone briefly, often privately",
         "meaning_ja": "〜とちょっと話をする",
         "explanation_en": "To talk to someone briefly, often about something private or a problem.",
-        "explanation_ja": "ちょっと話す、という意味だが、内々の注意や相談をにおわせることが多い。Can I have a word?（ちょっといい？）は職場の定番。イギリス英語らしい言い方。"
+        "explanation_ja": "ちょっと話す、という意味だが、内々の注意や相談をにおわせることが多い。Can I have a word?（ちょっといい？）は職場の定番。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "ちょっと話せる"
+        ]
       }
     ],
     "us_equivalent": "talk to someone",
@@ -6399,7 +6524,10 @@
         "meaning_en": "to tell a secret",
         "meaning_ja": "（秘密を）漏らす",
         "explanation_en": "To reveal something that was meant to be secret.",
-        "explanation_ja": "知っていることを人に明かすこと。否定文 Don't let on.（内緒ね）で使うことが多い。"
+        "explanation_ja": "知っていることを人に明かすこと。否定文 Don't let on.（内緒ね）で使うことが多い。",
+        "example_ja_highlight": [
+          "漏らさないで"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -6562,7 +6690,10 @@
         "meaning_en": "to begin doing something",
         "meaning_ja": "〜に取りかかる",
         "explanation_en": "To begin working on something.",
-        "explanation_ja": "仕事・宿題・食事などに手をつけること。Let's make a start.（始めましょう）は会議の冒頭でも使う。イギリス英語らしい言い方。"
+        "explanation_ja": "仕事・宿題・食事などに手をつけること。Let's make a start.（始めましょう）は会議の冒頭でも使う。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "取りかからないと"
+        ]
       }
     ],
     "us_equivalent": "get started on something",
@@ -6602,7 +6733,10 @@
         "meaning_en": "crazy or behaving very strangely",
         "meaning_ja": "イカれている",
         "explanation_en": "Informal; used in both British and American English.",
-        "explanation_ja": "「頭がおかしい」のくだけた言い方。rocker は揺り椅子の脚で、椅子から外れた状態にたとえている。悪口だけでなく、あきれや感心をこめて使うこともある。"
+        "explanation_ja": "「頭がおかしい」のくだけた言い方。rocker は揺り椅子の脚で、椅子から外れた状態にたとえている。悪口だけでなく、あきれや感心をこめて使うこともある。",
+        "example_ja_highlight": [
+          "イカれてる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -6643,7 +6777,10 @@
         "meaning_en": "to force someone to leave a place",
         "meaning_ja": "人を追い出す",
         "explanation_en": "An informal way to say make someone leave.",
-        "explanation_ja": "店・家・学校などから人を追い出すこと。chuck は throw のくだけた言い方で、イギリスでとてもよく使う。chuck something out なら「物を捨てる」。"
+        "explanation_ja": "店・家・学校などから人を追い出すこと。chuck は throw のくだけた言い方で、イギリスでとてもよく使う。chuck something out なら「物を捨てる」。",
+        "example_ja_highlight": [
+          "追い出された"
+        ]
       }
     ],
     "us_equivalent": "kick someone out",
@@ -6684,7 +6821,10 @@
         "meaning_en": "to get the best result",
         "meaning_ja": "一番になる、トップを取る",
         "explanation_en": "To achieve the best result in a test or competition.",
-        "explanation_ja": "試験や競争で一位になること。come top of the class のように使う。come second, come last も同じ型。イギリス英語らしい言い方。"
+        "explanation_ja": "試験や競争で一位になること。come top of the class のように使う。come second, come last も同じ型。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "一番だった"
+        ]
       }
     ],
     "us_equivalent": "come in first / get the top score",
@@ -6848,7 +6988,10 @@
         "meaning_en": "if something slips your mind, you forget it",
         "meaning_ja": "うっかり忘れる",
         "explanation_en": "Used to say you forgot something, often as a soft apology.",
-        "explanation_ja": "主語は「忘れたこと」の方で、It slipped my mind. の形が定番。「忘れていた」をやわらかく言える。"
+        "explanation_ja": "主語は「忘れたこと」の方で、It slipped my mind. の形が定番。「忘れていた」をやわらかく言える。",
+        "example_ja_highlight": [
+          "うっかり忘れてた"
+        ]
       }
     ],
     "us_equivalent": "slip one's mind",
@@ -6930,7 +7073,10 @@
         "meaning_en": "used to say that someone deserves praise",
         "meaning_ja": "〜には脱帽だ、〜は認めざるをえない",
         "explanation_en": "Used to admit that someone deserves praise, sometimes reluctantly.",
-        "explanation_ja": "直訳は「その人に（賞賛を）手渡さなければならない」。あまり認めたくない相手でも、その点はすごいと素直に認める言い方。You have to hand it to her. のように使う。"
+        "explanation_ja": "直訳は「その人に（賞賛を）手渡さなければならない」。あまり認めたくない相手でも、その点はすごいと素直に認める言い方。You have to hand it to her. のように使う。",
+        "example_ja_highlight": [
+          "脱帽だ"
+        ]
       }
     ],
     "us_equivalent": "have to hand it to someone",
@@ -7299,7 +7445,10 @@
         "meaning_en": "to keep hoping even though success is unlikely",
         "meaning_ja": "望みが薄いのに願い続ける",
         "explanation_en": "To continue to hope when there is little reason to.",
-        "explanation_ja": "ほぼ無理だとわかっていながら、それでも期待をつなぐ。hope against hope that 〜 の形で使う。"
+        "explanation_ja": "ほぼ無理だとわかっていながら、それでも期待をつなぐ。hope against hope that 〜 の形で使う。",
+        "example_ja_highlight": [
+          "望みが薄いのに願い続けていた"
+        ]
       }
     ],
     "us_equivalent": "hope against hope",
@@ -7340,7 +7489,10 @@
         "meaning_en": "to try to do more than you are able to",
         "meaning_ja": "自分の手に余ることを引き受ける",
         "explanation_en": "To take on a task that is too big for you.",
-        "explanation_ja": "できる以上のことに手を出して苦しむこと。忠告として Don't bite off more than you can chew. とよく言う。"
+        "explanation_ja": "できる以上のことに手を出して苦しむこと。忠告として Don't bite off more than you can chew. とよく言う。",
+        "example_ja_highlight": [
+          "自分の手に余ることを引き受けちゃった"
+        ]
       }
     ],
     "us_equivalent": "bite off more than one can chew",
@@ -7431,7 +7583,10 @@
         "meaning_en": "to make a car go faster",
         "meaning_ja": "アクセルを踏み込む",
         "explanation_en": "To drive faster by pressing the accelerator.",
-        "explanation_ja": "車のスピードを上げること。急いでいるときに使うイギリスの口語。"
+        "explanation_ja": "車のスピードを上げること。急いでいるときに使うイギリスの口語。",
+        "example_ja_highlight": [
+          "スピード上げて"
+        ]
       }
     ],
     "us_equivalent": "put one's foot down / step on it",
@@ -7595,7 +7750,10 @@
         "meaning_en": "to be very obvious",
         "meaning_ja": "一目瞭然だ",
         "explanation_en": "A British informal way of saying something is very obvious.",
-        "explanation_ja": "直訳は「1マイル先からでも目立つ」。誰が見てもすぐわかるほど目立つ、明らかだということ。イギリスの口語。stick out a mile とも言う。"
+        "explanation_ja": "直訳は「1マイル先からでも目立つ」。誰が見てもすぐわかるほど目立つ、明らかだということ。イギリスの口語。stick out a mile とも言う。",
+        "example_ja_highlight": [
+          "一目瞭然だった"
+        ]
       }
     ],
     "us_equivalent": "be obvious / stick out like a sore thumb",
@@ -7677,7 +7835,10 @@
         "meaning_en": "if success goes to your head, it makes you too proud",
         "meaning_ja": "（成功などが）〜をいい気にさせる／酔いが回る",
         "explanation_en": "If success goes to your head, it makes you arrogant.",
-        "explanation_ja": "成功やほめ言葉で調子に乗ること。Don't let it go to your head.（調子に乗るなよ）が定番。お酒が回る意味でも使う。"
+        "explanation_ja": "成功やほめ言葉で調子に乗ること。Don't let it go to your head.（調子に乗るなよ）が定番。お酒が回る意味でも使う。",
+        "example_ja_highlight": [
+          "いい気になる"
+        ]
       }
     ],
     "us_equivalent": "go to someone's head",
@@ -7840,7 +8001,10 @@
         "meaning_en": "used to say it is better to let something out, such as a burp or feelings",
         "meaning_ja": "出しちゃった方がいい",
         "explanation_en": "Used humorously about burping, or kindly about expressing feelings.",
-        "explanation_ja": "げっぷや吐き気について冗談っぽく言うのが元の使い方。気持ちや涙を「ためこまずに出した方がいい」と励ますのにも使う。"
+        "explanation_ja": "げっぷや吐き気について冗談っぽく言うのが元の使い方。気持ちや涙を「ためこまずに出した方がいい」と励ますのにも使う。",
+        "example_ja_highlight": [
+          "出しちゃった方が"
+        ]
       }
     ],
     "us_equivalent": "let it all out",
@@ -7922,7 +8086,10 @@
         "meaning_en": "used to say you are sure something will not happen",
         "meaning_ja": "（〜なら）逆立ちしてみせる、絶対にありえない",
         "explanation_en": "Used to say you are certain something is not true or will not happen.",
-        "explanation_ja": "「もし〜なら帽子を食べてみせる」と言って、ありえないと強調する。If 〜, I'll eat my hat. の形で使う。"
+        "explanation_ja": "「もし〜なら帽子を食べてみせる」と言って、ありえないと強調する。If 〜, I'll eat my hat. の形で使う。",
+        "example_ja_highlight": [
+          "逆立ちでもしてみせる"
+        ]
       }
     ],
     "us_equivalent": "I'll eat my hat",
@@ -7963,7 +8130,10 @@
         "meaning_en": "to want to complain to someone about something",
         "meaning_ja": "〜に言いたい文句がある",
         "explanation_en": "To have something to complain about to someone.",
-        "explanation_ja": "直訳は「（犬がしゃぶるような）ほじる骨がある」。じっくり話をつけたい件がある、ということ。相手に話をつけたい不満があるときの切り出し。冗談めかして使うことも多い。"
+        "explanation_ja": "直訳は「（犬がしゃぶるような）ほじる骨がある」。じっくり話をつけたい件がある、ということ。相手に話をつけたい不満があるときの切り出し。冗談めかして使うことも多い。",
+        "example_ja_highlight": [
+          "言いたいことがある"
+        ]
       }
     ],
     "us_equivalent": "have a bone to pick with someone",
@@ -8004,7 +8174,10 @@
         "meaning_en": "hard physical effort, especially when cleaning",
         "meaning_ja": "力仕事、ごしごし磨く手間",
         "explanation_en": "Hard work with your hands, especially cleaning.",
-        "explanation_ja": "道具に頼らず手を動かして頑張ること。掃除の話で「ちょっと力を入れれば落ちるよ」というときによく使う。"
+        "explanation_ja": "道具に頼らず手を動かして頑張ること。掃除の話で「ちょっと力を入れれば落ちるよ」というときによく使う。",
+        "example_ja_highlight": [
+          "ごしごし磨けば"
+        ]
       }
     ],
     "us_equivalent": "elbow grease",
@@ -8167,7 +8340,10 @@
         "meaning_en": "to be tired of something and unwilling to accept it any more",
         "meaning_ja": "〜にはもううんざりだ",
         "explanation_en": "To be unable to tolerate something any longer.",
-        "explanation_ja": "我慢の限界に来て、もう耐えられないという気持ち。I've had enough! だけでも強い不満を表せる。"
+        "explanation_ja": "我慢の限界に来て、もう耐えられないという気持ち。I've had enough! だけでも強い不満を表せる。",
+        "example_ja_highlight": [
+          "もううんざりだ"
+        ]
       }
     ],
     "us_equivalent": "be fed up with something",
@@ -8290,7 +8466,10 @@
         "meaning_en": "to avoid someone or something",
         "meaning_ja": "〜を避ける、近づかない",
         "explanation_en": "To keep away from someone or something.",
-        "explanation_ja": "危なそう・面倒そうな人や物から距離をとること。船が間をあけて停泊するイメージから来ている。"
+        "explanation_ja": "危なそう・面倒そうな人や物から距離をとること。船が間をあけて停泊するイメージから来ている。",
+        "example_ja_highlight": [
+          "近づかない方がいい"
+        ]
       }
     ],
     "us_equivalent": "steer clear of someone",
@@ -8340,7 +8519,10 @@
         "meaning_en": "behaving in a way that is unacceptable",
         "meaning_ja": "（言動が）ひどい、一線を越えている",
         "explanation_en": "Informal British for behaviour that is unacceptable.",
-        "explanation_ja": "人の言動が失礼すぎる、ありえないと非難するイギリスの口語。"
+        "explanation_ja": "人の言動が失礼すぎる、ありえないと非難するイギリスの口語。",
+        "example_ja_highlight": [
+          "ひどすぎる"
+        ]
       }
     ],
     "us_equivalent": "out of order / out of line",
@@ -8381,7 +8563,10 @@
         "meaning_en": "to sound familiar",
         "meaning_ja": "聞き覚えがある",
         "explanation_en": "To seem familiar.",
-        "explanation_ja": "直訳は「ベルが鳴る」。記憶の中でベルが鳴るイメージ。名前や話が「どこかで聞いたことがある」と感じること。Does that ring a bell?（心当たりある？）とよく聞く。"
+        "explanation_ja": "直訳は「ベルが鳴る」。記憶の中でベルが鳴るイメージ。名前や話が「どこかで聞いたことがある」と感じること。Does that ring a bell?（心当たりある？）とよく聞く。",
+        "example_ja_highlight": [
+          "聞き覚えはある"
+        ]
       }
     ],
     "us_equivalent": "ring a bell",
@@ -8463,7 +8648,11 @@
         "meaning_en": "used to say you would never do something",
         "meaning_ja": "お金をもらっても嫌だ",
         "explanation_en": "Used to say you would refuse to do something under any circumstances.",
-        "explanation_ja": "「頼まれても絶対にやらない」と強く拒否する。I wouldn't do that if you paid me. の形でも使う。"
+        "explanation_ja": "「頼まれても絶対にやらない」と強く拒否する。I wouldn't do that if you paid me. の形でも使う。",
+        "example_ja_highlight": [
+          "お金をもらっても",
+          "やらない"
+        ]
       }
     ],
     "us_equivalent": "not for a million dollars",
@@ -8504,7 +8693,10 @@
         "meaning_en": "to look around a place to see what you can find",
         "meaning_ja": "ちょっと見て回る、あさる",
         "explanation_en": "To search or look around a place casually.",
-        "explanation_ja": "何か見つからないかと、あちこちのぞいて回ること。気軽な探索のニュアンス。have a poke about とも言う。"
+        "explanation_ja": "何か見つからないかと、あちこちのぞいて回ること。気軽な探索のニュアンス。have a poke about とも言う。",
+        "example_ja_highlight": [
+          "ちょっと見て回ろう"
+        ]
       }
     ],
     "us_equivalent": "poke around / look around",
@@ -8545,7 +8737,10 @@
         "meaning_en": "to cry a lot and for a long time",
         "meaning_ja": "泣きじゃくる",
         "explanation_en": "To cry very hard.",
-        "explanation_ja": "涙がかれるほど激しく泣くこと。映画や別れ話でよく使う。"
+        "explanation_ja": "涙がかれるほど激しく泣くこと。映画や別れ話でよく使う。",
+        "example_ja_highlight": [
+          "泣きじゃくっちゃった"
+        ]
       }
     ],
     "us_equivalent": "cry one's eyes out",
@@ -8586,7 +8781,10 @@
         "meaning_en": "to decide not to do something because you are afraid",
         "meaning_ja": "おじけづいてやめる",
         "explanation_en": "To lose your nerve and not do something.",
-        "explanation_ja": "怖くなって土壇場でやめること。chicken out of 〜 の形でも使う。からかうニュアンスがある。"
+        "explanation_ja": "怖くなって土壇場でやめること。chicken out of 〜 の形でも使う。からかうニュアンスがある。",
+        "example_ja_highlight": [
+          "おじけづいてやめちゃった"
+        ]
       }
     ],
     "us_equivalent": "chicken out",
@@ -8791,7 +8989,10 @@
         "meaning_en": "used to tell someone not to be stupid",
         "meaning_ja": "ばかなこと言うな",
         "explanation_en": "An informal British way of telling someone not to be stupid.",
-        "explanation_ja": "thick は口語で「頭が鈍い」。友だちの見当違いな発言を強めに打ち消す。イギリスでよく使い、相手によっては失礼になる。"
+        "explanation_ja": "thick は口語で「頭が鈍い」。友だちの見当違いな発言を強めに打ち消す。イギリスでよく使い、相手によっては失礼になる。",
+        "example_ja_highlight": [
+          "ばかなこと言わないで"
+        ]
       }
     ],
     "us_equivalent": "don't be dumb / don't be silly",
@@ -8832,7 +9033,10 @@
         "meaning_en": "to be going to experience something, usually unpleasant",
         "meaning_ja": "（大変なこと）が待ち受けている、〜な目にあう",
         "explanation_en": "To be about to experience something, often unpleasant.",
-        "explanation_ja": "これから〜な目にあう、という予告。be in for a shock / a treat のように、よいことにも悪いことにも使う。"
+        "explanation_ja": "これから〜な目にあう、という予告。be in for a shock / a treat のように、よいことにも悪いことにも使う。",
+        "example_ja_highlight": [
+          "痛い目にあう"
+        ]
       }
     ],
     "us_equivalent": "be in for something",
@@ -8873,7 +9077,10 @@
         "meaning_en": "to treat someone badly because you are upset",
         "meaning_ja": "〜に八つ当たりする",
         "explanation_en": "To make someone suffer because you are angry or upset.",
-        "explanation_ja": "直訳は「それ（いら立ち）を〜にぶつけて出す」。自分のいらいらを関係ない人にぶつけること。Don't take it out on me.（私に当たらないで）が定番。"
+        "explanation_ja": "直訳は「それ（いら立ち）を〜にぶつけて出す」。自分のいらいらを関係ない人にぶつけること。Don't take it out on me.（私に当たらないで）が定番。",
+        "example_ja_highlight": [
+          "八つ当たりしないで"
+        ]
       }
     ],
     "us_equivalent": "take it out on someone",
@@ -9119,7 +9326,10 @@
         "meaning_en": "to encourage someone to do something, usually something bad",
         "meaning_ja": "〜をけしかける、あおる",
         "explanation_en": "To urge someone to do something, often foolish.",
-        "explanation_ja": "よくないことや無謀なことをやれとそそのかすこと。周りがはやし立てるイメージ。"
+        "explanation_ja": "よくないことや無謀なことをやれとそそのかすこと。周りがはやし立てるイメージ。",
+        "example_ja_highlight": [
+          "けしかけられて"
+        ]
       }
     ],
     "us_equivalent": "egg someone on",
@@ -9159,7 +9369,10 @@
         "meaning_en": "to avoid attracting attention",
         "meaning_ja": "目立たないようにする",
         "explanation_en": "To avoid drawing attention to yourself.",
-        "explanation_ja": "騒ぎを避けて、しばらくおとなしくしていること。"
+        "explanation_ja": "騒ぎを避けて、しばらくおとなしくしていること。",
+        "example_ja_highlight": [
+          "目立たないようにしていた"
+        ]
       }
     ],
     "us_equivalent": "keep a low profile",
@@ -9199,7 +9412,10 @@
         "meaning_en": "to mention something often or carelessly",
         "meaning_ja": "（言葉・数字などが）飛び交う、軽々しく口にされる",
         "explanation_en": "To mention something frequently or without care.",
-        "explanation_ja": "名前・数字・言葉を、よく考えずにあちこちで言いふらすこと。受け身 be bandied about の形も多い。"
+        "explanation_ja": "名前・数字・言葉を、よく考えずにあちこちで言いふらすこと。受け身 be bandied about の形も多い。",
+        "example_ja_highlight": [
+          "飛び交って"
+        ]
       }
     ],
     "us_equivalent": "throw something around",
@@ -9239,7 +9455,10 @@
         "meaning_en": "to have an argument or disagreement with someone",
         "meaning_ja": "〜とひと悶着ある",
         "explanation_en": "To have an argument or trouble with someone.",
-        "explanation_ja": "口論やもめごとを起こすこと。警察・上司・近所の人などとのトラブルによく使う。"
+        "explanation_ja": "口論やもめごとを起こすこと。警察・上司・近所の人などとのトラブルによく使う。",
+        "example_ja_highlight": [
+          "ひと悶着あった"
+        ]
       }
     ],
     "us_equivalent": "have a run-in with someone",
@@ -9280,7 +9499,10 @@
         "meaning_en": "angry, worried or flustered",
         "meaning_ja": "かっかしている、あたふたしている",
         "explanation_en": "Agitated, upset or flustered.",
-        "explanation_ja": "暑さや怒り・焦りで落ち着かない様子。get all hot and bothered（かっかする）の形が多い。"
+        "explanation_ja": "暑さや怒り・焦りで落ち着かない様子。get all hot and bothered（かっかする）の形が多い。",
+        "example_ja_highlight": [
+          "かっかしなくても"
+        ]
       }
     ],
     "us_equivalent": "hot and bothered",
@@ -9402,7 +9624,10 @@
         "meaning_en": "to think or talk about something all the time",
         "meaning_ja": "〜のことで頭がいっぱいだ",
         "explanation_en": "To be obsessed with an idea.",
-        "explanation_ja": "直訳は「帽子の中に蜂がいる」。頭の中でぶんぶん鳴りやまないイメージ。ある考えにとりつかれて、何度もそれを気にしたり話したりすること。bonnet は昔の帽子。"
+        "explanation_ja": "直訳は「帽子の中に蜂がいる」。頭の中でぶんぶん鳴りやまないイメージ。ある考えにとりつかれて、何度もそれを気にしたり話したりすること。bonnet は昔の帽子。",
+        "example_ja_highlight": [
+          "頭がいっぱいだ"
+        ]
       }
     ],
     "us_equivalent": "be hung up on something",
@@ -9525,7 +9750,10 @@
         "meaning_en": "to be serious",
         "meaning_ja": "笑いごとではない",
         "explanation_en": "To be a serious matter.",
-        "explanation_ja": "深刻な問題を、冗談で済ませる相手にくぎを刺す言い方。"
+        "explanation_ja": "深刻な問題を、冗談で済ませる相手にくぎを刺す言い方。",
+        "example_ja_highlight": [
+          "笑いごとじゃない"
+        ]
       }
     ],
     "us_equivalent": "be no laughing matter",
@@ -9607,7 +9835,10 @@
         "meaning_en": "to eat a very large amount",
         "meaning_ja": "がつがつ食べる、食べすぎる",
         "explanation_en": "To eat a lot of food greedily.",
-        "explanation_ja": "思いきりたくさん食べること。pig out on 〜 で食べたものを続ける。くだけた口語。"
+        "explanation_ja": "思いきりたくさん食べること。pig out on 〜 で食べたものを続ける。くだけた口語。",
+        "example_ja_highlight": [
+          "がつがつ食べた"
+        ]
       }
     ],
     "us_equivalent": "pig out",
@@ -9648,7 +9879,10 @@
         "meaning_en": "to be slow to understand things",
         "meaning_ja": "のみこみが遅い",
         "explanation_en": "To be slow to understand.",
-        "explanation_ja": "話の意味や冗談をすぐに理解できないこと。自分について I'm a bit slow on the uptake today. と言うとやわらかい。"
+        "explanation_ja": "話の意味や冗談をすぐに理解できないこと。自分について I'm a bit slow on the uptake today. と言うとやわらかい。",
+        "example_ja_highlight": [
+          "のみこみが遅くて"
+        ]
       }
     ],
     "us_equivalent": "be slow on the uptake",
@@ -9689,7 +9923,10 @@
         "meaning_en": "to avoid attention or trouble, or to work hard quietly",
         "meaning_ja": "目立たないようにする、黙々とやる",
         "explanation_en": "To avoid attention, or to work quietly and hard.",
-        "explanation_ja": "もめごとに巻き込まれないよう静かにしていること。「余計なことをせず黙々と働く」意味でも使う。"
+        "explanation_ja": "もめごとに巻き込まれないよう静かにしていること。「余計なことをせず黙々と働く」意味でも使う。",
+        "example_ja_highlight": [
+          "余計なことせず黙々とやる"
+        ]
       }
     ],
     "us_equivalent": "keep one's head down",
@@ -9770,7 +10007,10 @@
         "meaning_en": "to be the final problem that makes you lose patience",
         "meaning_ja": "堪忍袋の緒が切れる決定打だ",
         "explanation_en": "To be the last in a series of problems that makes a situation unbearable.",
-        "explanation_ja": "直訳は「最後のわら」。ラクダの背に荷を積み続け、最後のわら1本で背骨が折れるということわざから。小さな不満が積もった末の、最後のひと押しになる出来事。the final straw とも言う。"
+        "explanation_ja": "直訳は「最後のわら」。ラクダの背に荷を積み続け、最後のわら1本で背骨が折れるということわざから。小さな不満が積もった末の、最後のひと押しになる出来事。the final straw とも言う。",
+        "example_ja_highlight": [
+          "堪忍袋の緒が切れた"
+        ]
       }
     ],
     "us_equivalent": "be the last straw",
@@ -9811,7 +10051,10 @@
         "meaning_en": "used to say that something is more true than someone thinks",
         "meaning_ja": "意外とそうなんだよ",
         "explanation_en": "Used to say that the truth is different from what someone expects.",
-        "explanation_ja": "相手が「そんなはずない」と思っていることに、「いや、思っている以上にそうなんだ」と返す。"
+        "explanation_ja": "相手が「そんなはずない」と思っていることに、「いや、思っている以上にそうなんだ」と返す。",
+        "example_ja_highlight": [
+          "意外と"
+        ]
       }
     ],
     "us_equivalent": "you'd be surprised",
@@ -9852,7 +10095,10 @@
         "meaning_en": "to suddenly become too afraid to do something",
         "meaning_ja": "おじけづく",
         "explanation_en": "To lose the courage to do something.",
-        "explanation_ja": "やるつもりだったことを、怖くなってできなくなること。"
+        "explanation_ja": "やるつもりだったことを、怖くなってできなくなること。",
+        "example_ja_highlight": [
+          "おじけづいちゃった"
+        ]
       }
     ],
     "us_equivalent": "lose one's nerve",
@@ -9934,7 +10180,10 @@
         "meaning_en": "to suddenly run to escape or get somewhere",
         "meaning_ja": "一目散に逃げる、走って突っ切る",
         "explanation_en": "To run suddenly to escape or reach somewhere quickly.",
-        "explanation_ja": "逃げるため、あるいは雨の中などを急いで移動するために走り出すこと。"
+        "explanation_ja": "逃げるため、あるいは雨の中などを急いで移動するために走り出すこと。",
+        "example_ja_highlight": [
+          "走って逃げ込んだ"
+        ]
       }
     ],
     "us_equivalent": "make a run for it",
@@ -10015,7 +10264,10 @@
         "meaning_en": "to tell the police or someone in authority about someone's wrongdoing",
         "meaning_ja": "〜を告げ口する、密告する",
         "explanation_en": "British slang for informing on someone.",
-        "explanation_ja": "仲間の悪事を先生や警察にばらすこと。grass は口語で「密告者」も指す。イギリス英語のスラング。"
+        "explanation_ja": "仲間の悪事を先生や警察にばらすこと。grass は口語で「密告者」も指す。イギリス英語のスラング。",
+        "example_ja_highlight": [
+          "告げ口したい"
+        ]
       }
     ],
     "us_equivalent": "rat on someone / snitch on someone",
@@ -10177,7 +10429,10 @@
         "meaning_en": "to lose a skill you used to have",
         "meaning_ja": "腕が落ちる",
         "explanation_en": "To lose an ability you once had.",
-        "explanation_ja": "以前は得意だったことが、うまくできなくなること。冗談で I must be losing my touch. と言うことも多い。"
+        "explanation_ja": "以前は得意だったことが、うまくできなくなること。冗談で I must be losing my touch. と言うことも多い。",
+        "example_ja_highlight": [
+          "腕が落ちた"
+        ]
       }
     ],
     "us_equivalent": "lose one's touch",
@@ -10218,7 +10473,10 @@
         "meaning_en": "used to say that you do not believe something",
         "meaning_ja": "はいはい、どうだか",
         "explanation_en": "Used sarcastically to show disbelief.",
-        "explanation_ja": "文字通りの同意ではなく、「そんなわけないでしょ」と疑う皮肉。言い方で意味が変わる。"
+        "explanation_ja": "文字通りの同意ではなく、「そんなわけないでしょ」と疑う皮肉。言い方で意味が変わる。",
+        "example_ja_highlight": [
+          "はいはい、どうだか"
+        ]
       }
     ],
     "us_equivalent": "yeah right",
@@ -10300,7 +10558,10 @@
         "meaning_en": "to be very surprised or frightened",
         "meaning_ja": "飛び上がるほど驚く",
         "explanation_en": "To be suddenly very startled.",
-        "explanation_ja": "直訳は「皮膚から飛び出す」。急な音や人の出現でびくっとすること。You made me jump out of my skin!（びっくりしたじゃない！）が定番。"
+        "explanation_ja": "直訳は「皮膚から飛び出す」。急な音や人の出現でびくっとすること。You made me jump out of my skin!（びっくりしたじゃない！）が定番。",
+        "example_ja_highlight": [
+          "飛び上がるほどびっくりした"
+        ]
       }
     ],
     "us_equivalent": "jump out of one's skin",
@@ -10341,7 +10602,10 @@
         "meaning_en": "to see someone or something",
         "meaning_ja": "〜を目にする",
         "explanation_en": "An informal way of saying you see someone, often in the negative.",
-        "explanation_ja": "clap は「ぱっと（目を）当てる」。「見る」のくだけた言い方で、否定文の never clapped eyes on him（一度も見たことがない）が多い。イギリスでよく使う。"
+        "explanation_ja": "clap は「ぱっと（目を）当てる」。「見る」のくだけた言い方で、否定文の never clapped eyes on him（一度も見たことがない）が多い。イギリスでよく使う。",
+        "example_ja_highlight": [
+          "目にしたことがなかった"
+        ]
       }
     ],
     "us_equivalent": "lay eyes on someone",
@@ -10871,7 +11135,10 @@
         "meaning_en": "very ill, injured or in trouble",
         "meaning_ja": "具合がひどく悪い、困った状態だ",
         "explanation_en": "In a very bad condition, physically or otherwise.",
-        "explanation_ja": "体調やけが、心の状態、お金のことなどが深刻に悪いこと。イギリスでよく使う。"
+        "explanation_ja": "体調やけが、心の状態、お金のことなどが深刻に悪いこと。イギリスでよく使う。",
+        "example_ja_highlight": [
+          "ひどい状態だった"
+        ]
       }
     ],
     "us_equivalent": "in bad shape",
@@ -10953,7 +11220,10 @@
         "meaning_en": "to become more liked by someone over time",
         "meaning_ja": "だんだん好きになる",
         "explanation_en": "If something grows on you, you like it more over time.",
-        "explanation_ja": "最初はぴんとこなかった人や物を、だんだん気に入っていくこと。主語は好きになる対象の方。"
+        "explanation_ja": "最初はぴんとこなかった人や物を、だんだん気に入っていくこと。主語は好きになる対象の方。",
+        "example_ja_highlight": [
+          "だんだんよくなってきた"
+        ]
       }
     ],
     "us_equivalent": "grow on someone",
@@ -11208,7 +11478,10 @@
         "meaning_en": "used to say that you are leaving now",
         "meaning_ja": "もう行くね、そろそろ出るよ",
         "explanation_en": "A casual way of announcing that you are leaving. In British English it is often followed by to and a destination, as in I'm off to bed.",
-        "explanation_ja": "その場を離れるときに言う、ごく日常的なひと言。イギリス英語では「I'm off to bed.（もう寝るね）」「I'm off to work.（仕事行ってくる）」のように to＋行き先を足してよく使う。"
+        "explanation_ja": "その場を離れるときに言う、ごく日常的なひと言。イギリス英語では「I'm off to bed.（もう寝るね）」「I'm off to work.（仕事行ってくる）」のように to＋行き先を足してよく使う。",
+        "example_ja_highlight": [
+          "行ってくる"
+        ]
       }
     ],
     "us_equivalent": "I'm heading out",
@@ -11249,7 +11522,10 @@
         "meaning_en": "to make someone feel sad or tired of something",
         "meaning_ja": "（人を）落ち込ませる、めいらせる",
         "explanation_en": "To make someone feel unhappy. Often used in Don't let it get you down.",
-        "explanation_ja": "主語は「つらいこと・嫌な人」の方。Don't let it get you down.（そんなことで落ち込まないで）の形で励ますときの定番。"
+        "explanation_ja": "主語は「つらいこと・嫌な人」の方。Don't let it get you down.（そんなことで落ち込まないで）の形で励ますときの定番。",
+        "example_ja_highlight": [
+          "落ち込まないで"
+        ]
       }
     ],
     "us_equivalent": "get someone down",
@@ -11290,7 +11566,10 @@
         "meaning_en": "to speak politely and not rudely",
         "meaning_ja": "口のきき方に気をつける",
         "explanation_en": "A dated British way of telling someone to speak politely.",
-        "explanation_ja": "直訳は「礼儀正しい舌を頭の中に保つ」。目上の人が「言葉づかいに気をつけなさい」と叱るときの古風な言い回し。イギリス英語で、年配の人が子どもに言うイメージ。"
+        "explanation_ja": "直訳は「礼儀正しい舌を頭の中に保つ」。目上の人が「言葉づかいに気をつけなさい」と叱るときの古風な言い回し。イギリス英語で、年配の人が子どもに言うイメージ。",
+        "example_ja_highlight": [
+          "口のきき方に気をつけなさい"
+        ]
       }
     ],
     "us_equivalent": "watch your mouth / watch your language",
@@ -11331,7 +11610,10 @@
         "meaning_en": "to make someone lose their confidence or energy",
         "meaning_ja": "（人の）気力をすっかり奪う、打ちのめす",
         "explanation_en": "To make someone lose all their energy or confidence. Common in British English.",
-        "explanation_ja": "ぬいぐるみの「詰め物（stuffing）」を抜くイメージで、ショックや失敗で人がぐったりする様子。イギリス英語でよく使う。"
+        "explanation_ja": "ぬいぐるみの「詰め物（stuffing）」を抜くイメージで、ショックや失敗で人がぐったりする様子。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "すっかり気力をなくしてしまった"
+        ]
       }
     ],
     "us_equivalent": "knock the wind out of someone's sails",
@@ -11372,7 +11654,10 @@
         "meaning_en": "very quickly",
         "meaning_ja": "あっという間に",
         "explanation_en": "Very quickly, almost immediately.",
-        "explanation_ja": "next to no ＝「ほとんどない」で、「ほとんど時間がかからずに」。作業や移動がすぐ終わることを言う。"
+        "explanation_ja": "next to no ＝「ほとんどない」で、「ほとんど時間がかからずに」。作業や移動がすぐ終わることを言う。",
+        "example_ja_highlight": [
+          "あっという間に"
+        ]
       }
     ],
     "us_equivalent": "in no time",
@@ -11413,7 +11698,10 @@
         "meaning_en": "to make someone stop daydreaming and face reality",
         "meaning_ja": "（夢見心地から）現実に引き戻す",
         "explanation_en": "To make someone face reality again, often suddenly.",
-        "explanation_ja": "浮かれていた人を現実に戻す。with a bump（ドスンと）を付けると「いきなり現実に引き戻された」感じが強まる。"
+        "explanation_ja": "浮かれていた人を現実に戻す。with a bump（ドスンと）を付けると「いきなり現実に引き戻された」感じが強まる。",
+        "example_ja_highlight": [
+          "現実に引き戻された"
+        ]
       }
     ],
     "us_equivalent": "bring someone back down to earth",
@@ -11454,7 +11742,10 @@
         "meaning_en": "in a difficult situation",
         "meaning_ja": "困ったことになって、窮地に",
         "explanation_en": "In a difficult or awkward situation.",
-        "explanation_ja": "どうしていいかわからない困った状況。be in a bit of a fix（ちょっと困ってる）とやわらげて言うことも多い。"
+        "explanation_ja": "どうしていいかわからない困った状況。be in a bit of a fix（ちょっと困ってる）とやわらげて言うことも多い。",
+        "example_ja_highlight": [
+          "困ってる"
+        ]
       }
     ],
     "us_equivalent": "in a jam / in a bind",
@@ -11741,7 +12032,10 @@
         "meaning_en": "to hide or avoid attention for a while",
         "meaning_ja": "身をひそめる、目立たないようにする",
         "explanation_en": "To stay hidden or avoid attracting attention for a period of time.",
-        "explanation_ja": "騒ぎが収まるまでおとなしくしておく。犯罪者だけでなく、「しばらく大人しくしておこう」と日常的にも使う。"
+        "explanation_ja": "騒ぎが収まるまでおとなしくしておく。犯罪者だけでなく、「しばらく大人しくしておこう」と日常的にも使う。",
+        "example_ja_highlight": [
+          "身をひそめておく"
+        ]
       }
     ],
     "us_equivalent": "lay low",
@@ -11782,7 +12076,10 @@
         "meaning_en": "to hear about something secret or private",
         "meaning_ja": "（うわさなどを）かぎつける",
         "explanation_en": "To find out about something that was meant to be secret.",
-        "explanation_ja": "風に乗ってにおいが届くように、秘密やうわさを耳にする。主に隠していたことがバレそうな場面で使う。"
+        "explanation_ja": "風に乗ってにおいが届くように、秘密やうわさを耳にする。主に隠していたことがバレそうな場面で使う。",
+        "example_ja_highlight": [
+          "かぎつけられたら"
+        ]
       }
     ],
     "us_equivalent": "get wind of something",
@@ -11864,7 +12161,10 @@
         "meaning_en": "to have a lot of difficult or unpleasant experiences",
         "meaning_ja": "さんざん苦労する、つらい目にあう",
         "explanation_en": "To experience a lot of difficulties or suffering.",
-        "explanation_ja": "粉ひき（mill）にかけられるように、ひどい目にあってきた。have been through the mill の完了形がよく使われる。"
+        "explanation_ja": "粉ひき（mill）にかけられるように、ひどい目にあってきた。have been through the mill の完了形がよく使われる。",
+        "example_ja_highlight": [
+          "つらい思いをしてきた"
+        ]
       }
     ],
     "us_equivalent": "go through the wringer",
@@ -11987,7 +12287,10 @@
         "meaning_en": "to behave in a way that others should copy",
         "meaning_ja": "（人の）手本になる",
         "explanation_en": "To behave in a way that other people can learn from.",
-        "explanation_ja": "set an example（手本を示す）。set a good example / set a bad example の形が多い。親が子どもや年上のきょうだいに言うことが多い。"
+        "explanation_ja": "set an example（手本を示す）。set a good example / set a bad example の形が多い。親が子どもや年上のきょうだいに言うことが多い。",
+        "example_ja_highlight": [
+          "手本にならなきゃ"
+        ]
       }
     ],
     "us_equivalent": "set an example for someone",
@@ -12110,7 +12413,10 @@
         "meaning_en": "used to say you are very sure about something",
         "meaning_ja": "きっと〜だと思う、賭けてもいい",
         "explanation_en": "A slightly formal way of saying you are almost certain about something.",
-        "explanation_ja": "I bet より少しかしこまった響き。根拠をもって「まず間違いない」と言う。"
+        "explanation_ja": "I bet より少しかしこまった響き。根拠をもって「まず間違いない」と言う。",
+        "example_ja_highlight": [
+          "賭けてもいい"
+        ]
       }
     ],
     "us_equivalent": "I'm willing to bet",
@@ -12151,7 +12457,10 @@
         "meaning_en": "used to start an activity or change the subject",
         "meaning_ja": "さて、それじゃあ",
         "explanation_en": "A very common British way of starting something or moving on.",
-        "explanation_ja": "何かを始めるとき、話を切り替えるときの合図。イギリス英語で非常によく聞く口ぐせ。"
+        "explanation_ja": "何かを始めるとき、話を切り替えるときの合図。イギリス英語で非常によく聞く口ぐせ。",
+        "example_ja_highlight": [
+          "さて、それじゃあ"
+        ]
       }
     ],
     "us_equivalent": "okay then / alright",
@@ -12315,7 +12624,10 @@
         "meaning_en": "to deal with something so that it is finished",
         "meaning_ja": "（面倒なことを）先に片づける",
         "explanation_en": "To finish something, often something unpleasant, so you can move on.",
-        "explanation_ja": "気が重いこと・大事なことを最初に済ませてしまう。Let's get this out of the way first. が定番。"
+        "explanation_ja": "気が重いこと・大事なことを最初に済ませてしまう。Let's get this out of the way first. が定番。",
+        "example_ja_highlight": [
+          "先に片づけちゃおう"
+        ]
       }
     ],
     "us_equivalent": "get something out of the way",
@@ -12397,7 +12709,10 @@
         "meaning_en": "to frighten someone very much",
         "meaning_ja": "（人を）ものすごく怖がらせる、肝をつぶさせる",
         "explanation_en": "To frighten someone extremely.",
-        "explanation_ja": "living daylights は「目の光、生きている証」。それが飛び出すほど驚かせる、という大げさな表現。"
+        "explanation_ja": "living daylights は「目の光、生きている証」。それが飛び出すほど驚かせる、という大げさな表現。",
+        "example_ja_highlight": [
+          "肝をつぶした"
+        ]
       }
     ],
     "us_equivalent": "scare the living daylights out of someone",
@@ -12725,7 +13040,10 @@
         "meaning_en": "to pretend to have a feeling or injury",
         "meaning_ja": "（けがや気持ちを）ふりをする、大げさに見せる",
         "explanation_en": "To pretend to feel something or to be hurt.",
-        "explanation_ja": "痛がったり悲しんだりする「演技」をする。He's just putting it on.（あいつ大げさにしてるだけ）が定番。"
+        "explanation_ja": "痛がったり悲しんだりする「演技」をする。He's just putting it on.（あいつ大げさにしてるだけ）が定番。",
+        "example_ja_highlight": [
+          "ふりをしてる"
+        ]
       }
     ],
     "us_equivalent": "fake it / put it on",
@@ -12766,7 +13084,10 @@
         "meaning_en": "to do something dangerous",
         "meaning_ja": "危ない橋を渡る、命がけでやる",
         "explanation_en": "To put yourself in danger.",
-        "explanation_ja": "首（命）を危険にさらす。「そんな危ないことはしないよ」と断るときにも使う。"
+        "explanation_ja": "首（命）を危険にさらす。「そんな危ないことはしないよ」と断るときにも使う。",
+        "example_ja_highlight": [
+          "危ない橋は渡らない"
+        ]
       }
     ],
     "us_equivalent": "risk one's neck",
@@ -12848,7 +13169,10 @@
         "meaning_en": "to try to do something",
         "meaning_ja": "やってみる、試しに〜してみる",
         "explanation_en": "A very common British way of saying try.",
-        "explanation_ja": "イギリス英語でとても頻度の高い「ちょっとやってみる」。Have a go!（やってみなよ）、Can I have a go?（やらせて）など。"
+        "explanation_ja": "イギリス英語でとても頻度の高い「ちょっとやってみる」。Have a go!（やってみなよ）、Can I have a go?（やらせて）など。",
+        "example_ja_highlight": [
+          "試しに乗ってみて"
+        ]
       }
     ],
     "us_equivalent": "give it a try / take a turn",
@@ -12971,7 +13295,10 @@
         "meaning_en": "certain to be won or achieved",
         "meaning_ja": "（勝利や成功が）確実で、手に入ったも同然",
         "explanation_en": "Certain to be won or achieved.",
-        "explanation_ja": "獲物がもう袋の中に入っている、というイメージ。試合や契約の話でよく使う。"
+        "explanation_ja": "獲物がもう袋の中に入っている、というイメージ。試合や契約の話でよく使う。",
+        "example_ja_highlight": [
+          "取れたも同然"
+        ]
       }
     ],
     "us_equivalent": "in the bag",
@@ -13012,7 +13339,10 @@
         "meaning_en": "extremely thin",
         "meaning_ja": "骨と皮ばかりの、がりがりに痩せた",
         "explanation_en": "Extremely thin, in a worrying way.",
-        "explanation_ja": "be all skin and bone(s) の形で、心配になるほど痩せていること。人にも動物にも使う。"
+        "explanation_ja": "be all skin and bone(s) の形で、心配になるほど痩せていること。人にも動物にも使う。",
+        "example_ja_highlight": [
+          "がりがりに痩せていた"
+        ]
       }
     ],
     "us_equivalent": "skin and bones",
@@ -13053,7 +13383,10 @@
         "meaning_en": "to dislike someone and try to cause problems for them",
         "meaning_ja": "（人を）目の敵にしている",
         "explanation_en": "To dislike someone and treat them badly.",
-        "explanation_ja": "直訳は「〜に対してそれ（恨み）を胸の中に持っている」。理由があってもなくても、特定の人にだけ意地悪をする。イギリスでは have got it in for someone の形もよく使う。"
+        "explanation_ja": "直訳は「〜に対してそれ（恨み）を胸の中に持っている」。理由があってもなくても、特定の人にだけ意地悪をする。イギリスでは have got it in for someone の形もよく使う。",
+        "example_ja_highlight": [
+          "目の敵にされてる"
+        ]
       }
     ],
     "us_equivalent": "have it in for someone",
@@ -13094,7 +13427,10 @@
         "meaning_en": "not as good as people say",
         "meaning_ja": "評判ほどではない",
         "explanation_en": "Not as good as people say it is.",
-        "explanation_ja": "crack up は古い言い方で「ほめちぎる」。期待していたほどではなかったときに使う。"
+        "explanation_ja": "crack up は古い言い方で「ほめちぎる」。期待していたほどではなかったときに使う。",
+        "example_ja_highlight": [
+          "評判ほどじゃない"
+        ]
       }
     ],
     "us_equivalent": "not all it's cracked up to be",
@@ -13299,7 +13635,10 @@
         "meaning_en": "used to emphasise a statement or to say nobody knows",
         "meaning_ja": "本当に、まったく（強調）",
         "explanation_en": "Used to emphasise what you are saying, or to say that nobody knows something.",
-        "explanation_ja": "「神のみぞ知る」で「誰にもわからない」の意味と、「本当に〜だ」と強調する意味がある。"
+        "explanation_ja": "「神のみぞ知る」で「誰にもわからない」の意味と、「本当に〜だ」と強調する意味がある。",
+        "example_ja_highlight": [
+          "本当に"
+        ]
       }
     ],
     "us_equivalent": "God knows / heaven knows",
@@ -13340,7 +13679,10 @@
         "meaning_en": "to surprise someone so that they are not prepared",
         "meaning_ja": "（人の）意表をつく、不意をつく",
         "explanation_en": "A British expression meaning to surprise someone so they are unprepared.",
-        "explanation_ja": "スポーツで相手の逆足を取るイメージから、相手が準備していないところを突くこと。イギリス英語で、仕事やニュースでもよく使う。"
+        "explanation_ja": "スポーツで相手の逆足を取るイメージから、相手が準備していないところを突くこと。イギリス英語で、仕事やニュースでもよく使う。",
+        "example_ja_highlight": [
+          "不意をつかれた"
+        ]
       }
     ],
     "us_equivalent": "catch someone off guard",
@@ -13463,7 +13805,10 @@
         "meaning_en": "to start controlling or training someone who needs it",
         "meaning_ja": "（人を）厳しくしつける、きちんと管理する",
         "explanation_en": "To take control of someone in order to improve their behaviour.",
-        "explanation_ja": "手綱を取るように、だらけた人や集団をしっかり指導する。"
+        "explanation_ja": "手綱を取るように、だらけた人や集団をしっかり指導する。",
+        "example_ja_highlight": [
+          "厳しく鍛え直す"
+        ]
       }
     ],
     "us_equivalent": "whip someone into shape",
@@ -13545,7 +13890,10 @@
         "meaning_en": "to blame yourself too much for something",
         "meaning_ja": "自分を責める",
         "explanation_en": "To criticise yourself too much.",
-        "explanation_ja": "Don't beat yourself up.（そんなに自分を責めないで）の形で、落ち込んでいる人をなぐさめる。"
+        "explanation_ja": "Don't beat yourself up.（そんなに自分を責めないで）の形で、落ち込んでいる人をなぐさめる。",
+        "example_ja_highlight": [
+          "自分を責めないで"
+        ]
       }
     ],
     "us_equivalent": "beat oneself up",
@@ -13586,7 +13934,10 @@
         "meaning_en": "to stop working or studying because you say you are ill",
         "meaning_ja": "病気で休む（ことにする）",
         "explanation_en": "A British phrase meaning to take time off because of illness.",
-        "explanation_ja": "病欠を取るイギリス英語。「仮病で休んじゃおう」の冗談にも使う。be off sick（病気で休んでいる）も同じ仲間。"
+        "explanation_ja": "病欠を取るイギリス英語。「仮病で休んじゃおう」の冗談にも使う。be off sick（病気で休んでいる）も同じ仲間。",
+        "example_ja_highlight": [
+          "休んでいる"
+        ]
       }
     ],
     "us_equivalent": "call in sick",
@@ -13627,7 +13978,10 @@
         "meaning_en": "a small problem or trouble",
         "meaning_ja": "ちょっとしたもめごと、厄介なこと",
         "explanation_en": "A British understatement for a small problem or some trouble.",
-        "explanation_ja": "a spot of 〜（少しの〜）はイギリス英語らしい控えめな言い方。実際はけっこうな問題をとぼけて小さく言うこともある。"
+        "explanation_ja": "a spot of 〜（少しの〜）はイギリス英語らしい控えめな言い方。実際はけっこうな問題をとぼけて小さく言うこともある。",
+        "example_ja_highlight": [
+          "ちょっとトラブル"
+        ]
       }
     ],
     "us_equivalent": "a bit of trouble",
@@ -13668,7 +14022,10 @@
         "meaning_en": "to tease someone by telling them something untrue",
         "meaning_ja": "（人を）からかう、かつぐ",
         "explanation_en": "A British phrasal verb meaning to tease someone, or to annoy them.",
-        "explanation_ja": "ぜんまいを巻くように相手をからかう、イギリス英語の口語。You're winding me up!（からかってるんでしょ）が定番。「イライラさせる」の意味もある。"
+        "explanation_ja": "ぜんまいを巻くように相手をからかう、イギリス英語の口語。You're winding me up!（からかってるんでしょ）が定番。「イライラさせる」の意味もある。",
+        "example_ja_highlight": [
+          "からかってる"
+        ]
       }
     ],
     "us_equivalent": "pull someone's leg / mess with someone",
@@ -13914,7 +14271,10 @@
         "meaning_en": "to secretly warn someone about something",
         "meaning_ja": "（人に）こっそり知らせる、密告する",
         "explanation_en": "To give someone secret information or a warning.",
-        "explanation_ja": "内緒で情報を流す。警察への通報や、友だちへの「先に教えておくね」にも使う。名詞は tip-off。"
+        "explanation_ja": "内緒で情報を流す。警察への通報や、友だちへの「先に教えておくね」にも使う。名詞は tip-off。",
+        "example_ja_highlight": [
+          "こっそり教えてくれた"
+        ]
       }
     ],
     "us_equivalent": "tip someone off",
@@ -13996,7 +14356,10 @@
         "meaning_en": "to destroy something completely by breaking it into small pieces",
         "meaning_ja": "こっぱみじんにする",
         "explanation_en": "To break something into tiny pieces.",
-        "explanation_ja": "smithereens は「細かい破片」。爆発などで粉々になる様子を大げさに言う。"
+        "explanation_ja": "smithereens は「細かい破片」。爆発などで粉々になる様子を大げさに言う。",
+        "example_ja_highlight": [
+          "こっぱみじんになった"
+        ]
       }
     ],
     "us_equivalent": "smash something to smithereens",
@@ -14119,7 +14482,10 @@
         "meaning_en": "used to agree strongly that something should not happen",
         "meaning_ja": "当然だよ、そりゃそうでしょう",
         "explanation_en": "Used to agree strongly that something should not happen.",
-        "explanation_ja": "否定の内容に「当然そうでなきゃ」と強く同意する。肯定なら I should think so.（当然だ）。少しきっぱりした響き。"
+        "explanation_ja": "否定の内容に「当然そうでなきゃ」と強く同意する。肯定なら I should think so.（当然だ）。少しきっぱりした響き。",
+        "example_ja_highlight": [
+          "当然でしょ"
+        ]
       }
     ],
     "us_equivalent": "I should hope not",
@@ -14324,7 +14690,10 @@
         "meaning_en": "controlled by someone, often through money or influence",
         "meaning_ja": "（人の）言いなりで、意のままに操られて",
         "explanation_en": "Under someone's control, often because of money or power.",
-        "explanation_ja": "ポケットに入れられているように、お金や権力で言いなりになっていること。"
+        "explanation_ja": "ポケットに入れられているように、お金や権力で言いなりになっていること。",
+        "example_ja_highlight": [
+          "言いなり"
+        ]
       }
     ],
     "us_equivalent": "in someone's pocket",
@@ -14447,7 +14816,10 @@
         "meaning_en": "to start to behave reasonably",
         "meaning_ja": "道理がわかる、分別を取り戻す",
         "explanation_en": "To start to behave sensibly. Often used as make someone see sense, especially in British English.",
-        "explanation_ja": "sense（分別）が見えるようになる、で「やっと道理がわかる」。make someone see sense（説得して考え直させる）の形でよく使うイギリス英語。"
+        "explanation_ja": "sense（分別）が見えるようになる、で「やっと道理がわかる」。make someone see sense（説得して考え直させる）の形でよく使うイギリス英語。",
+        "example_ja_highlight": [
+          "道理をわからせよう"
+        ]
       }
     ],
     "us_equivalent": "talk some sense into someone",
@@ -14488,7 +14860,10 @@
         "meaning_en": "used to arrange to meet again at the same time next week",
         "meaning_ja": "来週の同じ時間に（また）",
         "explanation_en": "Used to arrange the next meeting at the same time a week later.",
-        "explanation_ja": "習い事や打ち合わせの終わりに、次回の約束をするひと言。"
+        "explanation_ja": "習い事や打ち合わせの終わりに、次回の約束をするひと言。",
+        "example_ja_highlight": [
+          "来週も同じ時間で"
+        ]
       }
     ],
     "us_equivalent": "same time next week",
@@ -14611,7 +14986,10 @@
         "meaning_en": "no longer having any chance of winning",
         "meaning_ja": "勝ち目がなくなって、脱落して",
         "explanation_en": "No longer having a chance of winning or succeeding.",
-        "explanation_ja": "競走から外れる、つまり優勝や採用の可能性がなくなること。in the running（まだ可能性がある）の反対。"
+        "explanation_ja": "競走から外れる、つまり優勝や採用の可能性がなくなること。in the running（まだ可能性がある）の反対。",
+        "example_ja_highlight": [
+          "脱落した"
+        ]
       }
     ],
     "us_equivalent": "out of the running",
@@ -14775,7 +15153,10 @@
         "meaning_en": "to go to bed",
         "meaning_ja": "寝る、床につく",
         "explanation_en": "An informal way of saying go to bed.",
-        "explanation_ja": "go to bed のくだけた言い方。I think I'll turn in.（もう寝ようかな）が定番。"
+        "explanation_ja": "go to bed のくだけた言い方。I think I'll turn in.（もう寝ようかな）が定番。",
+        "example_ja_highlight": [
+          "寝よう"
+        ]
       }
     ],
     "us_equivalent": "turn in / hit the sack",
@@ -14898,7 +15279,10 @@
         "meaning_en": "to make someone suddenly afraid",
         "meaning_ja": "（人を）びっくりさせる",
         "explanation_en": "A common British way of saying to frighten someone suddenly.",
-        "explanation_ja": "fright（恐怖）を使う、イギリスで日常的な「驚かせる」。You gave me a fright!（びっくりしたじゃない）が定番。"
+        "explanation_ja": "fright（恐怖）を使う、イギリスで日常的な「驚かせる」。You gave me a fright!（びっくりしたじゃない）が定番。",
+        "example_ja_highlight": [
+          "びっくりさせないで"
+        ]
       }
     ],
     "us_equivalent": "give someone a scare",
@@ -15021,7 +15405,10 @@
         "meaning_en": "quite a lot",
         "meaning_ja": "かなりの数の、けっこう何回も",
         "explanation_en": "A British informal phrase meaning quite a lot.",
-        "explanation_ja": "few（少し）なのに「けっこう多い」になる、イギリス英語の口語。a fair amount（かなりの量）の仲間。"
+        "explanation_ja": "few（少し）なのに「けっこう多い」になる、イギリス英語の口語。a fair amount（かなりの量）の仲間。",
+        "example_ja_highlight": [
+          "けっこう何回も"
+        ]
       }
     ],
     "us_equivalent": "quite a few",
@@ -15062,7 +15449,10 @@
         "meaning_en": "to experience a difficult period in your life",
         "meaning_ja": "つらい時期を過ごす",
         "explanation_en": "To have a difficult period in your life.",
-        "explanation_ja": "仕事・家庭・健康などで苦しい時期にいること。have a rough time とも言う。"
+        "explanation_ja": "仕事・家庭・健康などで苦しい時期にいること。have a rough time とも言う。",
+        "example_ja_highlight": [
+          "つらい時期を過ごしている"
+        ]
       }
     ],
     "us_equivalent": "go through a rough patch",
@@ -15103,7 +15493,10 @@
         "meaning_en": "to refuse to listen to any criticism of someone",
         "meaning_ja": "（人の）悪口は一言も聞こうとしない",
         "explanation_en": "To refuse to listen to any criticism of someone or something.",
-        "explanation_ja": "大好きな人や物をかばって、批判を一切受けつけない。"
+        "explanation_ja": "大好きな人や物をかばって、批判を一切受けつけない。",
+        "example_ja_highlight": [
+          "悪口を一言も聞こうとしない"
+        ]
       }
     ],
     "us_equivalent": "won't hear a word against someone",
@@ -15185,7 +15578,10 @@
         "meaning_en": "to consider something important",
         "meaning_ja": "〜を重んじる、大事に考える",
         "explanation_en": "To consider something important. Usually with great or much.",
-        "explanation_ja": "store は「価値、重み」。〜に重みを置く、ということ。set great store by 〜（とても重視する）、not set much store by 〜（あまり重視しない）の形で使う。やや改まった言い方。"
+        "explanation_ja": "store は「価値、重み」。〜に重みを置く、ということ。set great store by 〜（とても重視する）、not set much store by 〜（あまり重視しない）の形で使う。やや改まった言い方。",
+        "example_ja_highlight": [
+          "重んじている"
+        ]
       }
     ],
     "us_equivalent": "put a lot of stock in something",
@@ -15267,7 +15663,10 @@
         "meaning_en": "to protect yourself, often without caring about others",
         "meaning_ja": "自分の身を守る、保身に走る",
         "explanation_en": "To protect yourself from danger or trouble, often selfishly.",
-        "explanation_ja": "他人を犠牲にしてでも自分が助かろうとする、悪い意味が多い。save someone's skin なら「人を救う」。"
+        "explanation_ja": "他人を犠牲にしてでも自分が助かろうとする、悪い意味が多い。save someone's skin なら「人を救う」。",
+        "example_ja_highlight": [
+          "保身のため"
+        ]
       }
     ],
     "us_equivalent": "cover oneself / save one's own skin",
@@ -15472,7 +15871,10 @@
         "meaning_en": "to become mentally ill or very stressed",
         "meaning_ja": "（ストレスで）おかしくなる、参ってしまう",
         "explanation_en": "To become unable to cope because of stress. Can also mean to laugh a lot.",
-        "explanation_ja": "働きすぎなどで頭がおかしくなりそう。くだけた会話では「爆笑する」の意味でも使う。"
+        "explanation_ja": "働きすぎなどで頭がおかしくなりそう。くだけた会話では「爆笑する」の意味でも使う。",
+        "example_ja_highlight": [
+          "頭がおかしくなり"
+        ]
       }
     ],
     "us_equivalent": "crack up / lose it",
@@ -15595,7 +15997,10 @@
         "meaning_en": "kept in a small space for a long time",
         "meaning_ja": "（狭い所に）閉じこめられて",
         "explanation_en": "Kept inside a small space for too long.",
-        "explanation_ja": "鶏小屋（coop）に閉じこめられるように、家や部屋から出られずにうんざりしている様子。"
+        "explanation_ja": "鶏小屋（coop）に閉じこめられるように、家や部屋から出られずにうんざりしている様子。",
+        "example_ja_highlight": [
+          "閉じこめられている"
+        ]
       }
     ],
     "us_equivalent": "cooped up",
@@ -15964,7 +16369,10 @@
         "meaning_en": "to escape from someone who is following or watching you",
         "meaning_ja": "（人を）まく、うまく逃げる",
         "explanation_en": "To escape from someone who is following or watching you.",
-        "explanation_ja": "slip は「するりと抜けること」。追ってくる人や見張っている人から、すきを見て逃げる。"
+        "explanation_ja": "slip は「するりと抜けること」。追ってくる人や見張っている人から、すきを見て逃げる。",
+        "example_ja_highlight": [
+          "すきを見て逃げ出し"
+        ]
       }
     ],
     "us_equivalent": "give someone the slip",
@@ -16005,7 +16413,10 @@
         "meaning_en": "to know about or be involved in a secret plan",
         "meaning_ja": "（秘密や計画に）一枚かんでいる、知っている",
         "explanation_en": "To know about or be involved in a secret plan or joke.",
-        "explanation_ja": "サプライズや計画、冗談の仕掛けに加わっていること。Were you in on it?（あなたも知ってたの？）が定番。"
+        "explanation_ja": "サプライズや計画、冗談の仕掛けに加わっていること。Were you in on it?（あなたも知ってたの？）が定番。",
+        "example_ja_highlight": [
+          "知らなかった"
+        ]
       }
     ],
     "us_equivalent": "be in on something",
@@ -16128,7 +16539,10 @@
         "meaning_en": "used to say that someone who tried to make others look foolish now looks foolish",
         "meaning_ja": "笑われるのは（その人の）方だ",
         "explanation_en": "Used when someone who wanted to make others look stupid ends up looking stupid.",
-        "explanation_ja": "人を笑い者にしようとした人が、逆に笑い者になるとき。"
+        "explanation_ja": "人を笑い者にしようとした人が、逆に笑い者になるとき。",
+        "example_ja_highlight": [
+          "笑われるのは彼の方だ"
+        ]
       }
     ],
     "us_equivalent": "the joke's on someone",
@@ -16169,7 +16583,10 @@
         "meaning_en": "to go with someone, especially the police, without resisting",
         "meaning_ja": "おとなしくついていく（抵抗しない）",
         "explanation_en": "To go with someone, especially the police, without fighting. Often used jokingly.",
-        "explanation_ja": "逮捕されるときの決まり文句。日常では冗談で「わかった、おとなしく行くよ」と言うことも。"
+        "explanation_ja": "逮捕されるときの決まり文句。日常では冗談で「わかった、おとなしく行くよ」と言うことも。",
+        "example_ja_highlight": [
+          "おとなしく行く"
+        ]
       }
     ],
     "us_equivalent": "come quietly",
@@ -16210,7 +16627,10 @@
         "meaning_en": "used to say that a son is similar to his father",
         "meaning_ja": "この親にしてこの子あり、父親そっくり",
         "explanation_en": "Used to say a son behaves like his father.",
-        "explanation_ja": "息子が父親と同じ性格や行動をしていること。良い意味でも悪い意味でも使う。娘なら like mother, like daughter。"
+        "explanation_ja": "息子が父親と同じ性格や行動をしていること。良い意味でも悪い意味でも使う。娘なら like mother, like daughter。",
+        "example_ja_highlight": [
+          "この親にしてこの子あり"
+        ]
       }
     ],
     "us_equivalent": "like father, like son",
@@ -16292,7 +16712,10 @@
         "meaning_en": "to wait patiently for a good opportunity",
         "meaning_ja": "好機を待つ",
         "explanation_en": "To wait patiently until the right moment to act.",
-        "explanation_ja": "bide は「待つ」の古い言い方。直訳は「自分の時を待つ」。すぐに動かず、チャンスが来るまでじっと待つ。"
+        "explanation_ja": "bide は「待つ」の古い言い方。直訳は「自分の時を待つ」。すぐに動かず、チャンスが来るまでじっと待つ。",
+        "example_ja_highlight": [
+          "好機を待っている"
+        ]
       }
     ],
     "us_equivalent": "bide one's time",
@@ -16456,7 +16879,10 @@
         "meaning_en": "unconscious, or very deeply asleep",
         "meaning_ja": "気を失って、ぐっすり眠って",
         "explanation_en": "Unconscious, or so deeply asleep that nothing wakes you.",
-        "explanation_ja": "殴られたり倒れたりして気絶している状態。冗談でぐっすり寝込んでいる人にも使う。"
+        "explanation_ja": "殴られたり倒れたりして気絶している状態。冗談でぐっすり寝込んでいる人にも使う。",
+        "example_ja_highlight": [
+          "ぐっすり寝込んでいた"
+        ]
       }
     ],
     "us_equivalent": "out cold",
@@ -16538,7 +16964,10 @@
         "meaning_en": "to be unable to judge someone or something fairly",
         "meaning_ja": "（〜のことになると）冷静に見られない、弱い",
         "explanation_en": "To be unable to see or judge something clearly, often because you like it.",
-        "explanation_ja": "死角のように、特定の人や物事についてだけ判断が甘くなる・見えなくなること。"
+        "explanation_ja": "死角のように、特定の人や物事についてだけ判断が甘くなる・見えなくなること。",
+        "example_ja_highlight": [
+          "冷静に見られない"
+        ]
       }
     ],
     "us_equivalent": "have a blind spot",
@@ -16579,7 +17008,10 @@
         "meaning_en": "none at all",
         "meaning_ja": "これっぽっちの〜もない",
         "explanation_en": "Not even a small amount of something.",
-        "explanation_ja": "shred は「切れ端」。not a shred of evidence（証拠のかけらもない）の形が定番。"
+        "explanation_ja": "shred は「切れ端」。not a shred of evidence（証拠のかけらもない）の形が定番。",
+        "example_ja_highlight": [
+          "かけらもない"
+        ]
       }
     ],
     "us_equivalent": "not a shred of something",
@@ -16620,7 +17052,10 @@
         "meaning_en": "used to say you want to finish something unpleasant quickly",
         "meaning_ja": "さっさと済ませてしまおう",
         "explanation_en": "Used before doing something unpleasant, to say you want it finished quickly.",
-        "explanation_ja": "嫌なことに取りかかる前の決意のひと言。"
+        "explanation_ja": "嫌なことに取りかかる前の決意のひと言。",
+        "example_ja_highlight": [
+          "さっさと済ませちゃおう"
+        ]
       }
     ],
     "us_equivalent": "let's get this over with",
@@ -16661,7 +17096,10 @@
         "meaning_en": "to be unable to think clearly",
         "meaning_ja": "頭が回っていない、冷静に考えられない",
         "explanation_en": "To be unable to think clearly because of stress or tiredness.",
-        "explanation_ja": "疲れや動揺でまともな判断ができない状態。言い訳としてもよく使う。"
+        "explanation_ja": "疲れや動揺でまともな判断ができない状態。言い訳としてもよく使う。",
+        "example_ja_highlight": [
+          "頭が回ってなかった"
+        ]
       }
     ],
     "us_equivalent": "not be thinking straight",
@@ -16702,7 +17140,10 @@
         "meaning_en": "to imagine that you see something that is not there",
         "meaning_ja": "幻を見ている、見間違いをしている",
         "explanation_en": "To think you can see something that is not really there.",
-        "explanation_ja": "ありえないものを見たときに「見間違いかな」と言う。I must be seeing things.（目がどうかしたかな）が定番。"
+        "explanation_ja": "ありえないものを見たときに「見間違いかな」と言う。I must be seeing things.（目がどうかしたかな）が定番。",
+        "example_ja_highlight": [
+          "見間違いかな"
+        ]
       }
     ],
     "us_equivalent": "be seeing things",
@@ -16743,7 +17184,10 @@
         "meaning_en": "to help someone climb up, or to help someone improve their situation",
         "meaning_ja": "（人を）後押しする、手助けする",
         "explanation_en": "To help someone climb onto something, or to help them get ahead.",
-        "explanation_ja": "もとは馬や塀に乗る人の足を持ち上げてあげること。比喩で「出世や成功の後押しをする」にもなる。"
+        "explanation_ja": "もとは馬や塀に乗る人の足を持ち上げてあげること。比喩で「出世や成功の後押しをする」にもなる。",
+        "example_ja_highlight": [
+          "後押しして"
+        ]
       }
     ],
     "us_equivalent": "give someone a leg up",
@@ -16907,7 +17351,10 @@
         "meaning_en": "to fail to catch or keep someone or something",
         "meaning_ja": "（チャンスや人を）取り逃がす",
         "explanation_en": "To fail to catch or keep something, often a chance.",
-        "explanation_ja": "指の間からするりと抜けるように、もう少しで手に入ったものを逃す。"
+        "explanation_ja": "指の間からするりと抜けるように、もう少しで手に入ったものを逃す。",
+        "example_ja_highlight": [
+          "取り逃がして"
+        ]
       }
     ],
     "us_equivalent": "slip through one's fingers",
@@ -17112,7 +17559,10 @@
         "meaning_en": "to be very angry with someone and want to punish or blame them",
         "meaning_ja": "（人に）激怒している、ただじゃおかない",
         "explanation_en": "A humorous, exaggerated idiom describing someone who is furiously angry and wants to punish or blame the other person.\n\nLabelled as British English informal in Cambridge Dictionary. American English speakers would more commonly say \"have it in for someone\" to convey a similar sense of anger and intent to get back at someone.",
-        "explanation_ja": "相手が本気で激怒している様子をユーモラスに、大げさに表現するイディオムです。\n\nイギリス英語特有の表現（Cambridge辞書ではUK informalと明示）です。アメリカ英語では have it in for someone（〜に恨みを持っている、仕返しする機会をうかがっている）という言い方が近い響きを持ちます。"
+        "explanation_ja": "相手が本気で激怒している様子をユーモラスに、大げさに表現するイディオムです。\n\nイギリス英語特有の表現（Cambridge辞書ではUK informalと明示）です。アメリカ英語では have it in for someone（〜に恨みを持っている、仕返しする機会をうかがっている）という言い方が近い響きを持ちます。",
+        "example_ja_highlight": [
+          "激怒する"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -17188,7 +17638,10 @@
         "meaning_en": "used when you cannot remember a woman's name",
         "meaning_ja": "（名前が出てこない女性を指して）ほら、あのなんとかさん",
         "explanation_en": "Used to refer to a woman whose name you cannot remember.",
-        "explanation_ja": "名前を思い出せないときのつなぎ言葉。男性なら what's-his-name、物なら what's-it。"
+        "explanation_ja": "名前を思い出せないときのつなぎ言葉。男性なら what's-his-name、物なら what's-it。",
+        "example_ja_highlight": [
+          "ほら、あのなんとかさん"
+        ]
       }
     ],
     "us_equivalent": "what's-her-name / whatshername",
@@ -17475,7 +17928,10 @@
         "meaning_en": "a man",
         "meaning_ja": "男、やつ",
         "explanation_en": "A British informal word for a man.",
-        "explanation_ja": "ごく普通の男性を指すイギリス英語の口語。a nice bloke（いいやつ）のように使う。"
+        "explanation_ja": "ごく普通の男性を指すイギリス英語の口語。a nice bloke（いいやつ）のように使う。",
+        "example_ja_highlight": [
+          "男の人"
+        ]
       }
     ],
     "us_equivalent": "guy",
@@ -18131,7 +18587,10 @@
         "meaning_en": "having cold air coming in",
         "meaning_ja": "すきま風の入る",
         "explanation_en": "British spelling of drafty, describing a place with cold air coming in.",
-        "explanation_ja": "draught（すきま風）の形容詞。イギリスの古い家や建物の話でよく出る。"
+        "explanation_ja": "draught（すきま風）の形容詞。イギリスの古い家や建物の話でよく出る。",
+        "example_ja_highlight": [
+          "すきま風がひどい"
+        ]
       }
     ],
     "us_equivalent": "drafty",
@@ -18336,7 +18795,10 @@
         "meaning_en": "a line of people waiting, or to wait in a line",
         "meaning_ja": "列（に並ぶ）",
         "explanation_en": "The British word for a line of people waiting, or to wait in line.",
-        "explanation_ja": "名詞でも動詞でも使う。行列に並ぶのはイギリス文化の象徴とも言われる。"
+        "explanation_ja": "名詞でも動詞でも使う。行列に並ぶのはイギリス文化の象徴とも言われる。",
+        "example_ja_highlight": [
+          "並ばなきゃ"
+        ]
       }
     ],
     "us_equivalent": "line / wait in line",
@@ -18377,7 +18839,10 @@
         "meaning_en": "to run away quickly",
         "meaning_ja": "ずらかる、さっと逃げる",
         "explanation_en": "A British informal word meaning to run away.",
-        "explanation_ja": "慌てて逃げ出すイギリス英語の口語。"
+        "explanation_ja": "慌てて逃げ出すイギリス英語の口語。",
+        "example_ja_highlight": [
+          "さっと逃げた"
+        ]
       }
     ],
     "us_equivalent": "take off / run off",
@@ -18992,7 +19457,10 @@
         "meaning_en": "crazy",
         "meaning_ja": "頭がおかしい、どうかしている",
         "explanation_en": "A British informal word for crazy. Can be offensive.",
-        "explanation_ja": "イギリスの口語で「正気じゃない」「ありえない」。You're mental!（どうかしてるよ）。人を傷つけうる言葉なので場面に注意。"
+        "explanation_ja": "イギリスの口語で「正気じゃない」「ありえない」。You're mental!（どうかしてるよ）。人を傷つけうる言葉なので場面に注意。",
+        "example_ja_highlight": [
+          "どうかしてる"
+        ]
       }
     ],
     "us_equivalent": "crazy / nuts",
@@ -19115,7 +19583,10 @@
         "meaning_en": "to get something by clever or slightly dishonest methods",
         "meaning_ja": "うまく手に入れる、ちゃっかりせしめる",
         "explanation_en": "A British informal word for getting something by clever persuasion.",
-        "explanation_ja": "交渉やコネを使って、うまく何かを手に入れるイギリス英語の口語。"
+        "explanation_ja": "交渉やコネを使って、うまく何かを手に入れるイギリス英語の口語。",
+        "example_ja_highlight": [
+          "ちゃっかり手に入れた"
+        ]
       }
     ],
     "us_equivalent": "finagle / swing",
@@ -19156,7 +19627,10 @@
         "meaning_en": "to steal",
         "meaning_ja": "盗む、くすねる",
         "explanation_en": "A British informal word meaning to steal. Can also mean to arrest.",
-        "explanation_ja": "イギリス英語の口語で「盗む」。Someone's nicked my bike!（自転車盗まれた）。「逮捕する」の意味もある。"
+        "explanation_ja": "イギリス英語の口語で「盗む」。Someone's nicked my bike!（自転車盗まれた）。「逮捕する」の意味もある。",
+        "example_ja_highlight": [
+          "盗まれた"
+        ]
       }
     ],
     "us_equivalent": "swipe / steal",
@@ -19976,7 +20450,10 @@
         "meaning_en": "to dismiss someone from their job",
         "meaning_ja": "クビにする",
         "explanation_en": "A British informal word meaning to fire someone.",
-        "explanation_ja": "解雇するのくだけたイギリス英語。get the sack（クビになる）。"
+        "explanation_ja": "解雇するのくだけたイギリス英語。get the sack（クビになる）。",
+        "example_ja_highlight": [
+          "クビになった"
+        ]
       }
     ],
     "us_equivalent": "fire",
@@ -20017,7 +20494,10 @@
         "meaning_en": "to start doing something quickly",
         "meaning_ja": "さっさと取りかかる",
         "explanation_en": "An informal British way of saying you should start something without delay.",
-        "explanation_ja": "直訳は「（鞭などを）パチンと鳴らし始める」。「ぐずぐずしないで始めよう」と自分や周りを急かすイギリス英語の口語。Let's get cracking. の形が定番。"
+        "explanation_ja": "直訳は「（鞭などを）パチンと鳴らし始める」。「ぐずぐずしないで始めよう」と自分や周りを急かすイギリス英語の口語。Let's get cracking. の形が定番。",
+        "example_ja_highlight": [
+          "さっさと始めよう"
+        ]
       }
     ],
     "us_equivalent": "get going / get moving",
@@ -20058,7 +20538,10 @@
         "meaning_en": "to speak angrily to someone about something they did",
         "meaning_ja": "（人に）文句を言う、話をつける",
         "explanation_en": "A British way of saying you spoke to someone angrily or complained to them.",
-        "explanation_ja": "「ちょっと言っておいた」と、叱ったり抗議したりしたことを控えめに言うイギリス英語の言い方。have a word（ちょっと話す）よりきつい。"
+        "explanation_ja": "「ちょっと言っておいた」と、叱ったり抗議したりしたことを控えめに言うイギリス英語の言い方。have a word（ちょっと話す）よりきつい。",
+        "example_ja_highlight": [
+          "文句を言っておいた"
+        ]
       }
     ],
     "us_equivalent": "have it out with someone / talk to someone",
@@ -20263,7 +20746,10 @@
         "meaning_en": "nothing at all, not a single word",
         "meaning_ja": "ひと言も（ない）、まったく何も",
         "explanation_en": "British slang meaning not a single word or nothing at all.",
-        "explanation_ja": "「ひと言も聞いていない・言わない」という意味のイギリス英語の口語。dicky bird は word の押韻スラング。"
+        "explanation_ja": "「ひと言も聞いていない・言わない」という意味のイギリス英語の口語。dicky bird は word の押韻スラング。",
+        "example_ja_highlight": [
+          "ひと言も"
+        ]
       }
     ],
     "us_equivalent": "not a word",
@@ -20591,7 +21077,10 @@
         "meaning_en": "a slow run around a sports ground by the winner to celebrate",
         "meaning_ja": "ウイニングラン、優勝後の場内一周",
         "explanation_en": "The British term for a celebratory lap by the winners.",
-        "explanation_ja": "優勝したチームや選手が観客に応えて場内を一周すること。イギリス英語の言い方で、つづりも honour。"
+        "explanation_ja": "優勝したチームや選手が観客に応えて場内を一周すること。イギリス英語の言い方で、つづりも honour。",
+        "example_ja_highlight": [
+          "場内を一周した"
+        ]
       }
     ],
     "us_equivalent": "victory lap",
@@ -20632,7 +21121,10 @@
         "meaning_en": "not understanding any more than before",
         "meaning_ja": "相変わらず分からない、誰も気づかない",
         "explanation_en": "Still not understanding, or not noticing something. Common in British English.",
-        "explanation_ja": "直訳は「少しも賢くなっていない」。説明を聞いても理解が深まらない、または誰にも気づかれないという意味。イギリス英語でよく使う。"
+        "explanation_ja": "直訳は「少しも賢くなっていない」。説明を聞いても理解が深まらない、または誰にも気づかれないという意味。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "相変わらずさっぱり分からない"
+        ]
       }
     ],
     "us_equivalent": "still confused / no one will know",
@@ -20714,7 +21206,10 @@
         "meaning_en": "to understand what someone is really like",
         "meaning_ja": "（人の）本性を見抜いている",
         "explanation_en": "To know what someone is really like or what they are planning. Common in British English.",
-        "explanation_ja": "直訳は「相手の番号を握っている」。正体を見抜いて分類済み、ということ。相手の本当の狙いや性格を見抜いている、という意味のイギリス英語の口語。I've got your number.（お見通しだよ）の形でよく使う。"
+        "explanation_ja": "直訳は「相手の番号を握っている」。正体を見抜いて分類済み、ということ。相手の本当の狙いや性格を見抜いている、という意味のイギリス英語の口語。I've got your number.（お見通しだよ）の形でよく使う。",
+        "example_ja_highlight": [
+          "本性はお見通しだ"
+        ]
       }
     ],
     "us_equivalent": "have someone figured out",
@@ -20755,7 +21250,10 @@
         "meaning_en": "used to say that something has happened that will cause trouble",
         "meaning_ja": "大変なことになった、もう手遅れだ",
         "explanation_en": "A British idiom meaning that trouble is now certain.",
-        "explanation_ja": "油が火に落ちて燃え上がるイメージで、もめごとが避けられない事態を言う。イギリス英語の古風な慣用句。"
+        "explanation_ja": "油が火に落ちて燃え上がるイメージで、もめごとが避けられない事態を言う。イギリス英語の古風な慣用句。",
+        "example_ja_highlight": [
+          "大変なことになる"
+        ]
       }
     ],
     "us_equivalent": "the cat's out of the bag / all hell will break loose",
@@ -20796,7 +21294,11 @@
         "meaning_en": "to search for something or for information",
         "meaning_ja": "かぎ回る、ごそごそ探す",
         "explanation_en": "To search busily for something or for information. Common in British English.",
-        "explanation_ja": "フェレットが穴を探り回る様子から、物や情報をしつこく探すこと。イギリス英語でよく使う。"
+        "explanation_ja": "フェレットが穴を探り回る様子から、物や情報をしつこく探すこと。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "ごそごそと",
+          "探した"
+        ]
       }
     ],
     "us_equivalent": "dig around / rummage",
@@ -21001,7 +21503,10 @@
         "meaning_en": "to start eating with enthusiasm",
         "meaning_ja": "たっぷり食べる、さあ召し上がれ",
         "explanation_en": "An informal British way to tell people to start eating, or to eat eagerly.",
-        "explanation_ja": "料理を前に「遠慮なくどうぞ」とすすめる、イギリス英語の口語。tuck into something なら「〜をもりもり食べる」。"
+        "explanation_ja": "料理を前に「遠慮なくどうぞ」とすすめる、イギリス英語の口語。tuck into something なら「〜をもりもり食べる」。",
+        "example_ja_highlight": [
+          "たっぷり食べて"
+        ]
       }
     ],
     "us_equivalent": "dig in",
@@ -21287,7 +21792,10 @@
         "meaning_en": "to enjoy or accept something eagerly",
         "meaning_ja": "大喜びで受け入れる、うのみにする",
         "explanation_en": "To accept or enjoy something eagerly, often without questioning it.",
-        "explanation_ja": "猫がミルクをなめるイメージから、褒め言葉や話を喜んで受け入れること。疑わずに信じるニュアンスもある。"
+        "explanation_ja": "猫がミルクをなめるイメージから、褒め言葉や話を喜んで受け入れること。疑わずに信じるニュアンスもある。",
+        "example_ja_highlight": [
+          "大喜びで受け入れた"
+        ]
       }
     ],
     "us_equivalent": "lap something up / eat something up",
@@ -21369,7 +21877,10 @@
         "meaning_en": "used when someone asks about something you were about to mention",
         "meaning_ja": "ちょうどその話をしようと思っていた",
         "explanation_en": "Said when someone asks about exactly what you were going to talk about.",
-        "explanation_ja": "相手の質問がちょうど言おうとしていたことだったときの前置き。少しもったいぶった響き。"
+        "explanation_ja": "相手の質問がちょうど言おうとしていたことだったときの前置き。少しもったいぶった響き。",
+        "example_ja_highlight": [
+          "ちょうどその話をしようと思ってた"
+        ]
       }
     ],
     "us_equivalent": "funny you should ask",
@@ -21410,7 +21921,10 @@
         "meaning_en": "to get rid of someone or something",
         "meaning_ja": "厄介払いする、処分する",
         "explanation_en": "A British informal expression meaning to get rid of someone or something.",
-        "explanation_ja": "邪魔な人や物を追い払うことを言う、イギリス英語のくだけた言い方。"
+        "explanation_ja": "邪魔な人や物を追い払うことを言う、イギリス英語のくだけた言い方。",
+        "example_ja_highlight": [
+          "処分したい"
+        ]
       }
     ],
     "us_equivalent": "get rid of someone",
@@ -21778,7 +22292,10 @@
         "meaning_en": "to continue doing something quickly",
         "meaning_ja": "どんどん進める、続ける",
         "explanation_en": "A British informal expression meaning to carry on working quickly.",
-        "explanation_ja": "中断せずに作業を進めることを言う、イギリス英語の口語。Let's crack on. の形が多い。"
+        "explanation_ja": "中断せずに作業を進めることを言う、イギリス英語の口語。Let's crack on. の形が多い。",
+        "example_ja_highlight": [
+          "どんどん進めよう"
+        ]
       }
     ],
     "us_equivalent": "keep going / get on with it",
@@ -21900,7 +22417,10 @@
         "meaning_en": "crying a lot",
         "meaning_ja": "泣き崩れて",
         "explanation_en": "Crying a great deal. In British English, in floods alone can mean this.",
-        "explanation_ja": "涙が止まらないほど泣いている様子。イギリス英語では in floods だけでも使う。"
+        "explanation_ja": "涙が止まらないほど泣いている様子。イギリス英語では in floods だけでも使う。",
+        "example_ja_highlight": [
+          "泣き崩れていた"
+        ]
       }
     ],
     "us_equivalent": "in tears / bawling",
@@ -21940,7 +22460,10 @@
         "meaning_en": "to receive criticism or blame",
         "meaning_ja": "（非難などを）受ける",
         "explanation_en": "To receive criticism or blame. Common in British English.",
-        "explanation_ja": "批判や非難の的になることを言う。come in for criticism の形が定番で、イギリス英語でよく使う。"
+        "explanation_ja": "批判や非難の的になることを言う。come in for criticism の形が定番で、イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "受けている"
+        ]
       }
     ],
     "us_equivalent": "come under criticism",
@@ -22022,7 +22545,10 @@
         "meaning_en": "not useful at all",
         "meaning_ja": "何の役にも立たない",
         "explanation_en": "A sarcastic phrase meaning not useful at all. Common in British English.",
-        "explanation_ja": "fat lot は皮肉で「ほとんどない」という意味。A fat lot of good that did! なら「全然役に立たなかった」。イギリス英語でよく使う。"
+        "explanation_ja": "fat lot は皮肉で「ほとんどない」という意味。A fat lot of good that did! なら「全然役に立たなかった」。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "何の役にも立たなかった"
+        ]
       }
     ],
     "us_equivalent": "a lot of good that did",
@@ -22063,7 +22589,10 @@
         "meaning_en": "to have a lower opinion of someone",
         "meaning_ja": "見損なう、評価を下げる",
         "explanation_en": "Usually negative, to reassure someone that you do not respect them less.",
-        "explanation_ja": "直訳は「それで〜を少しも悪く思わない」。否定文で「それで君を見損なったりしないよ」と安心させるときに使う、少しかしこまったイギリス英語。"
+        "explanation_ja": "直訳は「それで〜を少しも悪く思わない」。否定文で「それで君を見損なったりしないよ」と安心させるときに使う、少しかしこまったイギリス英語。",
+        "example_ja_highlight": [
+          "見損なったり"
+        ]
       }
     ],
     "us_equivalent": "think less of someone",
@@ -22104,7 +22633,10 @@
         "meaning_en": "to kill someone, or to make someone very tired",
         "meaning_ja": "殺す、くたくたにさせる",
         "explanation_en": "An informal British phrase meaning to kill, or to exhaust someone.",
-        "explanation_ja": "くだけた言い方で「殺す」のほか、「へとへとにさせる」の意味でよく使う。That walk did me in. など。イギリス英語らしい表現。"
+        "explanation_ja": "くだけた言い方で「殺す」のほか、「へとへとにさせる」の意味でよく使う。That walk did me in. など。イギリス英語らしい表現。",
+        "example_ja_highlight": [
+          "くたくたになった"
+        ]
       }
     ],
     "us_equivalent": "wipe someone out",
@@ -22185,7 +22717,10 @@
         "meaning_en": "a cheerful person, often used sarcastically about a grumpy one",
         "meaning_ja": "（皮肉で）ご機嫌ななめな人／明るい人",
         "explanation_en": "A cheerful person, often used ironically about someone in a bad mood.",
-        "explanation_ja": "周りを明るくする人のこと。イギリスでは不機嫌な人に right little ray of sunshine と皮肉で言うことが多い。"
+        "explanation_ja": "周りを明るくする人のこと。イギリスでは不機嫌な人に right little ray of sunshine と皮肉で言うことが多い。",
+        "example_ja_highlight": [
+          "ずいぶんご機嫌ななめ"
+        ]
       }
     ],
     "us_equivalent": "a ray of sunshine",
@@ -22512,7 +23047,10 @@
         "meaning_en": "to shock or frighten someone",
         "meaning_ja": "ぞっとさせる、びっくりさせる",
         "explanation_en": "To shock someone very much. Common in British English.",
-        "explanation_ja": "聞いたら驚いて髪が縮れるほど、という誇張表現。ひどい話やスキャンダルについて言う。イギリス英語でよく使う。"
+        "explanation_ja": "聞いたら驚いて髪が縮れるほど、という誇張表現。ひどい話やスキャンダルについて言う。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "ぞっとする"
+        ]
       }
     ],
     "us_equivalent": "make someone's hair stand on end",
@@ -22838,7 +23376,10 @@
         "meaning_en": "having a real possibility of success",
         "meaning_ja": "勝ち目がある",
         "explanation_en": "Having a real chance of success if you try hard. The phrase be in with a chance is British.",
-        "explanation_ja": "be in with a chance（チャンスがある）に fighting がついて「努力次第で勝てる」という意味。イギリス英語らしい形。"
+        "explanation_ja": "be in with a chance（チャンスがある）に fighting がついて「努力次第で勝てる」という意味。イギリス英語らしい形。",
+        "example_ja_highlight": [
+          "勝ち目はある"
+        ]
       }
     ],
     "us_equivalent": "have a fighting chance",
@@ -22879,7 +23420,10 @@
         "meaning_en": "to regain someone's approval",
         "meaning_ja": "（人の）機嫌を取り戻す、また気に入られる",
         "explanation_en": "To win back someone's approval. Be in someone's good books is common in British English.",
-        "explanation_ja": "怒らせた相手の機嫌を取り戻すこと。be in someone's good books（気に入られている）はイギリス英語でよく使う。"
+        "explanation_ja": "怒らせた相手の機嫌を取り戻すこと。be in someone's good books（気に入られている）はイギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "機嫌を取り戻そう"
+        ]
       }
     ],
     "us_equivalent": "get back on someone's good side",
@@ -22961,7 +23505,10 @@
         "meaning_en": "without help from anyone else",
         "meaning_ja": "自力で",
         "explanation_en": "Without help from others, especially when travelling. Common in British English.",
-        "explanation_ja": "蒸気機関が自分の蒸気で動くイメージから、人の助けを借りずに移動・行動すること。イギリス英語でよく使う。"
+        "explanation_ja": "蒸気機関が自分の蒸気で動くイメージから、人の助けを借りずに移動・行動すること。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "自力で"
+        ]
       }
     ],
     "us_equivalent": "on one's own",
@@ -23534,7 +24081,10 @@
         "meaning_en": "a noisy argument",
         "meaning_ja": "口げんか、言い争い",
         "explanation_en": "A British word for a noisy argument, pronounced to rhyme with now.",
-        "explanation_ja": "「ラウ」と発音する。家族や恋人の言い争いによく使うイギリス英語。have a row with someone の形が多い。"
+        "explanation_ja": "「ラウ」と発音する。家族や恋人の言い争いによく使うイギリス英語。have a row with someone の形が多い。",
+        "example_ja_highlight": [
+          "大げんか"
+        ]
       }
     ],
     "us_equivalent": "fight / argument",
@@ -23737,7 +24287,10 @@
         "meaning_en": "to ask for something without paying for it",
         "meaning_ja": "せしめる、たかる",
         "explanation_en": "A British informal word meaning to get something by asking for it, without paying.",
-        "explanation_ja": "お金や物、たばこなどを人にねだってもらうこと。イギリス英語の口語。"
+        "explanation_ja": "お金や物、たばこなどを人にねだってもらうこと。イギリス英語の口語。",
+        "example_ja_highlight": [
+          "たかっている"
+        ]
       }
     ],
     "us_equivalent": "bum / mooch",
@@ -23860,7 +24413,10 @@
         "meaning_en": "to put or throw something somewhere quickly and carelessly",
         "meaning_ja": "ぽいと渡す、放り込む",
         "explanation_en": "A British informal word meaning to put or throw something somewhere carelessly.",
-        "explanation_ja": "物を無造作に置く・入れる・渡すこと。Just bung it in the oven. のように料理でもよく使うイギリス英語。"
+        "explanation_ja": "物を無造作に置く・入れる・渡すこと。Just bung it in the oven. のように料理でもよく使うイギリス英語。",
+        "example_ja_highlight": [
+          "ぽいと置いといて"
+        ]
       }
     ],
     "us_equivalent": "toss / throw",
@@ -23941,7 +24497,10 @@
         "meaning_en": "having a private bathroom attached to a bedroom",
         "meaning_ja": "（寝室に）専用バスルーム付きの",
         "explanation_en": "A British term for a bathroom attached to a bedroom, common in hotel and property listings.",
-        "explanation_ja": "ホテルや物件の説明でよく見るイギリス英語。an en suite だけで「専用バスルーム」の意味にもなる。"
+        "explanation_ja": "ホテルや物件の説明でよく見るイギリス英語。an en suite だけで「専用バスルーム」の意味にもなる。",
+        "example_ja_highlight": [
+          "専用バスルーム付き"
+        ]
       }
     ],
     "us_equivalent": "with a private bathroom",
@@ -24916,7 +25475,10 @@
         "meaning_en": "to get something by asking for it rather than paying",
         "meaning_ja": "（ねだって）かき集める、せしめる",
         "explanation_en": "To get something by asking for it or hunting for it, common in British English.",
-        "explanation_ja": "お金を払わずにねだったり探し回ったりして手に入れること。イギリス英語でよく使う口語。"
+        "explanation_ja": "お金を払わずにねだったり探し回ったりして手に入れること。イギリス英語でよく使う口語。",
+        "example_ja_highlight": [
+          "かき集めた"
+        ]
       }
     ],
     "us_equivalent": "scrounge up / bum",
@@ -25080,7 +25642,10 @@
         "meaning_en": "to open or separate something using force",
         "meaning_ja": "こじ開ける、引きはがす",
         "explanation_en": "To force something open or apart. British English says prise, American English says pry.",
-        "explanation_ja": "てこのように力を入れてこじ開けたり、引きはがしたりすること。イギリス英語は prise、アメリカ英語は pry。英国版ではここが prise になっている。"
+        "explanation_ja": "てこのように力を入れてこじ開けたり、引きはがしたりすること。イギリス英語は prise、アメリカ英語は pry。英国版ではここが prise になっている。",
+        "example_ja_highlight": [
+          "こじ開けた"
+        ]
       }
     ],
     "us_equivalent": "pry",
@@ -25161,7 +25726,10 @@
         "meaning_en": "to talk about something repeatedly in a boring way",
         "meaning_ja": "（〜のことを）くどくど話す",
         "explanation_en": "A British informal phrase for talking about something again and again, to the annoyance of others.",
-        "explanation_ja": "同じ話題をしつこく繰り返す相手にうんざりする気持ちを表す、イギリス英語の口語。keep banging on の形が多い。"
+        "explanation_ja": "同じ話題をしつこく繰り返す相手にうんざりする気持ちを表す、イギリス英語の口語。keep banging on の形が多い。",
+        "example_ja_highlight": [
+          "くどくどしている"
+        ]
       }
     ],
     "us_equivalent": "go on and on about something",
@@ -25202,7 +25770,10 @@
         "meaning_en": "to speak rudely or disrespectfully to someone",
         "meaning_ja": "（人に）生意気な口をきく",
         "explanation_en": "A British informal verb meaning to talk back to someone in a rude way.",
-        "explanation_ja": "子どもが大人に口答えするような場面で使う、イギリス英語の口語。名詞の cheek（生意気）から来ている。"
+        "explanation_ja": "子どもが大人に口答えするような場面で使う、イギリス英語の口語。名詞の cheek（生意気）から来ている。",
+        "example_ja_highlight": [
+          "生意気な口をきいて"
+        ]
       }
     ],
     "us_equivalent": "talk back to someone / sass someone",
@@ -25243,7 +25814,10 @@
         "meaning_en": "to give someone a sudden shock or fright",
         "meaning_ja": "（人を）ぎょっとさせる、驚かせる",
         "explanation_en": "A slightly old-fashioned British way of saying someone gave you a sudden fright.",
-        "explanation_ja": "turn は「ぎょっとすること」。急に驚かされて心臓が跳ねるような感覚を言う、イギリス英語のやや古風な口語。You gave me quite a turn! の形でよく使う。"
+        "explanation_ja": "turn は「ぎょっとすること」。急に驚かされて心臓が跳ねるような感覚を言う、イギリス英語のやや古風な口語。You gave me quite a turn! の形でよく使う。",
+        "example_ja_highlight": [
+          "ぎょっとした"
+        ]
       }
     ],
     "us_equivalent": "give someone a scare",
@@ -25325,7 +25899,10 @@
         "meaning_en": "if you will be punished anyway, you might as well do something bigger",
         "meaning_ja": "どうせ罰を受けるなら大胆にやってしまえ",
         "explanation_en": "An old British proverb meaning that if you will be punished anyway, you may as well commit the bigger offence.",
-        "explanation_ja": "子羊を盗んでも羊を盗んでも同じ絞首刑なら羊を盗め、という古いことわざ。どうせ叱られるならとことんやろうという開き直りを表すイギリス英語。might as well の形もある。"
+        "explanation_ja": "子羊を盗んでも羊を盗んでも同じ絞首刑なら羊を盗め、という古いことわざ。どうせ叱られるならとことんやろうという開き直りを表すイギリス英語。might as well の形もある。",
+        "example_ja_highlight": [
+          "どうせなら"
+        ]
       }
     ],
     "us_equivalent": "might as well go all the way / in for a penny, in for a pound",
@@ -25366,7 +25943,10 @@
         "meaning_en": "to say or do something that causes trouble or upsets people",
         "meaning_ja": "騒ぎを起こす、波紋を投げかける",
         "explanation_en": "A British idiom for doing or saying something that causes trouble or anger.",
-        "explanation_ja": "鳩の群れに猫を放つように、何かを言ったりしたりして周囲を大騒ぎさせること。イギリス英語らしい比喩。"
+        "explanation_ja": "鳩の群れに猫を放つように、何かを言ったりしたりして周囲を大騒ぎさせること。イギリス英語らしい比喩。",
+        "example_ja_highlight": [
+          "大騒ぎになった"
+        ]
       }
     ],
     "us_equivalent": "stir things up / open a can of worms",
@@ -25407,7 +25987,10 @@
         "meaning_en": "to finally do something you have been intending to do",
         "meaning_ja": "（やっと）〜に手をつける、〜まで手が回る",
         "explanation_en": "To finally find time to do something. British English uses round rather than around.",
-        "explanation_ja": "やろうと思っていたことにようやく取りかかること。否定形で「なかなか手が回らない」という意味でもよく使う。イギリス英語では round を使う。"
+        "explanation_ja": "やろうと思っていたことにようやく取りかかること。否定形で「なかなか手が回らない」という意味でもよく使う。イギリス英語では round を使う。",
+        "example_ja_highlight": [
+          "手が回らなかった"
+        ]
       }
     ],
     "us_equivalent": "get around to something",
@@ -25571,7 +26154,10 @@
         "meaning_en": "to want to do something",
         "meaning_ja": "〜したい気分だ、〜したい",
         "explanation_en": "A British informal way of saying you would like to do something.",
-        "explanation_ja": "「〜したいな」という気軽な気持ちを表すイギリス英語の口語。Fancy a cup of tea? のように誘うときにも使う。"
+        "explanation_ja": "「〜したいな」という気軽な気持ちを表すイギリス英語の口語。Fancy a cup of tea? のように誘うときにも使う。",
+        "example_ja_highlight": [
+          "行きたい気分だ"
+        ]
       }
     ],
     "us_equivalent": "feel like doing something",
@@ -25612,7 +26198,10 @@
         "meaning_en": "to give someone a lot of food to make them stronger or fatter",
         "meaning_ja": "（人に）たくさん食べさせて太らせる",
         "explanation_en": "A British phrase for giving someone plenty of food to make them healthier.",
-        "explanation_ja": "やせた人や病み上がりの人に、しっかり食べさせて元気にすること。世話好きな親や祖父母がよく言うイギリス英語。"
+        "explanation_ja": "やせた人や病み上がりの人に、しっかり食べさせて元気にすること。世話好きな親や祖父母がよく言うイギリス英語。",
+        "example_ja_highlight": [
+          "たくさん食べさせよう"
+        ]
       }
     ],
     "us_equivalent": "fatten someone up",
@@ -25776,7 +26365,10 @@
         "meaning_en": "without showing any shame or embarrassment",
         "meaning_ja": "平然と、ずうずうしく、臆面もなく",
         "explanation_en": "A British idiom describing someone who acts confidently without any shame.",
-        "explanation_ja": "直訳は「真鍮のように大胆に」。brass には「ずうずうしさ」の意味もある。普通なら恥ずかしがるような場面で、平然と堂々としている様子。驚きやあきれを込めて言うイギリス英語。"
+        "explanation_ja": "直訳は「真鍮のように大胆に」。brass には「ずうずうしさ」の意味もある。普通なら恥ずかしがるような場面で、平然と堂々としている様子。驚きやあきれを込めて言うイギリス英語。",
+        "example_ja_highlight": [
+          "平然と"
+        ]
       }
     ],
     "us_equivalent": "brazenly / as cool as a cucumber",
@@ -25817,7 +26409,10 @@
         "meaning_en": "to have a quick look at something",
         "meaning_ja": "ちょっと見る",
         "explanation_en": "An old-fashioned British informal phrase meaning to take a quick look.",
-        "explanation_ja": "アラビア語から軍隊経由で入ったとされる、イギリス英語の古めのくだけた言い方。Let me have a shufti. のように使う。"
+        "explanation_ja": "アラビア語から軍隊経由で入ったとされる、イギリス英語の古めのくだけた言い方。Let me have a shufti. のように使う。",
+        "example_ja_highlight": [
+          "ちょっと見せて"
+        ]
       }
     ],
     "us_equivalent": "take a look",
@@ -25940,7 +26535,10 @@
         "meaning_en": "to kiss someone passionately",
         "meaning_ja": "（激しく）キスする",
         "explanation_en": "A British informal word for kissing someone passionately.",
-        "explanation_ja": "人前でいちゃついてキスするようなイメージの、イギリス英語のくだけた語。名詞でも a snog と言う。"
+        "explanation_ja": "人前でいちゃついてキスするようなイメージの、イギリス英語のくだけた語。名詞でも a snog と言う。",
+        "example_ja_highlight": [
+          "いちゃいちゃキスしていた"
+        ]
       }
     ],
     "us_equivalent": "make out",
@@ -26185,7 +26783,10 @@
         "meaning_en": "used to express shock or disapproval",
         "meaning_ja": "まったく、あきれたもんだ",
         "explanation_en": "A slightly old-fashioned British phrase used to show disbelief or disapproval.",
-        "explanation_ja": "信じられない話をしたあとに付けて「どう思う？ひどいでしょう」とあきれを表す、イギリス英語の少し古風な口語。"
+        "explanation_ja": "信じられない話をしたあとに付けて「どう思う？ひどいでしょう」とあきれを表す、イギリス英語の少し古風な口語。",
+        "example_ja_highlight": [
+          "まったくあきれる"
+        ]
       }
     ],
     "us_equivalent": "can you believe it",
@@ -26349,7 +26950,10 @@
         "meaning_en": "to be punished or killed",
         "meaning_ja": "怒られる、ひどい目にあう",
         "explanation_en": "A British informal phrase meaning to get into trouble or, more seriously, to be killed.",
-        "explanation_ja": "cop は「くらう、つかまる」。罰をくらう、ということ。叱られる、罰を受ける、さらには死ぬことまでを遠回しに言う、イギリス英語の口語。You'll cop it! は「怒られるぞ」。"
+        "explanation_ja": "cop は「くらう、つかまる」。罰をくらう、ということ。叱られる、罰を受ける、さらには死ぬことまでを遠回しに言う、イギリス英語の口語。You'll cop it! は「怒られるぞ」。",
+        "example_ja_highlight": [
+          "怒られる"
+        ]
       }
     ],
     "us_equivalent": "get it / be in for it",
@@ -26390,7 +26994,10 @@
         "meaning_en": "to become friends with someone again after an argument",
         "meaning_ja": "（人と）仲直りする",
         "explanation_en": "A British phrase meaning to become friends again after a quarrel.",
-        "explanation_ja": "けんかした相手と仲直りすること。イギリス英語では make it up が普通。"
+        "explanation_ja": "けんかした相手と仲直りすること。イギリス英語では make it up が普通。",
+        "example_ja_highlight": [
+          "仲直りした"
+        ]
       }
     ],
     "us_equivalent": "make up with someone",
@@ -26512,7 +27119,10 @@
         "meaning_en": "an insulting word for an unpleasant woman",
         "meaning_ja": "いやな女（ののしり語）",
         "explanation_en": "A rude British word for an unpleasant woman.",
-        "explanation_ja": "女性を強くけなすイギリス英語の俗語。かなり失礼なので自分では使わないこと。silly cow は少し軽い。"
+        "explanation_ja": "女性を強くけなすイギリス英語の俗語。かなり失礼なので自分では使わないこと。silly cow は少し軽い。",
+        "example_ja_highlight": [
+          "いやなばあさん"
+        ]
       }
     ],
     "us_equivalent": "witch / jerk",
@@ -26552,7 +27162,10 @@
         "meaning_en": "to write the same sentence many times as a school punishment",
         "meaning_ja": "（罰として）同じ文を何度も書く",
         "explanation_en": "A British school punishment of writing the same sentence many times.",
-        "explanation_ja": "学校の罰で同じ文を何十回も書かされること。イギリスの学校文化を感じる表現。"
+        "explanation_ja": "学校の罰で同じ文を何十回も書かされること。イギリスの学校文化を感じる表現。",
+        "example_ja_highlight": [
+          "同じ文を何度も書かされた"
+        ]
       }
     ],
     "us_equivalent": "write lines",
@@ -26593,7 +27206,10 @@
         "meaning_en": "to watch carefully for something",
         "meaning_ja": "目を光らせる、よく見張る",
         "explanation_en": "To watch carefully so that you do not miss something.",
-        "explanation_ja": "何かを見逃さないよう注意して見ていること。目の皮をむいたように見張るという比喩。"
+        "explanation_ja": "何かを見逃さないよう注意して見ていること。目の皮をむいたように見張るという比喩。",
+        "example_ja_highlight": [
+          "目を光らせておいて"
+        ]
       }
     ],
     "us_equivalent": "keep an eye out",
@@ -26634,7 +27250,10 @@
         "meaning_en": "to make fun of someone",
         "meaning_ja": "からかう、ばかにする",
         "explanation_en": "A British informal phrase meaning to tease or make fun of someone.",
-        "explanation_ja": "相手をからかったり、人をばかにしたりすること。Are you taking the mickey? は「ふざけてるの？」。イギリス英語の定番の口語。"
+        "explanation_ja": "相手をからかったり、人をばかにしたりすること。Are you taking the mickey? は「ふざけてるの？」。イギリス英語の定番の口語。",
+        "example_ja_highlight": [
+          "からかってる"
+        ]
       }
     ],
     "us_equivalent": "make fun of someone / pull someone's leg",
@@ -26715,7 +27334,10 @@
         "meaning_en": "very small",
         "meaning_ja": "ちっちゃい、ちょっぴりの",
         "explanation_en": "A British informal word meaning very small.",
-        "explanation_ja": "とても小さいものをかわいらしく、または小ばかにして言うイギリス英語の口語。"
+        "explanation_ja": "とても小さいものをかわいらしく、または小ばかにして言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "ほんのちょっぴり"
+        ]
       }
     ],
     "us_equivalent": "tiny / teeny",
@@ -26756,7 +27378,10 @@
         "meaning_en": "talk or writing that uses many words but says nothing important",
         "meaning_ja": "中身のない長話",
         "explanation_en": "A British word for long, empty talk or writing.",
-        "explanation_ja": "要点のないだらだらした話や文章を指すイギリス英語。動詞で waffle on（だらだら話す）とも言う。"
+        "explanation_ja": "要点のないだらだらした話や文章を指すイギリス英語。動詞で waffle on（だらだら話す）とも言う。",
+        "example_ja_highlight": [
+          "中身のない話"
+        ]
       }
     ],
     "us_equivalent": "fluff / rambling",
@@ -26836,7 +27461,10 @@
         "meaning_en": "to suddenly feel as if you are going to faint",
         "meaning_ja": "急にめまいがする、気が遠くなる",
         "explanation_en": "A British phrase meaning to suddenly feel faint.",
-        "explanation_ja": "急に気分が悪くなって倒れそうになること。come over は「（ある状態に）急になる」というイギリス英語の言い方。"
+        "explanation_ja": "急に気分が悪くなって倒れそうになること。come over は「（ある状態に）急になる」というイギリス英語の言い方。",
+        "example_ja_highlight": [
+          "急にめまいがした"
+        ]
       }
     ],
     "us_equivalent": "feel faint",
@@ -26918,7 +27546,10 @@
         "meaning_en": "friendly in a way that is sometimes too familiar",
         "meaning_ja": "なれなれしい、親しげな",
         "explanation_en": "A British informal word meaning friendly, sometimes in an overly familiar way.",
-        "explanation_ja": "相手に妙になれなれしく親しげにする様子。get matey with someone の形で使うイギリス英語の口語。"
+        "explanation_ja": "相手に妙になれなれしく親しげにする様子。get matey with someone の形で使うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "なれなれしくしている"
+        ]
       }
     ],
     "us_equivalent": "buddy-buddy / chummy",
@@ -27285,7 +27916,10 @@
         "meaning_en": "to do something very badly",
         "meaning_ja": "（〜を）めちゃくちゃにする、へまをする",
         "explanation_en": "A British informal idiom meaning to do something very badly.",
-        "explanation_ja": "直訳は「豚の耳を作る」。絹の財布は豚の耳からは作れない、ということわざから。仕事や作業をひどく下手にやってしまうこと。make a right pig's ear of の形もあるイギリス英語の口語。"
+        "explanation_ja": "直訳は「豚の耳を作る」。絹の財布は豚の耳からは作れない、ということわざから。仕事や作業をひどく下手にやってしまうこと。make a right pig's ear of の形もあるイギリス英語の口語。",
+        "example_ja_highlight": [
+          "めちゃくちゃにしてしまった"
+        ]
       }
     ],
     "us_equivalent": "make a mess of something / botch something",
@@ -27367,7 +28001,10 @@
         "meaning_en": "to embarrass someone in front of others",
         "meaning_ja": "（人に）恥をかかせる",
         "explanation_en": "To embarrass someone in front of other people.",
-        "explanation_ja": "人前で誰かに恥をかかせること。子どもが親に「恥ずかしいからやめて」と言うときにもよく使う。"
+        "explanation_ja": "人前で誰かに恥をかかせること。子どもが親に「恥ずかしいからやめて」と言うときにもよく使う。",
+        "example_ja_highlight": [
+          "恥をかかせないで"
+        ]
       }
     ],
     "us_equivalent": "embarrass someone",
@@ -27489,7 +28126,10 @@
         "meaning_en": "to misunderstand something",
         "meaning_ja": "誤解する、勘違いする",
         "explanation_en": "A British idiom meaning to misunderstand a situation completely.",
-        "explanation_ja": "話や状況をまったく取り違えること。棒の汚れた方の端をつかむという比喩とされるイギリス英語。"
+        "explanation_ja": "話や状況をまったく取り違えること。棒の汚れた方の端をつかむという比喩とされるイギリス英語。",
+        "example_ja_highlight": [
+          "誤解してる"
+        ]
       }
     ],
     "us_equivalent": "get the wrong idea",
@@ -27530,7 +28170,10 @@
         "meaning_en": "to start to understand and deal with something difficult",
         "meaning_ja": "（問題・新しいことに）取り組む、慣れようと格闘する",
         "explanation_en": "To make an effort to understand and deal with something difficult. Common in British English.",
-        "explanation_ja": "直訳は「〜とがっちり組み合う」。難しい問題や新しい仕事に正面から取り組み、理解・対処しようとすること。イギリス英語でよく使う。"
+        "explanation_ja": "直訳は「〜とがっちり組み合う」。難しい問題や新しい仕事に正面から取り組み、理解・対処しようとすること。イギリス英語でよく使う。",
+        "example_ja_highlight": [
+          "慣れようと格闘している"
+        ]
       }
     ],
     "us_equivalent": "get a handle on something",
@@ -27611,7 +28254,10 @@
         "meaning_en": "to be fun or enjoyable",
         "meaning_ja": "楽しい、面白い",
         "explanation_en": "A British informal way of saying something or someone is fun.",
-        "explanation_ja": "人や出来事が楽しいことを言うイギリス英語の口語。He's a laugh.（彼は面白いやつ）や It was a laugh.（楽しかった）の形で使う。"
+        "explanation_ja": "人や出来事が楽しいことを言うイギリス英語の口語。He's a laugh.（彼は面白いやつ）や It was a laugh.（楽しかった）の形で使う。",
+        "example_ja_highlight": [
+          "楽しかった"
+        ]
       }
     ],
     "us_equivalent": "be a blast / be fun",
@@ -27652,7 +28298,10 @@
         "meaning_en": "to talk to someone to find out what they think about something",
         "meaning_ja": "（人の）意向を探る",
         "explanation_en": "To talk to someone informally to find out their opinion.",
-        "explanation_ja": "正式に聞く前に、相手の考えや反応をそれとなく確かめること。"
+        "explanation_ja": "正式に聞く前に、相手の考えや反応をそれとなく確かめること。",
+        "example_ja_highlight": [
+          "意向を探ってみる"
+        ]
       }
     ],
     "us_equivalent": "feel someone out",
@@ -27733,7 +28382,10 @@
         "meaning_en": "to spend some time thinking about something",
         "meaning_ja": "ちょっと考える",
         "explanation_en": "A British informal way of saying you will think about something.",
-        "explanation_ja": "「少し考えてみるね」と答えを保留するときの、イギリス英語の口語。Let me have a think. が定番。"
+        "explanation_ja": "「少し考えてみるね」と答えを保留するときの、イギリス英語の口語。Let me have a think. が定番。",
+        "example_ja_highlight": [
+          "ちょっと考えて"
+        ]
       }
     ],
     "us_equivalent": "think it over",
@@ -28059,7 +28711,10 @@
         "meaning_en": "unfairly treated",
         "meaning_ja": "不当な扱いを受けた、不公平だと感じる",
         "explanation_en": "A British phrase meaning treated unfairly, often in feel hard done by.",
-        "explanation_ja": "直訳は「ひどくされた」。自分は損な役回りだと不満に思っている状態。feel hard done by の形で使うイギリス英語。"
+        "explanation_ja": "直訳は「ひどくされた」。自分は損な役回りだと不満に思っている状態。feel hard done by の形で使うイギリス英語。",
+        "example_ja_highlight": [
+          "不公平だと感じた"
+        ]
       }
     ],
     "us_equivalent": "shortchanged / given a raw deal",
@@ -28385,7 +29040,10 @@
         "meaning_en": "an occasion when someone speaks angrily to you about something you did wrong",
         "meaning_ja": "お説教、叱責",
         "explanation_en": "A British word for a scolding, as in get a telling-off.",
-        "explanation_ja": "叱られること。get a telling-off（叱られる）の形でよく使うイギリス英語。"
+        "explanation_ja": "叱られること。get a telling-off（叱られる）の形でよく使うイギリス英語。",
+        "example_ja_highlight": [
+          "お説教された"
+        ]
       }
     ],
     "us_equivalent": "scolding / chewing out",
@@ -28547,7 +29205,10 @@
         "meaning_en": "to behave as if you are better than someone",
         "meaning_ja": "（人に）威張りちらす",
         "explanation_en": "To act as if you are more important than someone else.",
-        "explanation_ja": "直訳は「〜に対して領主のようにふるまう」。自分の方が上だと思って、周りに偉そうにふるまうこと。"
+        "explanation_ja": "直訳は「〜に対して領主のようにふるまう」。自分の方が上だと思って、周りに偉そうにふるまうこと。",
+        "example_ja_highlight": [
+          "威張りちらしている"
+        ]
       }
     ],
     "us_equivalent": "boss someone around",
@@ -28588,7 +29249,10 @@
         "meaning_en": "very busy with something, or deeply involved in it",
         "meaning_ja": "（仕事などで）手いっぱいで、忙殺されて",
         "explanation_en": "A British idiom meaning very busy with something or deeply involved in it.",
-        "explanation_ja": "仕事や問題に目の高さまで埋もれている様子。忙しさを言うときに特によく使うイギリス英語。"
+        "explanation_ja": "仕事や問題に目の高さまで埋もれている様子。忙しさを言うときに特によく使うイギリス英語。",
+        "example_ja_highlight": [
+          "手いっぱい"
+        ]
       }
     ],
     "us_equivalent": "up to one's ears in something / swamped",
@@ -28710,7 +29374,10 @@
         "meaning_en": "to suddenly start to feel or behave in a particular way",
         "meaning_ja": "急に〜な気分・様子になる",
         "explanation_en": "A British informal pattern meaning to suddenly become a certain way.",
-        "explanation_ja": "come over all shy / all emotional のように、急にある気分や態度になることを言うイギリス英語の口語。"
+        "explanation_ja": "come over all shy / all emotional のように、急にある気分や態度になることを言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "急にもじもじした"
+        ]
       }
     ],
     "us_equivalent": "get all something",
@@ -28751,7 +29418,10 @@
         "meaning_en": "to perform as well as you are able to",
         "meaning_ja": "実力を発揮する",
         "explanation_en": "To perform as well as you are really able to.",
-        "explanation_ja": "直訳は「自分に正当な評価を与える」。試験や試合などで本来の力を出しきること。否定形で「実力が出せなかった」と言うことが多い。"
+        "explanation_ja": "直訳は「自分に正当な評価を与える」。試験や試合などで本来の力を出しきること。否定形で「実力が出せなかった」と言うことが多い。",
+        "example_ja_highlight": [
+          "実力を発揮できなかった"
+        ]
       }
     ],
     "us_equivalent": "do one's best / perform at one's best",
@@ -28791,7 +29461,11 @@
         "meaning_en": "to finish something unpleasant quickly",
         "meaning_ja": "さっさとけりをつける",
         "explanation_en": "A British phrase meaning to do something quickly to finish it.",
-        "explanation_ja": "and have done with it の形で「いっそ〜して終わりにしてしまえ」と言う、イギリス英語の口語。"
+        "explanation_ja": "and have done with it の形で「いっそ〜して終わりにしてしまえ」と言う、イギリス英語の口語。",
+        "example_ja_highlight": [
+          "さっさと",
+          "けりをつけちゃいなよ"
+        ]
       }
     ],
     "us_equivalent": "get it over with",
@@ -28913,7 +29587,10 @@
         "meaning_en": "a small amount of something to show you what it is like",
         "meaning_ja": "味見、お試し、さわり",
         "explanation_en": "A small sample of something to show what the rest is like.",
-        "explanation_ja": "食べ物の味見のほか、「ほんのさわり」「予告編」の意味でも使う。That was just a taster. で「今のはほんの手始め」。"
+        "explanation_ja": "食べ物の味見のほか、「ほんのさわり」「予告編」の意味でも使う。That was just a taster. で「今のはほんの手始め」。",
+        "example_ja_highlight": [
+          "さわりを味見"
+        ]
       }
     ],
     "us_equivalent": "sample / taste",
@@ -28954,7 +29631,10 @@
         "meaning_en": "space in your house for someone or something",
         "meaning_ja": "（家に置く）場所",
         "explanation_en": "A British word, usually in negatives, meaning space in your home for something.",
-        "explanation_ja": "I wouldn't give it houseroom.（そんなもの家に置きたくもない）のように、否定文で使うことが多いイギリス英語。"
+        "explanation_ja": "I wouldn't give it houseroom.（そんなもの家に置きたくもない）のように、否定文で使うことが多いイギリス英語。",
+        "example_ja_highlight": [
+          "家に置きたくもない"
+        ]
       }
     ],
     "us_equivalent": "room / space",
@@ -29239,7 +29919,10 @@
         "meaning_en": "everywhere, or in large numbers",
         "meaning_ja": "そこらじゅうで、手当たり次第に",
         "explanation_en": "A British idiom meaning everywhere or all the time.",
-        "explanation_ja": "あちこちで次々に起きる様子。イギリス英語では centre が最後に来る。"
+        "explanation_ja": "あちこちで次々に起きる様子。イギリス英語では centre が最後に来る。",
+        "example_ja_highlight": [
+          "手当たり次第に"
+        ]
       }
     ],
     "us_equivalent": "left and right",
@@ -29360,7 +30043,10 @@
         "meaning_en": "to decide on something after discussion",
         "meaning_ja": "（日程・方針などを）取り決める",
         "explanation_en": "In British English, agree can take a direct object, as in agree a price, without on.",
-        "explanation_ja": "イギリス英語では agree の後に on を付けず、agree a date / agree a price のように直接目的語をとれる。ビジネスでよく使う。"
+        "explanation_ja": "イギリス英語では agree の後に on を付けず、agree a date / agree a price のように直接目的語をとれる。ビジネスでよく使う。",
+        "example_ja_highlight": [
+          "決める"
+        ]
       }
     ],
     "us_equivalent": "agree on something",
@@ -29522,7 +30208,10 @@
         "meaning_en": "to admire someone for what they have done",
         "meaning_ja": "（人に）脱帽する、敬服する",
         "explanation_en": "To show admiration for what someone has achieved.",
-        "explanation_ja": "相手の努力や成果に敬意を表す言い方。I take my hat off to you. が定番。"
+        "explanation_ja": "相手の努力や成果に敬意を表す言い方。I take my hat off to you. が定番。",
+        "example_ja_highlight": [
+          "脱帽だ"
+        ]
       }
     ],
     "us_equivalent": "hats off to someone",
@@ -29562,7 +30251,11 @@
         "meaning_en": "to make something quickly, especially a meal",
         "meaning_ja": "（料理などを）手早く作る、さっとこしらえる",
         "explanation_en": "A British informal phrasal verb meaning to make something quickly. In the US it means to make someone pregnant.",
-        "explanation_ja": "あり合わせで料理などをさっと作ることを言うイギリス英語の口語。アメリカでは「妊娠させる」の意味になるので注意。"
+        "explanation_ja": "あり合わせで料理などをさっと作ることを言うイギリス英語の口語。アメリカでは「妊娠させる」の意味になるので注意。",
+        "example_ja_highlight": [
+          "さっと",
+          "作る"
+        ]
       }
     ],
     "us_equivalent": "whip something up",
@@ -29603,7 +30296,10 @@
         "meaning_en": "to persuade someone to agree with you",
         "meaning_ja": "（人を）説得して考えを変えさせる",
         "explanation_en": "A British phrase meaning to persuade someone to change their mind.",
-        "explanation_ja": "反対している人を説得して納得させること。イギリス英語では round を使う。"
+        "explanation_ja": "反対している人を説得して納得させること。イギリス英語では round を使う。",
+        "example_ja_highlight": [
+          "説得して納得してもらった"
+        ]
       }
     ],
     "us_equivalent": "talk someone around / win someone over",
@@ -29685,7 +30381,10 @@
         "meaning_en": "to start working harder or behaving better",
         "meaning_ja": "心を入れ替えてしっかりする",
         "explanation_en": "A British phrase for telling someone to work harder or behave better.",
-        "explanation_ja": "怠けている人に「しっかりしなさい」と言うイギリス英語。You'd better buck up your ideas. の形で叱るときに使う。"
+        "explanation_ja": "怠けている人に「しっかりしなさい」と言うイギリス英語。You'd better buck up your ideas. の形で叱るときに使う。",
+        "example_ja_highlight": [
+          "心を入れ替えないと"
+        ]
       }
     ],
     "us_equivalent": "shape up",
@@ -29930,7 +30629,10 @@
         "meaning_en": "to teach someone the skills they need for a job",
         "meaning_ja": "（人を）一人前に育てる",
         "explanation_en": "A British informal phrase meaning to train someone fully for a job.",
-        "explanation_ja": "仕事に必要な技能を教えて一人前にすること。up を付けるのはイギリス英語の口語らしい言い方。"
+        "explanation_ja": "仕事に必要な技能を教えて一人前にすること。up を付けるのはイギリス英語の口語らしい言い方。",
+        "example_ja_highlight": [
+          "育てている"
+        ]
       }
     ],
     "us_equivalent": "train someone",
@@ -30213,7 +30915,10 @@
         "meaning_en": "to talk to someone in a way that shows you are attracted to them",
         "meaning_ja": "（人を）ナンパする、口説く",
         "explanation_en": "A British informal phrase meaning to flirt with someone by talking to them.",
-        "explanation_ja": "気になる相手に話しかけて気を引こうとすることを言う、イギリス英語の口語。"
+        "explanation_ja": "気になる相手に話しかけて気を引こうとすることを言う、イギリス英語の口語。",
+        "example_ja_highlight": [
+          "口説いていた"
+        ]
       }
     ],
     "us_equivalent": "hit on someone",
@@ -30333,7 +31038,10 @@
         "meaning_en": "stupid and slow to understand",
         "meaning_ja": "まぬけな、ぼーっとした",
         "explanation_en": "A British informal word meaning stupid and slow.",
-        "explanation_ja": "ぼんやりしていて気が利かない人を言う、イギリス英語の口語。"
+        "explanation_ja": "ぼんやりしていて気が利かない人を言う、イギリス英語の口語。",
+        "example_ja_highlight": [
+          "ぼーっと突っ立って"
+        ]
       }
     ],
     "us_equivalent": "clueless / dopey",
@@ -30456,7 +31164,10 @@
         "meaning_en": "to make someone or something quiet or calm",
         "meaning_ja": "静かにさせる、落ち着かせる",
         "explanation_en": "A British verb meaning to make or become quiet, often quieten down.",
-        "explanation_ja": "quieten down の形でもよく使う、イギリス英語の動詞。"
+        "explanation_ja": "quieten down の形でもよく使う、イギリス英語の動詞。",
+        "example_ja_highlight": [
+          "静かにさせよう"
+        ]
       }
     ],
     "us_equivalent": "quiet / quiet down",
@@ -30823,7 +31534,10 @@
         "meaning_en": "slightly more than two",
         "meaning_ja": "2と少し、2ちょっと",
         "explanation_en": "A British informal phrase meaning slightly more than two.",
-        "explanation_ja": "two and a bit hours のように、ある数よりもう少し多いことを言うイギリス英語の口語。"
+        "explanation_ja": "two and a bit hours のように、ある数よりもう少し多いことを言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "2時間ちょっと"
+        ]
       }
     ],
     "us_equivalent": "a little over two",
@@ -30903,7 +31617,10 @@
         "meaning_en": "to find a way of dealing with a problem",
         "meaning_ja": "（問題などを）うまく切り抜ける",
         "explanation_en": "To find a way of dealing with or avoiding a problem. British English uses round.",
-        "explanation_ja": "規則や問題を避けて、うまく解決する方法を見つけること。イギリス英語では round を使う。"
+        "explanation_ja": "規則や問題を避けて、うまく解決する方法を見つけること。イギリス英語では round を使う。",
+        "example_ja_highlight": [
+          "うまく切り抜ける"
+        ]
       }
     ],
     "us_equivalent": "get around something",
@@ -30944,7 +31661,10 @@
         "meaning_en": "to become bad and not fit to eat or drink",
         "meaning_ja": "（食べ物が）傷む、悪くなる",
         "explanation_en": "In British English, food goes off when it becomes bad.",
-        "explanation_ja": "牛乳や肉などが古くなって傷むことを言うイギリス英語。The milk has gone off. が定番。"
+        "explanation_ja": "牛乳や肉などが古くなって傷むことを言うイギリス英語。The milk has gone off. が定番。",
+        "example_ja_highlight": [
+          "傷んでる"
+        ]
       }
     ],
     "us_equivalent": "go bad / spoil",
@@ -31351,7 +32071,10 @@
         "meaning_en": "to open a book so that a particular page is showing",
         "meaning_ja": "本の〜ページを開く",
         "explanation_en": "In British English you open a book at a page.",
-        "explanation_ja": "Open your books at page ten. のように、イギリス英語では at を使う。授業でよく聞く言い方。"
+        "explanation_ja": "Open your books at page ten. のように、イギリス英語では at を使う。授業でよく聞く言い方。",
+        "example_ja_highlight": [
+          "20ページを開いて"
+        ]
       }
     ],
     "us_equivalent": "open one's book to page",
@@ -31391,7 +32114,10 @@
         "meaning_en": "to rudely refuse what someone offers or asks",
         "meaning_ja": "（人に）勝手にしろと突っぱねる",
         "explanation_en": "A British informal and rude way of refusing something.",
-        "explanation_ja": "相手の申し出や要求を乱暴にはねつけること。stuff it はイギリス英語の失礼な口語。"
+        "explanation_ja": "相手の申し出や要求を乱暴にはねつけること。stuff it はイギリス英語の失礼な口語。",
+        "example_ja_highlight": [
+          "勝手にしろと突っぱねてやる"
+        ]
       }
     ],
     "us_equivalent": "tell someone to shove it",
@@ -31719,7 +32445,10 @@
         "meaning_en": "to spend a lot of time with someone",
         "meaning_ja": "（人と）つるむ",
         "explanation_en": "To spend a lot of time with someone. British English uses round.",
-        "explanation_ja": "誰かといつも一緒に遊んだり過ごしたりすること。イギリス英語では round を使う。"
+        "explanation_ja": "誰かといつも一緒に遊んだり過ごしたりすること。イギリス英語では round を使う。",
+        "example_ja_highlight": [
+          "つるんでいる"
+        ]
       }
     ],
     "us_equivalent": "hang around with someone / hang out with someone",
@@ -31921,7 +32650,10 @@
         "meaning_en": "to become friendly with someone, especially for your own advantage",
         "meaning_ja": "（人に）取り入る",
         "explanation_en": "To become friendly with someone, often to gain an advantage.",
-        "explanation_ja": "得をするために、有力な人と仲良くなろうとすること。"
+        "explanation_ja": "得をするために、有力な人と仲良くなろうとすること。",
+        "example_ja_highlight": [
+          "取り入ろう"
+        ]
       }
     ],
     "us_equivalent": "get in good with someone / cozy up to someone",
@@ -31961,7 +32693,10 @@
         "meaning_en": "to make sure you have a comfortable life with good things",
         "meaning_ja": "ぜいたくに暮らす、いい思いをする",
         "explanation_en": "A slightly old-fashioned British phrase meaning to give yourself a comfortable life.",
-        "explanation_ja": "おいしいものや快適な暮らしを自分に許すことを言う、イギリス英語の少し古めの言い方。"
+        "explanation_ja": "おいしいものや快適な暮らしを自分に許すことを言う、イギリス英語の少し古めの言い方。",
+        "example_ja_highlight": [
+          "ぜいたくに暮らしている"
+        ]
       }
     ],
     "us_equivalent": "live well / treat oneself",
@@ -32205,7 +32940,10 @@
         "meaning_en": "to be ready to leave",
         "meaning_ja": "出発の準備ができている",
         "explanation_en": "A British informal phrase meaning ready to set off.",
-        "explanation_ja": "the off は「出発」のこと。Ready for the off? で「出発の準備はいい？」と言うイギリス英語の口語。"
+        "explanation_ja": "the off は「出発」のこと。Ready for the off? で「出発の準備はいい？」と言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "出発の準備はいい"
+        ]
       }
     ],
     "us_equivalent": "be ready to go / be good to go",
@@ -32328,7 +33066,10 @@
         "meaning_en": "to ruin a plan or chance of success",
         "meaning_ja": "（計画などを）台なしにする",
         "explanation_en": "A British informal word meaning to ruin a plan.",
-        "explanation_ja": "計画や機会をぶち壊すことを言うイギリス英語の口語。元は船を沈める意味。"
+        "explanation_ja": "計画や機会をぶち壊すことを言うイギリス英語の口語。元は船を沈める意味。",
+        "example_ja_highlight": [
+          "台なしになった"
+        ]
       }
     ],
     "us_equivalent": "wreck / torpedo",
@@ -32369,7 +33110,10 @@
         "meaning_en": "wearing glasses, used as an insult",
         "meaning_ja": "メガネの（からかい）",
         "explanation_en": "A British informal and insulting word for someone who wears glasses.",
-        "explanation_ja": "specs（メガネ）から来た、メガネの人をからかうイギリス英語の口語。失礼な言い方。"
+        "explanation_ja": "specs（メガネ）から来た、メガネの人をからかうイギリス英語の口語。失礼な言い方。",
+        "example_ja_highlight": [
+          "メガネ野郎"
+        ]
       }
     ],
     "us_equivalent": "four-eyes",
@@ -32490,7 +33234,10 @@
         "meaning_en": "to clean the place where animals live",
         "meaning_ja": "（家畜小屋を）掃除する",
         "explanation_en": "A British phrasal verb meaning to clean out an animal's stable or pen.",
-        "explanation_ja": "馬小屋や鶏小屋のふんを片付けて掃除すること。muck（汚物）を使うイギリス英語らしい言い方。"
+        "explanation_ja": "馬小屋や鶏小屋のふんを片付けて掃除すること。muck（汚物）を使うイギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "馬小屋を掃除する"
+        ]
       }
     ],
     "us_equivalent": "clean out",
@@ -32653,7 +33400,10 @@
         "meaning_en": "very upset",
         "meaning_ja": "ひどく落ち込んで、動揺して",
         "explanation_en": "A British informal phrase meaning very upset.",
-        "explanation_ja": "直訳は「切り刻まれた」。be cut up about something で「〜でひどく落ち込む」と言うイギリス英語の口語。"
+        "explanation_ja": "直訳は「切り刻まれた」。be cut up about something で「〜でひどく落ち込む」と言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "ひどく落ち込んでいた"
+        ]
       }
     ],
     "us_equivalent": "torn up / broken up",
@@ -32734,7 +33484,10 @@
         "meaning_en": "to treat someone badly by changing plans or not being honest",
         "meaning_ja": "（人を）振り回す、いいかげんに扱う",
         "explanation_en": "A British phrase for treating someone badly by being unreliable.",
-        "explanation_ja": "予定をころころ変えたり、はっきりしない態度で人を振り回すこと。イギリス英語では about とも言う。"
+        "explanation_ja": "予定をころころ変えたり、はっきりしない態度で人を振り回すこと。イギリス英語では about とも言う。",
+        "example_ja_highlight": [
+          "振り回してくる"
+        ]
       }
     ],
     "us_equivalent": "jerk someone around",
@@ -32816,7 +33569,10 @@
         "meaning_en": "take hold of this",
         "meaning_ja": "ほら、持って",
         "explanation_en": "A British informal phrase meaning take hold of this.",
-        "explanation_ja": "cop（つかむ）を使った、物を手渡すときのイギリス英語のくだけた口語。"
+        "explanation_ja": "cop（つかむ）を使った、物を手渡すときのイギリス英語のくだけた口語。",
+        "example_ja_highlight": [
+          "持ってて"
+        ]
       }
     ],
     "us_equivalent": "hold this",
@@ -33062,7 +33818,10 @@
         "meaning_en": "to be grateful that a situation is not worse",
         "meaning_ja": "運がよかったと思う、ありがたく思え",
         "explanation_en": "A British phrase meaning to be grateful things are not worse.",
-        "explanation_ja": "You should think yourself lucky. の形で「それで済んでありがたく思え」と言うイギリス英語。"
+        "explanation_ja": "You should think yourself lucky. の形で「それで済んでありがたく思え」と言うイギリス英語。",
+        "example_ja_highlight": [
+          "よかったと思いなさい"
+        ]
       }
     ],
     "us_equivalent": "count oneself lucky",
@@ -33672,7 +34431,10 @@
         "meaning_en": "to be joking",
         "meaning_ja": "ふざけている、冗談だろう",
         "explanation_en": "A British informal phrase, as in You're having a laugh!, meaning you must be joking.",
-        "explanation_ja": "You're having a laugh! で「冗談でしょ」と、ありえない話に驚くイギリス英語の口語。"
+        "explanation_ja": "You're having a laugh! で「冗談でしょ」と、ありえない話に驚くイギリス英語の口語。",
+        "example_ja_highlight": [
+          "冗談でしょ"
+        ]
       }
     ],
     "us_equivalent": "you've got to be kidding",
@@ -33836,7 +34598,10 @@
         "meaning_en": "to get a chance to take part or succeed",
         "meaning_ja": "（話に加わる・成功する）隙がある、チャンスがある",
         "explanation_en": "A British informal phrase, usually negative, meaning to get a chance.",
-        "explanation_ja": "直訳は「中をのぞく機会を得る」。否定文で「出る幕がない、チャンスがない」と言うことが多いイギリス英語の口語。"
+        "explanation_ja": "直訳は「中をのぞく機会を得る」。否定文で「出る幕がない、チャンスがない」と言うことが多いイギリス英語の口語。",
+        "example_ja_highlight": [
+          "口を挟む隙もなかった"
+        ]
       }
     ],
     "us_equivalent": "get a word in / get a shot",
@@ -33958,7 +34723,10 @@
         "meaning_en": "to stop something from happening or continuing",
         "meaning_ja": "（計画・希望などを）絶つ、とどめを刺す",
         "explanation_en": "A British idiom meaning to end something or stop it happening.",
-        "explanation_ja": "直訳は「〜に支払い済みと書く」。帳簿を締めて終わりにするイメージ。計画や希望を完全に終わらせること。イギリス英語らしい言い方。"
+        "explanation_ja": "直訳は「〜に支払い済みと書く」。帳簿を締めて終わりにするイメージ。計画や希望を完全に終わらせること。イギリス英語らしい言い方。",
+        "example_ja_highlight": [
+          "絶たれた"
+        ]
       }
     ],
     "us_equivalent": "put an end to something",
@@ -34081,7 +34849,10 @@
         "meaning_en": "to discover the truth about someone or their secret plan",
         "meaning_ja": "（たくらみを）見破る",
         "explanation_en": "A British informal word meaning to find out someone's secret.",
-        "explanation_ja": "隠していたことやたくらみを見抜くことを言う、イギリス英語の口語。"
+        "explanation_ja": "隠していたことやたくらみを見抜くことを言う、イギリス英語の口語。",
+        "example_ja_highlight": [
+          "見破られた"
+        ]
       }
     ],
     "us_equivalent": "be onto someone / figure someone out",
@@ -34121,7 +34892,10 @@
         "meaning_en": "having no money",
         "meaning_ja": "一文なしの、金欠の",
         "explanation_en": "A British informal word meaning having no money.",
-        "explanation_ja": "お金がまったくないことを言うイギリス英語の口語。給料日前の定番の言葉。"
+        "explanation_ja": "お金がまったくないことを言うイギリス英語の口語。給料日前の定番の言葉。",
+        "example_ja_highlight": [
+          "金欠"
+        ]
       }
     ],
     "us_equivalent": "broke",
@@ -34162,7 +34936,10 @@
         "meaning_en": "what a lot of fuss or excitement",
         "meaning_ja": "なんて騒ぎだ",
         "explanation_en": "An old-fashioned British exclamation about a fuss or commotion.",
-        "explanation_ja": "to-do は「大騒ぎ」。ちょっとした騒ぎにあきれたり驚いたりするイギリス英語の古風な言い方。"
+        "explanation_ja": "to-do は「大騒ぎ」。ちょっとした騒ぎにあきれたり驚いたりするイギリス英語の古風な言い方。",
+        "example_ja_highlight": [
+          "大騒ぎだった"
+        ]
       }
     ],
     "us_equivalent": "what a fuss / what a scene",
@@ -34203,7 +34980,10 @@
         "meaning_en": "used to say an offer is very fair",
         "meaning_ja": "それ以上公平な話はない、文句なしの条件だ",
         "explanation_en": "A British informal phrase used to say an offer is as fair as possible.",
-        "explanation_ja": "提示した条件がとても公平で良いものだと強調する、イギリス英語の口語。売り手がよく言う。"
+        "explanation_ja": "提示した条件がとても公平で良いものだと強調する、イギリス英語の口語。売り手がよく言う。",
+        "example_ja_highlight": [
+          "これ以上の条件はない"
+        ]
       }
     ],
     "us_equivalent": "you can't beat that / that's a fair deal",
@@ -34284,7 +35064,10 @@
         "meaning_en": "to throw something casually",
         "meaning_ja": "（ぽいっと）放り投げる",
         "explanation_en": "A British informal word meaning to throw something casually.",
-        "explanation_ja": "物を軽く放り投げることを言う、イギリス英語の口語。"
+        "explanation_ja": "物を軽く放り投げることを言う、イギリス英語の口語。",
+        "example_ja_highlight": [
+          "投げて"
+        ]
       }
     ],
     "us_equivalent": "toss",
@@ -34407,7 +35190,10 @@
         "meaning_en": "liked by someone, especially after doing something to please them",
         "meaning_ja": "（人に）気に入られて",
         "explanation_en": "A British idiom meaning someone is pleased with you.",
-        "explanation_ja": "直訳は「〜のいい帳簿に（名前が）載っている」。誰かに好かれている、機嫌をとって気に入られていることを言うイギリス英語。反対は in someone's bad books。"
+        "explanation_ja": "直訳は「〜のいい帳簿に（名前が）載っている」。誰かに好かれている、機嫌をとって気に入られていることを言うイギリス英語。反対は in someone's bad books。",
+        "example_ja_highlight": [
+          "気に入られよう"
+        ]
       }
     ],
     "us_equivalent": "on someone's good side",
@@ -34692,7 +35478,10 @@
         "meaning_en": "ten pounds, or a ten-pound note",
         "meaning_ja": "10ポンド（札）",
         "explanation_en": "A British informal word for ten pounds or a ten-pound note.",
-        "explanation_ja": "10ポンドやその紙幣を言うイギリス英語の口語。5ポンドは fiver。"
+        "explanation_ja": "10ポンドやその紙幣を言うイギリス英語の口語。5ポンドは fiver。",
+        "example_ja_highlight": [
+          "10ポンド"
+        ]
       }
     ],
     "us_equivalent": "ten bucks",
@@ -34773,7 +35562,10 @@
         "meaning_en": "doing temporary work, usually through an agency",
         "meaning_ja": "派遣で働くこと",
         "explanation_en": "A British word for doing temporary work through an agency.",
-        "explanation_ja": "派遣会社を通じて短期の仕事をすることを言うイギリス英語。派遣会社は temping agency、派遣社員は temp。"
+        "explanation_ja": "派遣会社を通じて短期の仕事をすることを言うイギリス英語。派遣会社は temping agency、派遣社員は temp。",
+        "example_ja_highlight": [
+          "派遣で働いている"
+        ]
       }
     ],
     "us_equivalent": "temp work",
@@ -34894,7 +35686,10 @@
         "meaning_en": "to behave in a silly way instead of working",
         "meaning_ja": "ふざける、だらだらする",
         "explanation_en": "A British informal phrase meaning to behave in a silly way and waste time.",
-        "explanation_ja": "やるべきことをせずにふざけたり時間を無駄にしたりすることを言うイギリス英語の口語。muck around とも言う。"
+        "explanation_ja": "やるべきことをせずにふざけたり時間を無駄にしたりすることを言うイギリス英語の口語。muck around とも言う。",
+        "example_ja_highlight": [
+          "ふざけてないで"
+        ]
       }
     ],
     "us_equivalent": "goof around / mess around",
@@ -34935,7 +35730,10 @@
         "meaning_en": "to repair and improve an old building or vehicle",
         "meaning_ja": "（古い家や車などを）改装する、手を入れて直す",
         "explanation_en": "A British phrase meaning to repair and decorate something old.",
-        "explanation_ja": "古い家や車を修理してきれいにすることを言うイギリス英語。"
+        "explanation_ja": "古い家や車を修理してきれいにすることを言うイギリス英語。",
+        "example_ja_highlight": [
+          "改装した"
+        ]
       }
     ],
     "us_equivalent": "fix something up",
@@ -35462,7 +36260,10 @@
         "meaning_en": "to criticise someone or complain to them angrily",
         "meaning_ja": "人を責める、文句を言う",
         "explanation_en": "A British informal phrase meaning to criticise someone angrily.",
-        "explanation_ja": "誰かに食ってかかったり非難したりすることを言うイギリス英語の口語。I'm not having a go at you.（責めてるわけじゃないよ）の形もよく使う。"
+        "explanation_ja": "誰かに食ってかかったり非難したりすることを言うイギリス英語の口語。I'm not having a go at you.（責めてるわけじゃないよ）の形もよく使う。",
+        "example_ja_highlight": [
+          "責めてる"
+        ]
       }
     ],
     "us_equivalent": "get on someone's case / lay into someone",
@@ -35503,7 +36304,10 @@
         "meaning_en": "to manage to say something when someone else is talking a lot",
         "meaning_ja": "口をはさむ",
         "explanation_en": "To manage to speak while someone else talks a lot. British English uses edgeways.",
-        "explanation_ja": "直訳は「横向きにしてでも一語差し込む」。相手がしゃべり続けて、こちらが口をはさむ隙がないときに使う。否定形が多い。イギリス英語では edgeways を使う。"
+        "explanation_ja": "直訳は「横向きにしてでも一語差し込む」。相手がしゃべり続けて、こちらが口をはさむ隙がないときに使う。否定形が多い。イギリス英語では edgeways を使う。",
+        "example_ja_highlight": [
+          "口をはさめなかった"
+        ]
       }
     ],
     "us_equivalent": "get a word in edgewise",
@@ -35544,7 +36348,10 @@
         "meaning_en": "to trick someone into making a mistake or showing they do not know something",
         "meaning_ja": "（質問などで）ボロを出させる、ひっかける",
         "explanation_en": "A British phrase meaning to trick someone into showing a mistake or lie.",
-        "explanation_ja": "難しい質問やひっかけで相手の知識不足や嘘を明らかにすることを言うイギリス英語。"
+        "explanation_ja": "難しい質問やひっかけで相手の知識不足や嘘を明らかにすることを言うイギリス英語。",
+        "example_ja_highlight": [
+          "ボロを出させよう"
+        ]
       }
     ],
     "us_equivalent": "trip someone up",
@@ -35746,7 +36553,10 @@
         "meaning_en": "to be connected to someone on the phone",
         "meaning_ja": "（電話が）〜につながっている",
         "explanation_en": "A British phrase for being connected to someone on the phone.",
-        "explanation_ja": "電話がつながった相手を言うイギリス英語。留守番電話の You're through to ...（〜です）の決まり文句でよく聞く。"
+        "explanation_ja": "電話がつながった相手を言うイギリス英語。留守番電話の You're through to ...（〜です）の決まり文句でよく聞く。",
+        "example_ja_highlight": [
+          "つながりました"
+        ]
       }
     ],
     "us_equivalent": "you've reached",
@@ -35786,7 +36596,10 @@
         "meaning_en": "to criticise someone in an unkind way",
         "meaning_ja": "悪口を言う、こき下ろす",
         "explanation_en": "A British informal phrase meaning to criticise someone unkindly. The noun slag is an insult, so avoid it.",
-        "explanation_ja": "誰かを陰で悪く言うことを言うイギリス英語のくだけた言い方。slag 単体は女性を侮辱する言葉になるので、名詞では使わないこと。"
+        "explanation_ja": "誰かを陰で悪く言うことを言うイギリス英語のくだけた言い方。slag 単体は女性を侮辱する言葉になるので、名詞では使わないこと。",
+        "example_ja_highlight": [
+          "悪口を言っている"
+        ]
       }
     ],
     "us_equivalent": "trash-talk someone / bad-mouth someone",
@@ -35949,7 +36762,10 @@
         "meaning_en": "a document given to an employee when they leave a job in the UK",
         "meaning_ja": "離職票（退職時に渡す税の書類）",
         "explanation_en": "A British tax form given to employees when they leave a job.",
-        "explanation_ja": "イギリスで退職時に会社から渡される、所得税の書類。get one's P45 で「クビになる」の冗談にもなる。"
+        "explanation_ja": "イギリスで退職時に会社から渡される、所得税の書類。get one's P45 で「クビになる」の冗談にもなる。",
+        "example_ja_highlight": [
+          "離職票"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -36070,7 +36886,10 @@
         "meaning_en": "to trick someone so that they get blamed or punished",
         "meaning_ja": "はめる、ぬれぎぬを着せる",
         "explanation_en": "A British informal phrase meaning to trick someone so they are blamed.",
-        "explanation_ja": "誰かをだまして悪者に仕立てることを言うイギリス英語の口語。名詞の stitch-up は「はめられたこと」。"
+        "explanation_ja": "誰かをだまして悪者に仕立てることを言うイギリス英語の口語。名詞の stitch-up は「はめられたこと」。",
+        "example_ja_highlight": [
+          "はめられた"
+        ]
       }
     ],
     "us_equivalent": "set someone up / frame someone",
@@ -36276,7 +37095,10 @@
         "meaning_en": "the ability to stay calm and hide your feelings in difficult situations",
         "meaning_ja": "動じない態度、気丈さ",
         "explanation_en": "The British habit of staying calm and not showing emotion in difficult times.",
-        "explanation_ja": "直訳は「こわばった上唇」。泣きそうでも唇を震わせないイメージ。つらいときも感情を顔に出さず、気丈にふるまうこと。イギリス人の国民性を表す言葉として有名。"
+        "explanation_ja": "直訳は「こわばった上唇」。泣きそうでも唇を震わせないイメージ。つらいときも感情を顔に出さず、気丈にふるまうこと。イギリス人の国民性を表す言葉として有名。",
+        "example_ja_highlight": [
+          "気丈にふるまって"
+        ]
       }
     ],
     "us_equivalent": "keep a straight face / tough it out",
@@ -36317,7 +37139,10 @@
         "meaning_en": "to be a joke intended to annoy or trick someone",
         "meaning_ja": "からかっている、冗談だ",
         "explanation_en": "A British informal phrase for a joke meant to trick or annoy someone.",
-        "explanation_ja": "Is this a wind-up?（これって、からかってるの？）の形で、相手が冗談を言っていないか確かめるイギリス英語の口語。"
+        "explanation_ja": "Is this a wind-up?（これって、からかってるの？）の形で、相手が冗談を言っていないか確かめるイギリス英語の口語。",
+        "example_ja_highlight": [
+          "からかってる"
+        ]
       }
     ],
     "us_equivalent": "be a joke / be kidding",
@@ -36439,7 +37264,10 @@
         "meaning_en": "to move around in a group without any purpose",
         "meaning_ja": "うろうろする、ぶらぶらする",
         "explanation_en": "To move around without purpose. British English often uses about.",
-        "explanation_ja": "人が目的もなくあちこち歩き回ることを言う。イギリス英語では about をよく使う。"
+        "explanation_ja": "人が目的もなくあちこち歩き回ることを言う。イギリス英語では about をよく使う。",
+        "example_ja_highlight": [
+          "うろうろしていた"
+        ]
       }
     ],
     "us_equivalent": "mill around",
@@ -36519,7 +37347,10 @@
         "meaning_en": "to say nothing, especially to keep a secret",
         "meaning_ja": "黙っている、口外しない",
         "explanation_en": "A British informal phrase meaning to stay silent and keep a secret.",
-        "explanation_ja": "秘密を守って何も言わないことを言うイギリス英語の口語。shtum はイディッシュ語から来た言葉。"
+        "explanation_ja": "秘密を守って何も言わないことを言うイギリス英語の口語。shtum はイディッシュ語から来た言葉。",
+        "example_ja_highlight": [
+          "黙っておいて"
+        ]
       }
     ],
     "us_equivalent": "keep mum / keep quiet",
@@ -36599,7 +37430,10 @@
         "meaning_en": "to accept something as true without needing to discuss it",
         "meaning_ja": "〜を前提とする、当然のこととする",
         "explanation_en": "A British phrase meaning to accept something as true without discussing it.",
-        "explanation_ja": "直訳は「もう読んだものとして扱う」。わざわざ話し合うまでもない前提として扱うことを言うイギリス英語。会議でよく使う。"
+        "explanation_ja": "直訳は「もう読んだものとして扱う」。わざわざ話し合うまでもない前提として扱うことを言うイギリス英語。会議でよく使う。",
+        "example_ja_highlight": [
+          "前提としていい"
+        ]
       }
     ],
     "us_equivalent": "take something for granted / take something as a given",
@@ -36801,7 +37635,10 @@
         "meaning_en": "to stand in a neat line and wait your turn",
         "meaning_ja": "並んで順番を待つ",
         "explanation_en": "To stand in a neat line. It is also used jokingly about someone being popular.",
-        "explanation_ja": "列にきちんと並ぶこと。行列を大事にするイギリスらしい言い方で、人気者を茶化す冗談（我先に、の反対）にもよく使う。"
+        "explanation_ja": "列にきちんと並ぶこと。行列を大事にするイギリスらしい言い方で、人気者を茶化す冗談（我先に、の反対）にもよく使う。",
+        "example_ja_highlight": [
+          "きちんと並んで"
+        ]
       }
     ],
     "us_equivalent": "line up / form a line",
@@ -36842,7 +37679,10 @@
         "meaning_en": "very drunk",
         "meaning_ja": "べろべろに酔った",
         "explanation_en": "A British slang word meaning very drunk. It is very informal.",
-        "explanation_ja": "ひどく酔ったことを言うイギリス英語のスラング。とてもくだけた言い方で、親しい仲間うちだけで使う。"
+        "explanation_ja": "ひどく酔ったことを言うイギリス英語のスラング。とてもくだけた言い方で、親しい仲間うちだけで使う。",
+        "example_ja_highlight": [
+          "べろべろになった"
+        ]
       }
     ],
     "us_equivalent": "hammered / trashed",
@@ -36883,7 +37723,10 @@
         "meaning_en": "money paid by the government to people who are unemployed",
         "meaning_ja": "失業手当",
         "explanation_en": "A British informal word for unemployment benefit.",
-        "explanation_ja": "国から支給される失業手当を言うイギリス英語の口語。on the dole で「失業手当で暮らしている」。"
+        "explanation_ja": "国から支給される失業手当を言うイギリス英語の口語。on the dole で「失業手当で暮らしている」。",
+        "example_ja_highlight": [
+          "失業手当で"
+        ]
       }
     ],
     "us_equivalent": "unemployment / welfare",
@@ -37045,7 +37888,10 @@
         "meaning_en": "to run away or run quickly",
         "meaning_ja": "走って逃げる、急いで行く",
         "explanation_en": "A British informal phrase meaning to run away or run fast.",
-        "explanation_ja": "全力で走って逃げたり、急いで向かったりすることを言うイギリス英語の口語。"
+        "explanation_ja": "全力で走って逃げたり、急いで向かったりすることを言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "走らなきゃ"
+        ]
       }
     ],
     "us_equivalent": "run for it / book it",
@@ -37127,7 +37973,10 @@
         "meaning_en": "angry or anxious",
         "meaning_ja": "かっかした、いきり立った",
         "explanation_en": "A British informal phrase meaning angry or anxious.",
-        "explanation_ja": "ささいなことで腹を立てたり気をもんだりしている様子を言うイギリス英語の口語。get het up の形が多い。"
+        "explanation_ja": "ささいなことで腹を立てたり気をもんだりしている様子を言うイギリス英語の口語。get het up の形が多い。",
+        "example_ja_highlight": [
+          "かっかしないで"
+        ]
       }
     ],
     "us_equivalent": "worked up",
@@ -37168,7 +38017,10 @@
         "meaning_en": "to join in an activity with enthusiasm",
         "meaning_ja": "場のノリに加わる",
         "explanation_en": "A British phrase meaning to join in an event with enthusiasm.",
-        "explanation_ja": "イベントや行事の雰囲気に合わせて楽しく参加することを言うイギリス英語。enter into the spirit of things とも言う。"
+        "explanation_ja": "イベントや行事の雰囲気に合わせて楽しく参加することを言うイギリス英語。enter into the spirit of things とも言う。",
+        "example_ja_highlight": [
+          "ノリに加わって"
+        ]
       }
     ],
     "us_equivalent": "get into the spirit",
@@ -37530,7 +38382,10 @@
         "meaning_en": "to be thinking or acting in a way that is likely to succeed",
         "meaning_ja": "方向性は合っている",
         "explanation_en": "A British phrase meaning your ideas or approach are basically correct.",
-        "explanation_ja": "考え方や進め方がだいたい正しいことを言うイギリス英語。"
+        "explanation_ja": "考え方や進め方がだいたい正しいことを言うイギリス英語。",
+        "example_ja_highlight": [
+          "方向性は合ってる"
+        ]
       }
     ],
     "us_equivalent": "be on the right track",
@@ -37894,7 +38749,10 @@
         "meaning_en": "to praise someone a lot, especially in front of others",
         "meaning_ja": "持ち上げる、褒めちぎる",
         "explanation_en": "A British informal phrase meaning to praise someone highly.",
-        "explanation_ja": "人前で誰かをおおげさに褒めることを言うイギリス英語の口語。"
+        "explanation_ja": "人前で誰かをおおげさに褒めることを言うイギリス英語の口語。",
+        "example_ja_highlight": [
+          "持ち上げて"
+        ]
       }
     ],
     "us_equivalent": "talk someone up / hype someone up",
@@ -38382,7 +39240,10 @@
         "meaning_en": "to be completely ignorant or incompetent",
         "meaning_ja": "何もわかっていない",
         "explanation_en": "A rude British idiom meaning someone knows nothing. It contains arse, so use it carefully.",
-        "explanation_ja": "基本的なことさえわかっていない人をけなすイギリス英語の口語。arse（尻）を含むくだけた失礼な言い方なので、使う相手と場面に注意する。"
+        "explanation_ja": "基本的なことさえわかっていない人をけなすイギリス英語の口語。arse（尻）を含むくだけた失礼な言い方なので、使う相手と場面に注意する。",
+        "example_ja_highlight": [
+          "何もわかっちゃいない"
+        ]
       }
     ],
     "us_equivalent": "not know one's ass from a hole in the ground",
@@ -38423,7 +39284,10 @@
         "meaning_en": "to leave a place",
         "meaning_ja": "そろそろ帰る、行く",
         "explanation_en": "A British informal phrase meaning to leave.",
-        "explanation_ja": "そろそろその場を出ることを言うイギリス英語の口語。I'd better make a move.（そろそろ行かなきゃ）の形が多い。"
+        "explanation_ja": "そろそろその場を出ることを言うイギリス英語の口語。I'd better make a move.（そろそろ行かなきゃ）の形が多い。",
+        "example_ja_highlight": [
+          "そろそろ行かなきゃ"
+        ]
       }
     ],
     "us_equivalent": "get going / head out",
@@ -38827,7 +39691,10 @@
         "meaning_en": "annoyed or tired of something because it has continued for too long",
         "meaning_ja": "〜にうんざりしている、飽き飽きしている",
         "explanation_en": "An informal expression describing frustration or exhaustion with something ongoing. \"Get fed up with\" expresses becoming annoyed, while \"be fed up with\" describes the resulting state. British English sometimes uses \"fed up of\" instead.",
-        "explanation_ja": "長く続いていることに対する苛立ちや疲れを表す口語表現です。be fed up with のほか、get fed up with で「うんざりしてくる」という変化を表せます。イギリス英語では fed up of という形も使われますが、標準的には with が好まれます。"
+        "explanation_ja": "長く続いていることに対する苛立ちや疲れを表す口語表現です。be fed up with のほか、get fed up with で「うんざりしてくる」という変化を表せます。イギリス英語では fed up of という形も使われますが、標準的には with が好まれます。",
+        "example_ja_highlight": [
+          "うんざりしていました"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -38868,7 +39735,10 @@
         "meaning_en": "to deal with a problem successfully",
         "meaning_ja": "(問題を)片付ける、解決する",
         "explanation_en": "More conversational than \"solve\", used for everyday problems and disputes. A pronoun object goes in the middle: \"sort it out\".",
-        "explanation_ja": "solve より口語的で、日常の厄介ごとやトラブルを片付ける場面で非常によく使います。目的語が代名詞のときは sort it out のように間に挟みます。"
+        "explanation_ja": "solve より口語的で、日常の厄介ごとやトラブルを片付ける場面で非常によく使います。目的語が代名詞のときは sort it out のように間に挟みます。",
+        "example_ja_highlight": [
+          "片付きました"
+        ]
       },
       {
         "sense_id": "bb0c5995-5482-43ae-82f8-1f24560ccc15",
@@ -38877,7 +39747,10 @@
         "meaning_en": "to organise or tidy things that are in a mess",
         "meaning_ja": "整理する",
         "explanation_en": "Used for putting things in order, such as papers or a cupboard.",
-        "explanation_ja": "散らかったものや書類を分類して整える意味です。"
+        "explanation_ja": "散らかったものや書類を分類して整える意味です。",
+        "example_ja_highlight": [
+          "整理しないと"
+        ]
       }
     ],
     "us_equivalent": "figure something out / work something out",
@@ -38918,7 +39791,10 @@
         "meaning_en": "to know something extremely well, in great detail",
         "meaning_ja": "〜を隅々まで知り尽くしている",
         "explanation_en": "An informal idiom used to describe having extremely thorough knowledge of something. The image comes from knowing both the \"inside\" and \"outside\" of a subject.",
-        "explanation_ja": "ある物事や場所について、細部に至るまで完全に精通していることを表す口語的な慣用句です。「表も裏も知っている」というニュアンスの直訳的なイメージから来ています。"
+        "explanation_ja": "ある物事や場所について、細部に至るまで完全に精通していることを表す口語的な慣用句です。「表も裏も知っている」というニュアンスの直訳的なイメージから来ています。",
+        "example_ja_highlight": [
+          "隅々まで知り尽くしています"
+        ]
       }
     ],
     "us_equivalent": "know something inside and out",
@@ -38998,7 +39874,10 @@
         "meaning_en": "to speak as if you can do something well",
         "meaning_ja": "口だけは立派だ、それらしいことを言う",
         "explanation_en": "To talk as if you are capable. It is often paired with walk the walk to criticise people who only talk.",
-        "explanation_ja": "いかにもできそうなことを言うこと。walk the walk（実際に行動で示す）と対にして、口先だけの人を批判するのによく使う。"
+        "explanation_ja": "いかにもできそうなことを言うこと。walk the walk（実際に行動で示す）と対にして、口先だけの人を批判するのによく使う。",
+        "example_ja_highlight": [
+          "口では立派なことを言う"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39201,7 +40080,10 @@
         "meaning_en": "not directly to the person concerned",
         "meaning_ja": "本人の前では（言わない）",
         "explanation_en": "Not said directly to the person, often used about criticism behind someone's back.",
-        "explanation_ja": "陰では言うけれど、本人に面と向かっては言わない、という意味。陰口を指摘するときによく使う。"
+        "explanation_ja": "陰では言うけれど、本人に面と向かっては言わない、という意味。陰口を指摘するときによく使う。",
+        "example_ja_highlight": [
+          "本人の前では決して言わない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39281,7 +40163,10 @@
         "meaning_en": "to work together to achieve something",
         "meaning_ja": "力を合わせる",
         "explanation_en": "To cooperate, especially in a difficult situation.",
-        "explanation_ja": "困難なときに皆で協力して乗り切ることを言う。We need to pull together.（一致団結しよう）の形が多い。"
+        "explanation_ja": "困難なときに皆で協力して乗り切ることを言う。We need to pull together.（一致団結しよう）の形が多い。",
+        "example_ja_highlight": [
+          "力を合わせれば"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39521,7 +40406,10 @@
         "meaning_en": "to give someone a short amount of your time",
         "meaning_ja": "〜のために少し時間を割く",
         "explanation_en": "A polite way to ask for a little of someone's time.",
-        "explanation_ja": "忙しい相手に少しだけ時間をもらうときの丁寧な言い方。Could you spare me a moment?（少しお時間いただけますか）の形が多い。"
+        "explanation_ja": "忙しい相手に少しだけ時間をもらうときの丁寧な言い方。Could you spare me a moment?（少しお時間いただけますか）の形が多い。",
+        "example_ja_highlight": [
+          "少しお時間いただけますか"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39602,7 +40490,10 @@
         "meaning_en": "money is limited and should not be wasted",
         "meaning_ja": "お金は湧いて出てくるわけじゃない",
         "explanation_en": "A saying meaning that money is limited and should not be wasted.",
-        "explanation_ja": "お金は簡単に手に入るものではないから無駄遣いするな、という意味のことわざ。予算を断るときにも使う。"
+        "explanation_ja": "お金は簡単に手に入るものではないから無駄遣いするな、という意味のことわざ。予算を断るときにも使う。",
+        "example_ja_highlight": [
+          "お金は湧いて出てこない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39844,7 +40735,10 @@
         "meaning_en": "the rule that the newest employees lose their jobs first",
         "meaning_ja": "後から入った人から解雇",
         "explanation_en": "The rule that the most recently hired employees are let go first.",
-        "explanation_ja": "人員削減のとき、勤続年数の短い人から解雇するという原則。LIFO と略す。"
+        "explanation_ja": "人員削減のとき、勤続年数の短い人から解雇するという原則。LIFO と略す。",
+        "example_ja_highlight": [
+          "後から入った人から切る"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39884,7 +40778,10 @@
         "meaning_en": "to be honest with someone",
         "meaning_ja": "〜に正直に話す",
         "explanation_en": "To be honest and direct with someone.",
-        "explanation_ja": "隠しごとをせず率直に話すことを言う。I'll be straight with you.（正直に言うね）の形が多い。"
+        "explanation_ja": "隠しごとをせず率直に話すことを言う。I'll be straight with you.（正直に言うね）の形が多い。",
+        "example_ja_highlight": [
+          "正直に言う"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -39964,7 +40861,10 @@
         "meaning_en": "the important thing is not",
         "meaning_ja": "〜の問題じゃない",
         "explanation_en": "Used to say that something is not the real issue.",
-        "explanation_ja": "議論の焦点を正すときの言い方。後ろに名詞や動名詞を続け、It's a question of 〜（〜の問題だ）と対にすることが多い。"
+        "explanation_ja": "議論の焦点を正すときの言い方。後ろに名詞や動名詞を続け、It's a question of 〜（〜の問題だ）と対にすることが多い。",
+        "example_ja_highlight": [
+          "問題じゃない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40206,7 +41106,10 @@
         "meaning_en": "to dismiss someone from their job",
         "meaning_ja": "解雇する",
         "explanation_en": "A softer, indirect way to say dismiss someone.",
-        "explanation_ja": "fire より遠回しでやわらかい言い方。会社側が解雇を伝えるときによく使う。"
+        "explanation_ja": "fire より遠回しでやわらかい言い方。会社側が解雇を伝えるときによく使う。",
+        "example_ja_highlight": [
+          "解雇"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40286,7 +41189,10 @@
         "meaning_en": "to become familiar with a new place or job",
         "meaning_ja": "新しい環境に慣れる",
         "explanation_en": "To become comfortable in a new place or job.",
-        "explanation_ja": "新しい職場や家に慣れて落ち着くことを言う。新人に How are you settling in?（もう慣れた？）と聞くのは定番。"
+        "explanation_ja": "新しい職場や家に慣れて落ち着くことを言う。新人に How are you settling in?（もう慣れた？）と聞くのは定番。",
+        "example_ja_highlight": [
+          "慣れた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40367,7 +41273,10 @@
         "meaning_en": "to complete a task successfully",
         "meaning_ja": "仕事をやり遂げる",
         "explanation_en": "To complete a task successfully, whatever it takes.",
-        "explanation_ja": "とにかく結果を出して仕事を終わらせることを言う。方法はどうあれ、というニュアンスがある。"
+        "explanation_ja": "とにかく結果を出して仕事を終わらせることを言う。方法はどうあれ、というニュアンスがある。",
+        "example_ja_highlight": [
+          "仕事はやり遂げた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40407,7 +41316,10 @@
         "meaning_en": "to connect someone on the telephone",
         "meaning_ja": "（電話を）つなぐ",
         "explanation_en": "To connect someone to another person by phone.",
-        "explanation_ja": "電話を担当者に取り次ぐことを言う。電話応対の基本表現。"
+        "explanation_ja": "電話を担当者に取り次ぐことを言う。電話応対の基本表現。",
+        "example_ja_highlight": [
+          "おつなぎします"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40447,7 +41359,10 @@
         "meaning_en": "to teach someone how to do a job",
         "meaning_ja": "〜に仕事のやり方を教える",
         "explanation_en": "To teach someone the basics of a job.",
-        "explanation_ja": "新人に仕事の基本を教えることを言う。教わる側は learn the ropes（仕事を覚える）。"
+        "explanation_ja": "新人に仕事の基本を教えることを言う。教わる側は learn the ropes（仕事を覚える）。",
+        "example_ja_highlight": [
+          "仕事のやり方を教えて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40567,7 +41482,10 @@
         "meaning_en": "to ask several people for information",
         "meaning_ja": "あちこち聞いて回る",
         "explanation_en": "To ask several people for information or help.",
-        "explanation_ja": "情報を求めて何人かに聞いてみることを言う。I'll ask around.（周りに聞いてみるね）の形が多い。"
+        "explanation_ja": "情報を求めて何人かに聞いてみることを言う。I'll ask around.（周りに聞いてみるね）の形が多い。",
+        "example_ja_highlight": [
+          "聞いてみる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40808,7 +41726,10 @@
         "meaning_en": "to create a complicated situation by doing something",
         "meaning_ja": "面倒な問題を持ち出す",
         "explanation_en": "To start something that leads to many new problems.",
-        "explanation_ja": "触れると次々に問題が出てくることを持ち出してしまうことを言う。"
+        "explanation_ja": "触れると次々に問題が出てくることを持ち出してしまうことを言う。",
+        "example_ja_highlight": [
+          "面倒なことになる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -40848,7 +41769,10 @@
         "meaning_en": "to put someone in a situation where they have no choices",
         "meaning_ja": "〜を追い詰める",
         "explanation_en": "To put someone in a position where they have few options.",
-        "explanation_ja": "相手に逃げ道を与えず、追い詰めることを言う。"
+        "explanation_ja": "相手に逃げ道を与えず、追い詰めることを言う。",
+        "example_ja_highlight": [
+          "追い詰めないで"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41050,7 +41974,10 @@
         "meaning_en": "to do someone's work while they are away, or to protect them by lying",
         "meaning_ja": "〜の代わりをする、〜をかばう",
         "explanation_en": "To do someone's work while they are absent, or to protect them with an excuse.",
-        "explanation_ja": "休んでいる人の仕事を代わりにすることを言う。ミスをかばって言い訳してあげる意味でも使う。"
+        "explanation_ja": "休んでいる人の仕事を代わりにすることを言う。ミスをかばって言い訳してあげる意味でも使う。",
+        "example_ja_highlight": [
+          "代わりをお願いできる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41332,7 +42259,10 @@
         "meaning_en": "to be in a difficult situation",
         "meaning_ja": "困難に直面している",
         "explanation_en": "To be facing serious difficulties.",
-        "explanation_ja": "時間や人手が足りず苦しい状況にあることを言う。"
+        "explanation_ja": "時間や人手が足りず苦しい状況にあることを言う。",
+        "example_ja_highlight": [
+          "追い詰められている"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41412,7 +42342,10 @@
         "meaning_en": "too obvious, silly, or sentimental",
         "meaning_ja": "ダサい、陳腐な",
         "explanation_en": "Too obvious, silly, or sentimental to be taken seriously.",
-        "explanation_ja": "わざとらしかったり、ありきたりで恥ずかしかったりするものを言う口語。"
+        "explanation_ja": "わざとらしかったり、ありきたりで恥ずかしかったりするものを言う口語。",
+        "example_ja_highlight": [
+          "ダサかった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41453,7 +42386,10 @@
         "meaning_en": "to start with something",
         "meaning_ja": "〜から始める",
         "explanation_en": "To start an event or meeting with something.",
-        "explanation_ja": "会議やイベントを何から始めるかを言う口語。Let's kick off with〜（〜から始めましょう）の形が多い。"
+        "explanation_ja": "会議やイベントを何から始めるかを言う口語。Let's kick off with〜（〜から始めましょう）の形が多い。",
+        "example_ja_highlight": [
+          "始めましょう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41533,7 +42469,10 @@
         "meaning_en": "to make someone feel worried or confused",
         "meaning_ja": "動揺させる",
         "explanation_en": "To make someone worried or confused, usually used in the negative.",
-        "explanation_ja": "主に否定文で使い、nothing fazes her（何があっても動じない）のように落ち着いた人を褒める。"
+        "explanation_ja": "主に否定文で使い、nothing fazes her（何があっても動じない）のように落ち着いた人を褒める。",
+        "example_ja_highlight": [
+          "何事にも動じない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41574,7 +42513,10 @@
         "meaning_en": "to express your opinion",
         "meaning_ja": "言いたいことを言う",
         "explanation_en": "To get the chance to express your opinion.",
-        "explanation_ja": "自分の意見を言う機会を得ることを言う。Everyone will get to have their say.（全員が意見を言える）の形が多い。"
+        "explanation_ja": "自分の意見を言う機会を得ることを言う。Everyone will get to have their say.（全員が意見を言える）の形が多い。",
+        "example_ja_highlight": [
+          "意見を言う"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41654,7 +42596,10 @@
         "meaning_en": "to continue working at home after work hours",
         "meaning_ja": "仕事を家に持ち帰る",
         "explanation_en": "To continue working at home, or to bring work worries home.",
-        "explanation_ja": "仕事を家に持ち帰ってすることを言う。仕事の悩みを家まで引きずる意味でも使う。"
+        "explanation_ja": "仕事を家に持ち帰ってすることを言う。仕事の悩みを家まで引きずる意味でも使う。",
+        "example_ja_highlight": [
+          "仕事を家に持ち帰らない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -41936,7 +42881,10 @@
         "meaning_en": "used before saying something that might offend",
         "meaning_ja": "悪く思わないでほしいけど",
         "explanation_en": "Used before a comment that might sound rude.",
-        "explanation_ja": "失礼に聞こえそうなことを言う前の前置き。ただし、この後に失礼なことが続くのが普通。"
+        "explanation_ja": "失礼に聞こえそうなことを言う前の前置き。ただし、この後に失礼なことが続くのが普通。",
+        "example_ja_highlight": [
+          "悪く思わないでほしいけど"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42261,7 +43209,10 @@
         "meaning_en": "to try very hard to help or please someone",
         "meaning_ja": "精一杯尽くす",
         "explanation_en": "To make a great effort to help or please someone.",
-        "explanation_ja": "相手のために無理をしてでも尽くすことを言う。"
+        "explanation_ja": "相手のために無理をしてでも尽くすことを言う。",
+        "example_ja_highlight": [
+          "精一杯尽くした"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42422,7 +43373,10 @@
         "meaning_en": "I am not doing this because I dislike you",
         "meaning_ja": "個人的な恨みじゃない",
         "explanation_en": "Used to say a decision is not because you dislike someone.",
-        "explanation_ja": "断ったり悪い知らせを伝えたりするときに、相手を嫌っているわけではないと添える言い方。"
+        "explanation_ja": "断ったり悪い知らせを伝えたりするときに、相手を嫌っているわけではないと添える言い方。",
+        "example_ja_highlight": [
+          "個人的な理由じゃない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42462,7 +43416,10 @@
         "meaning_en": "to continue to employ someone",
         "meaning_ja": "〜を雇い続ける",
         "explanation_en": "To continue to employ someone.",
-        "explanation_ja": "契約期間後なども、引き続き雇うことを言う。"
+        "explanation_ja": "契約期間後なども、引き続き雇うことを言う。",
+        "example_ja_highlight": [
+          "雇われ続けた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42583,7 +43540,10 @@
         "meaning_en": "to suggest someone said something they did not say",
         "meaning_ja": "言ってもいないことを言ったことにする",
         "explanation_en": "To claim someone said something they did not say.",
-        "explanation_ja": "相手の発言を勝手に解釈して、言っていないことを言ったように扱うことを言う。"
+        "explanation_ja": "相手の発言を勝手に解釈して、言っていないことを言ったように扱うことを言う。",
+        "example_ja_highlight": [
+          "言ってもいないことを言ったことにしないで"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42624,7 +43584,10 @@
         "meaning_en": "there is no point wasting time on something",
         "meaning_ja": "人生は短い（だから〜しない）",
         "explanation_en": "Used to say something is not worth worrying about or doing.",
-        "explanation_ja": "つまらないことに時間を使うのはもったいない、という意味。後ろに to 不定詞を続けることが多い。"
+        "explanation_ja": "つまらないことに時間を使うのはもったいない、という意味。後ろに to 不定詞を続けることが多い。",
+        "example_ja_highlight": [
+          "人生の無駄"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42665,7 +43628,10 @@
         "meaning_en": "to make no progress",
         "meaning_ja": "足踏みする、現状維持でいる",
         "explanation_en": "To stay in the same position without making progress.",
-        "explanation_ja": "水中で立ち泳ぎするように、前に進まず同じ場所にとどまっていることを言う。"
+        "explanation_ja": "水中で立ち泳ぎするように、前に進まず同じ場所にとどまっていることを言う。",
+        "example_ja_highlight": [
+          "足踏みしている"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42705,7 +43671,10 @@
         "meaning_en": "a change of job intended to help your career",
         "meaning_ja": "キャリアのための転職・異動",
         "explanation_en": "A job change made to help your career.",
-        "explanation_ja": "将来のキャリアを考えての転職や異動を言う。a good career move（キャリアにとっていい選択）の形が多い。"
+        "explanation_ja": "将来のキャリアを考えての転職や異動を言う。a good career move（キャリアにとっていい選択）の形が多い。",
+        "example_ja_highlight": [
+          "キャリアにとっていい選択"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42745,7 +43714,10 @@
         "meaning_en": "to be quieter",
         "meaning_ja": "静かにする",
         "explanation_en": "To make less noise.",
-        "explanation_ja": "うるさい人に「静かにして」と頼む口語。"
+        "explanation_ja": "うるさい人に「静かにして」と頼む口語。",
+        "example_ja_highlight": [
+          "静かにして"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42786,7 +43758,10 @@
         "meaning_en": "I do not understand what you are saying",
         "meaning_ja": "話についていけない",
         "explanation_en": "Used to say you no longer understand what someone is explaining.",
-        "explanation_ja": "相手の説明がわからなくなったことを伝える口語。"
+        "explanation_ja": "相手の説明がわからなくなったことを伝える口語。",
+        "example_ja_highlight": [
+          "話についていけなくなった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42826,7 +43801,10 @@
         "meaning_en": "to betray someone",
         "meaning_ja": "〜を裏切る",
         "explanation_en": "To betray someone who trusts you.",
-        "explanation_ja": "自分の利益のために、信頼してくれている人を裏切ることを言う。"
+        "explanation_ja": "自分の利益のために、信頼してくれている人を裏切ることを言う。",
+        "example_ja_highlight": [
+          "裏切られた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42867,7 +43845,10 @@
         "meaning_en": "to be independent",
         "meaning_ja": "自立する",
         "explanation_en": "To be independent without help from others.",
-        "explanation_ja": "人に頼らず自分の力でやっていくことを言う。"
+        "explanation_ja": "人に頼らず自分の力でやっていくことを言う。",
+        "example_ja_highlight": [
+          "自分たちの力でやっていく"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -42948,7 +43929,10 @@
         "meaning_en": "to do enough work to deserve what you are paid",
         "meaning_ja": "給料分の働きをする",
         "explanation_en": "To work enough to deserve your pay.",
-        "explanation_ja": "もらっている給料や待遇に見合う働きをすることを言う。"
+        "explanation_ja": "もらっている給料や待遇に見合う働きをすることを言う。",
+        "example_ja_highlight": [
+          "給料分の働きをしている"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43029,7 +44013,10 @@
         "meaning_en": "to insist that someone agrees",
         "meaning_ja": "断らせない",
         "explanation_en": "To insist that someone agrees to something.",
-        "explanation_ja": "相手が断っても聞き入れず、強引に承諾させようとすることを言う。"
+        "explanation_ja": "相手が断っても聞き入れず、強引に承諾させようとすることを言う。",
+        "example_ja_highlight": [
+          "断らせてくれなかった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43110,7 +44097,10 @@
         "meaning_en": "to continue to communicate with someone",
         "meaning_ja": "連絡を取り合う",
         "explanation_en": "To continue communicating with someone.",
-        "explanation_ja": "離れても連絡を絶やさないことを言う。別れ際や退職のあいさつで定番。"
+        "explanation_ja": "離れても連絡を絶やさないことを言う。別れ際や退職のあいさつで定番。",
+        "example_ja_highlight": [
+          "連絡を取り合おう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43191,7 +44181,10 @@
         "meaning_en": "to adapt to difficult situations",
         "meaning_ja": "うまくかわす、柔軟に対応する",
         "explanation_en": "To deal with difficulties by adapting to them.",
-        "explanation_ja": "困難や予想外のことに逆らわず、柔軟に対応することを言う。ボクシングから来た表現。"
+        "explanation_ja": "困難や予想外のことに逆らわず、柔軟に対応することを言う。ボクシングから来た表現。",
+        "example_ja_highlight": [
+          "うまく受け流す"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43391,7 +44384,10 @@
         "meaning_en": "to be offended by something not meant to offend",
         "meaning_ja": "〜を悪く取る",
         "explanation_en": "To be offended by something that was not meant to offend.",
-        "explanation_ja": "悪気のない言葉を誤解して気を悪くすることを言う。Don't take this the wrong way, but〜（悪く取らないでほしいけど）の形が多い。"
+        "explanation_ja": "悪気のない言葉を誤解して気を悪くすることを言う。Don't take this the wrong way, but〜（悪く取らないでほしいけど）の形が多い。",
+        "example_ja_highlight": [
+          "悪く取らないで"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43431,7 +44427,10 @@
         "meaning_en": "all different types of people",
         "meaning_ja": "あらゆる職業・立場",
         "explanation_en": "People of all different jobs and backgrounds.",
-        "explanation_ja": "職業や身分、背景がさまざまな人たちを言う。from all walks of life の形で使う。"
+        "explanation_ja": "職業や身分、背景がさまざまな人たちを言う。from all walks of life の形で使う。",
+        "example_ja_highlight": [
+          "あらゆる職業や立場"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43471,7 +44470,10 @@
         "meaning_en": "to start a relationship badly",
         "meaning_ja": "出だしでつまずく",
         "explanation_en": "To start a relationship or activity badly.",
-        "explanation_ja": "人間関係の最初でうまくいかないことを言う。"
+        "explanation_ja": "人間関係の最初でうまくいかないことを言う。",
+        "example_ja_highlight": [
+          "出だしはつまずいた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43592,7 +44594,10 @@
         "meaning_en": "to change your behaviour for the better",
         "meaning_ja": "心を入れ替える",
         "explanation_en": "To change your behaviour and start again in a better way.",
-        "explanation_ja": "態度や習慣を改めて、新しく出直すことを言う。"
+        "explanation_ja": "態度や習慣を改めて、新しく出直すことを言う。",
+        "example_ja_highlight": [
+          "心を入れ替えて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43633,7 +44638,10 @@
         "meaning_en": "in a position where you must make decisions or answer difficult questions",
         "meaning_ja": "責任ある立場で、矢面に立って",
         "explanation_en": "In a position where you face difficult questions or decisions.",
-        "explanation_ja": "批判や質問を一身に受ける立場にいることを言う。"
+        "explanation_ja": "批判や質問を一身に受ける立場にいることを言う。",
+        "example_ja_highlight": [
+          "矢面に立っている"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43713,7 +44721,10 @@
         "meaning_en": "to have the opposite result to the one intended",
         "meaning_ja": "裏目に出る",
         "explanation_en": "To have the opposite effect to what was intended.",
-        "explanation_ja": "計画や行動が、意図とは逆の悪い結果を招くことを言う。"
+        "explanation_ja": "計画や行動が、意図とは逆の悪い結果を招くことを言う。",
+        "example_ja_highlight": [
+          "裏目に出た"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43753,7 +44764,10 @@
         "meaning_en": "to control people in a very strict way",
         "meaning_ja": "強権的に支配する",
         "explanation_en": "To control people in a strict and harsh way.",
-        "explanation_ja": "厳しく容赦なく人を管理することを言う。"
+        "explanation_ja": "厳しく容赦なく人を管理することを言う。",
+        "example_ja_highlight": [
+          "強権的に"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43834,7 +44848,10 @@
         "meaning_en": "to stop working for the day",
         "meaning_ja": "今日はここまでにする",
         "explanation_en": "To stop working for the rest of the day.",
-        "explanation_ja": "その日の作業を終わりにすることを言う。Let's call it a day.（今日はここまでにしよう）の形が多い。"
+        "explanation_ja": "その日の作業を終わりにすることを言う。Let's call it a day.（今日はここまでにしよう）の形が多い。",
+        "example_ja_highlight": [
+          "今日はここまでにしよう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43915,7 +44932,10 @@
         "meaning_en": "to argue with someone to settle a disagreement",
         "meaning_ja": "〜ととことん話をつける",
         "explanation_en": "To discuss a problem angrily with someone to settle it.",
-        "explanation_ja": "不満やもめごとを、相手と正面から話し合って決着をつけることを言う。"
+        "explanation_ja": "不満やもめごとを、相手と正面から話し合って決着をつけることを言う。",
+        "example_ja_highlight": [
+          "とことん話をつける"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -43956,7 +44976,10 @@
         "meaning_en": "be careful because someone may try to harm you",
         "meaning_ja": "気をつけろ、背後に用心しろ",
         "explanation_en": "A warning to be careful because someone may try to harm you.",
-        "explanation_ja": "誰かに陥れられないよう用心しろ、と警告する口語。"
+        "explanation_ja": "誰かに陥れられないよう用心しろ、と警告する口語。",
+        "example_ja_highlight": [
+          "気をつけて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44237,7 +45260,10 @@
         "meaning_en": "to make someone stay alert",
         "meaning_ja": "〜に気を抜かせない",
         "explanation_en": "To make someone stay alert and ready.",
-        "explanation_ja": "相手を常に油断させず、緊張感を保たせることを言う。"
+        "explanation_ja": "相手を常に油断させず、緊張感を保たせることを言う。",
+        "example_ja_highlight": [
+          "気を抜かせない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44479,7 +45505,10 @@
         "meaning_en": "to be blamed for something, often unfairly",
         "meaning_ja": "罪をかぶる",
         "explanation_en": "To be blamed or punished, often for something you did not do.",
-        "explanation_ja": "自分のせいでないことでも責任を負わされることを言う口語。"
+        "explanation_ja": "自分のせいでないことでも責任を負わされることを言う口語。",
+        "example_ja_highlight": [
+          "罪をかぶらなきゃ"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44561,7 +45590,10 @@
         "meaning_en": "not easily upset by criticism",
         "meaning_ja": "打たれ強い、面の皮が厚い",
         "explanation_en": "Not easily upset by criticism.",
-        "explanation_ja": "批判されても気にしない性格を言う。反対は thin-skinned（傷つきやすい）。"
+        "explanation_ja": "批判されても気にしない性格を言う。反対は thin-skinned（傷つきやすい）。",
+        "example_ja_highlight": [
+          "打たれ強くないと"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44601,7 +45633,10 @@
         "meaning_en": "criticism that has no effect on someone",
         "meaning_ja": "何を言われても平気",
         "explanation_en": "Used to say that criticism has no effect on someone.",
-        "explanation_ja": "批判や悪口がまったくこたえないことを言う。"
+        "explanation_ja": "批判や悪口がまったくこたえないことを言う。",
+        "example_ja_highlight": [
+          "何の効き目もない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44641,7 +45676,10 @@
         "meaning_en": "to be in control of something",
         "meaning_ja": "〜をきちんと把握している",
         "explanation_en": "To be in control of a task or situation.",
-        "explanation_ja": "仕事や状況をよく把握し、管理できている状態を言う。"
+        "explanation_ja": "仕事や状況をよく把握し、管理できている状態を言う。",
+        "example_ja_highlight": [
+          "把握してる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44681,7 +45719,10 @@
         "meaning_en": "to lead an organisation",
         "meaning_ja": "組織のかじ取りをする",
         "explanation_en": "To lead an organisation and decide its direction.",
-        "explanation_ja": "会社やチームを率いて進む方向を決めることを言う。"
+        "explanation_ja": "会社やチームを率いて進む方向を決めることを言う。",
+        "example_ja_highlight": [
+          "かじ取りを任せられる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44762,7 +45803,10 @@
         "meaning_en": "to accept that you have different opinions",
         "meaning_ja": "意見の違いを認め合う",
         "explanation_en": "To accept that you have different opinions and stop arguing.",
-        "explanation_ja": "議論が平行線のとき、互いの違いを認めて終わりにすることを言う。"
+        "explanation_ja": "議論が平行線のとき、互いの違いを認めて終わりにすることを言う。",
+        "example_ja_highlight": [
+          "意見の違いは認め合って"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44844,7 +45888,10 @@
         "meaning_en": "to get the benefits of your efforts",
         "meaning_ja": "成果を得る",
         "explanation_en": "To get the benefits of your hard work.",
-        "explanation_ja": "努力や投資の結果として良いものを得ることを言う。"
+        "explanation_ja": "努力や投資の結果として良いものを得ることを言う。",
+        "example_ja_highlight": [
+          "成果を得ている"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -44924,7 +45971,10 @@
         "meaning_en": "to tell someone something unexpectedly",
         "meaning_ja": "〜を不意に持ち出す",
         "explanation_en": "To tell or ask someone something without warning.",
-        "explanation_ja": "相手に心の準備をさせず、急に知らせたり頼んだりすることを言う。"
+        "explanation_ja": "相手に心の準備をさせず、急に知らせたり頼んだりすることを言う。",
+        "example_ja_highlight": [
+          "急で悪いんだけど"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45164,7 +46214,10 @@
         "meaning_en": "a relief from worry",
         "meaning_ja": "肩の荷が下りること",
         "explanation_en": "A feeling of relief when a worry is removed.",
-        "explanation_ja": "心配ごとがなくなってほっとすることを言う。That's a load off my mind.（ほっとした）の形が多い。"
+        "explanation_ja": "心配ごとがなくなってほっとすることを言う。That's a load off my mind.（ほっとした）の形が多い。",
+        "example_ja_highlight": [
+          "肩の荷が下りた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45246,7 +46299,10 @@
         "meaning_en": "to continue doing or following something",
         "meaning_ja": "〜から外れない、〜を守る",
         "explanation_en": "To continue following a plan, rule, or topic.",
-        "explanation_ja": "計画や話題、規則などから外れずに守ることを言う。stick to the point（要点から外れない）など。"
+        "explanation_ja": "計画や話題、規則などから外れずに守ることを言う。stick to the point（要点から外れない）など。",
+        "example_ja_highlight": [
+          "外れない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45448,7 +46504,10 @@
         "meaning_en": "news spreads quickly",
         "meaning_ja": "うわさは広まる",
         "explanation_en": "News or gossip spreads from person to person.",
-        "explanation_ja": "情報やうわさが人から人へ伝わっていくことを言う。"
+        "explanation_ja": "情報やうわさが人から人へ伝わっていくことを言う。",
+        "example_ja_highlight": [
+          "うわさがすぐ広まる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45529,7 +46588,10 @@
         "meaning_en": "to start dealing with the main subject",
         "meaning_ja": "本題に入る",
         "explanation_en": "To start dealing with the important matter.",
-        "explanation_ja": "雑談をやめて、話し合うべき本題に取りかかることを言う。"
+        "explanation_ja": "雑談をやめて、話し合うべき本題に取りかかることを言う。",
+        "example_ja_highlight": [
+          "本題に入ろう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45649,7 +46711,11 @@
         "meaning_en": "a person blamed for others' mistakes",
         "meaning_ja": "身代わり、スケープゴート",
         "explanation_en": "A person who is unfairly blamed for others' mistakes.",
-        "explanation_ja": "ほかの人の失敗の責任を押しつけられる人を言う。"
+        "explanation_ja": "ほかの人の失敗の責任を押しつけられる人を言う。",
+        "example_ja_highlight": [
+          "責任を",
+          "押しつけた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45689,7 +46755,10 @@
         "meaning_en": "an action done to continue or check something",
         "meaning_ja": "追跡、フォローアップ",
         "explanation_en": "An action that continues or checks on something done before.",
-        "explanation_ja": "前の連絡や会議に続けて行う確認や連絡を言う。a follow-up email（確認のメール）の形が多い。"
+        "explanation_ja": "前の連絡や会議に続けて行う確認や連絡を言う。a follow-up email（確認のメール）の形が多い。",
+        "example_ja_highlight": [
+          "確認のメール"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45729,7 +46798,10 @@
         "meaning_en": "phoning people you do not know to sell something",
         "meaning_ja": "飛び込み営業の電話",
         "explanation_en": "Phoning people you do not know in order to sell something.",
-        "explanation_ja": "面識のない相手にいきなり電話して営業することを言う。"
+        "explanation_ja": "面識のない相手にいきなり電話して営業することを言う。",
+        "example_ja_highlight": [
+          "飛び込みの電話営業"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45769,7 +46841,10 @@
         "meaning_en": "to criticise someone repeatedly",
         "meaning_ja": "〜にうるさく言う",
         "explanation_en": "To criticise someone again and again.",
-        "explanation_ja": "何度も注意したり文句を言ったりすることを言う口語。"
+        "explanation_ja": "何度も注意したり文句を言ったりすることを言う口語。",
+        "example_ja_highlight": [
+          "うるさく言ってくる"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45810,7 +46885,10 @@
         "meaning_en": "to stay longer than people want you to",
         "meaning_ja": "長居しすぎる",
         "explanation_en": "To stay longer than you are wanted.",
-        "explanation_ja": "歓迎されている以上に長くいてしまうことを言う。"
+        "explanation_ja": "歓迎されている以上に長くいてしまうことを言う。",
+        "example_ja_highlight": [
+          "長居しすぎたくない"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -45892,7 +46970,10 @@
         "meaning_en": "to allow something that is not normally permitted",
         "meaning_ja": "ルールを曲げる",
         "explanation_en": "To allow something not normally allowed by the rules.",
-        "explanation_ja": "特別に規則を少しゆるめて例外を認めることを言う。"
+        "explanation_ja": "特別に規則を少しゆるめて例外を認めることを言う。",
+        "example_ja_highlight": [
+          "ルールを曲げて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46053,7 +47134,10 @@
         "meaning_en": "to consider something when making a decision",
         "meaning_ja": "〜を考慮に入れる",
         "explanation_en": "To consider something when making a decision.",
-        "explanation_ja": "判断するときに、ある事情を考えに入れることを言う。"
+        "explanation_ja": "判断するときに、ある事情を考えに入れることを言う。",
+        "example_ja_highlight": [
+          "考慮に入れます"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46374,7 +47458,11 @@
         "meaning_en": "to suggest an idea to see how people react",
         "meaning_ja": "試しに提案して反応を見る",
         "explanation_en": "To suggest an idea to see how people react to it.",
-        "explanation_ja": "アイデアをとりあえず出してみて、周りの反応を確かめることを言う。"
+        "explanation_ja": "アイデアをとりあえず出してみて、周りの反応を確かめることを言う。",
+        "example_ja_highlight": [
+          "試しに提案して",
+          "反応を見て"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46414,7 +47502,10 @@
         "meaning_en": "to suggest many ideas in a group",
         "meaning_ja": "アイデアを出し合う",
         "explanation_en": "To suggest many ideas quickly as a group.",
-        "explanation_ja": "グループで自由にアイデアを出し合うことを言う。名詞でも使う。"
+        "explanation_ja": "グループで自由にアイデアを出し合うことを言う。名詞でも使う。",
+        "example_ja_highlight": [
+          "アイデアを出し合おう"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46534,7 +47625,10 @@
         "meaning_en": "something or someone from the past",
         "meaning_ja": "懐かしい人・もの",
         "explanation_en": "Something or someone that reminds you of the past.",
-        "explanation_ja": "久しぶりに思い出させる人や物を言う口語。"
+        "explanation_ja": "久しぶりに思い出させる人や物を言う口語。",
+        "example_ja_highlight": [
+          "懐かしかった"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46736,7 +47830,10 @@
         "meaning_en": "to keep something secret",
         "meaning_ja": "〜を秘密にしておく",
         "explanation_en": "To keep something secret.",
-        "explanation_ja": "人に言わずに秘密にしておくことを言う。"
+        "explanation_ja": "人に言わずに秘密にしておくことを言う。",
+        "example_ja_highlight": [
+          "内緒にしておいて"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -46818,7 +47915,10 @@
         "meaning_en": "to enter a place casually and confidently",
         "meaning_ja": "ふらっと入ってくる",
         "explanation_en": "To enter in a casual, confident way.",
-        "explanation_ja": "遅刻などを気にする様子もなく、のんきに入ってくることを言う。"
+        "explanation_ja": "遅刻などを気にする様子もなく、のんきに入ってくることを言う。",
+        "example_ja_highlight": [
+          "ふらっと入ってきた"
+        ]
       }
     ],
     "us_equivalent": null,
@@ -47021,7 +48121,10 @@
         "meaning_en": "you do not feel enthusiastic about something",
         "meaning_ja": "気が乗らない",
         "explanation_en": "You are not enthusiastic about what you are doing.",
-        "explanation_ja": "やってはいるけれど本気になれないことを言う。"
+        "explanation_ja": "やってはいるけれど本気になれないことを言う。",
+        "example_ja_highlight": [
+          "気が乗らなかった"
+        ]
       }
     ],
     "us_equivalent": null,

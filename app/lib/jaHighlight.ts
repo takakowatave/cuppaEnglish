@@ -252,11 +252,28 @@ function standaloneKanji(meaning: string, k: string): boolean {
 // 文法語だけの一致は光らせない（「危うく〜ところ【だった】」）
 const JA_RANGE_STOP = new Set(['だった', 'でした', 'ました', 'です'])
 
+// データ側で指定した強調部分（senses[].example_ja_highlight）を和訳の中で前から順に探す。
+// 1 つでも見つからなければ null（推定に任せる）。
+export function explicitJaRanges(ja: string, segments: string[] | null | undefined): Array<[number, number]> | null {
+  if (!segments || segments.length === 0) return null
+  const out: Array<[number, number]> = []
+  let from = 0
+  for (const seg of segments) {
+    if (!seg) return null
+    const at = ja.indexOf(seg, from)
+    if (at < 0) return null
+    out.push([at, at + seg.length])
+    from = at + seg.length
+  }
+  return out
+}
+
 // 和訳を [テキスト, 強調するか] の並びに分ける。描画側はこれを span に変えるだけでよい。
-export function splitJaHighlight(meaning: string, ja: string): Array<[string, boolean]> {
+// explicit（データで指定した強調部分）があればそれを使い、無いか合わなければ meaning から推定する。
+export function splitJaHighlight(meaning: string, ja: string, explicit?: string[] | null): Array<[string, boolean]> {
   const out: Array<[string, boolean]> = []
   let pos = 0
-  for (const [s, e] of jaHighlightRanges(meaning, ja)) {
+  for (const [s, e] of explicitJaRanges(ja, explicit) ?? jaHighlightRanges(meaning, ja)) {
     if (s > pos) out.push([ja.slice(pos, s), false])
     out.push([ja.slice(s, e), true])
     pos = e
