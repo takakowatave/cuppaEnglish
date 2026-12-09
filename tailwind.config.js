@@ -6,6 +6,13 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        // 英字は OS 標準、日本語はヒラギノ（iOS）→ 同梱の Noto Sans JP の順で使う
+        sans: [
+          'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto',
+          '"Hiragino Sans"', '"Hiragino Kaku Gothic ProN"', 'var(--font-noto-jp)', '"Noto Sans JP"', 'sans-serif',
+        ],
+      },
       colors: {
         // Cuppa English: イラストの水色（ダスティブルー）に合わせた配色。RootLink の teal から変更。
         // DEFAULT は白文字とのコントラスト 4.88:1、dark は subtle 背景上で 6.4:1

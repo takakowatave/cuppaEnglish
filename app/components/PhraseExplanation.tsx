@@ -3,6 +3,7 @@
 // 表現の解説ブロック。詳細画面とクイズの「解説を見る」で共通。
 // 順番: ニュアンス → 使う場面 → アメリカではどう言う？
 // 新しい欄 (scene_ja / us_*) が未入力の表現では、ある項目だけ出す。
+// アメリカ英語は補足なので、ニュアンス・使う場面と同じ地の文の見た目にそろえる（強調しない）。
 import type { Phrase } from '@/types/Phrase'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -16,7 +17,13 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 
 export default function PhraseExplanation({ phrase }: { phrase: Phrase }) {
   const nuance = phrase.explanation_ja ?? phrase.explanation_en
-  const hasUs = !!(phrase.us_equivalent || phrase.us_example_en || phrase.us_note_ja)
+  // アメリカでも同じ言い方の表現は、us_example_en に上の例文と同じ文が入っている（92件）。
+  // そのまま出すと同じ例文が画面に2回並ぶので、上の例文と同じなら出さない。
+  const norm = (s: string | null | undefined) => (s ?? '').trim().replace(/\s+/g, ' ').toLowerCase()
+  const usExampleIsSame = !!phrase.us_example_en && norm(phrase.us_example_en) === norm(phrase.example_en)
+  const usExampleEn = usExampleIsSame ? null : phrase.us_example_en
+  const usExampleJa = usExampleIsSame ? null : phrase.us_example_ja
+  const hasUs = !!(phrase.us_equivalent || usExampleEn || phrase.us_note_ja)
 
   return (
     <div>
@@ -32,15 +39,16 @@ export default function PhraseExplanation({ phrase }: { phrase: Phrase }) {
       )}
       {hasUs && (
         <Section title="🇺🇸 アメリカではどう言う？">
-          <div className="rounded-lg bg-primary-subtle px-3 py-2.5 text-sm text-gray-800">
+          {/* 主役はイギリス英語の見出し語なので、アメリカ英語は色も背景も付けない補足として出す */}
+          <div className="text-sm text-gray-800">
             {phrase.us_equivalent && (
-              <p className="text-base font-semibold text-primary-dark">{phrase.us_equivalent}</p>
+              <p className="font-semibold">{phrase.us_equivalent}</p>
             )}
-            {phrase.us_example_en && (
-              <p className="mt-1 leading-relaxed">{phrase.us_example_en}</p>
+            {usExampleEn && (
+              <p className="mt-1 leading-relaxed">{usExampleEn}</p>
             )}
-            {phrase.us_example_ja && (
-              <p className="text-gray-500 leading-relaxed">{phrase.us_example_ja}</p>
+            {usExampleJa && (
+              <p className="text-gray-500 leading-relaxed">{usExampleJa}</p>
             )}
             {phrase.us_note_ja && (
               <p className="mt-2 leading-relaxed">{phrase.us_note_ja}</p>

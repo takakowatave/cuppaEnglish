@@ -11,8 +11,11 @@
 import { mkdir, writeFile, access } from 'node:fs/promises'
 import path from 'node:path'
 
-const DECK_SLUG = 'cuppa-british-english'
-const VOLUME = 1
+// app/lib/collections.ts と同じ並び。volume = デッキ順、deck = コレクションのキー
+const DECKS = [
+  { slug: 'cuppa-british-english', key: 'british', volume: 1 },
+  { slug: 'cuppa-office-english', key: 'office', volume: 2 },
+]
 
 const SUPABASE_URL = process.env.SUPABASE_URL
 const KEY = process.env.SUPABASE_ANON_KEY
@@ -51,13 +54,20 @@ async function downloadAudio(storagePath, fileName) {
   return `/audio/${fileName}`
 }
 
-const decks = await rest(`decks?select=id&slug=eq.${DECK_SLUG}&limit=1`)
-if (decks.length === 0) throw new Error(`deck ${DECK_SLUG} が見つかりません`)
-const deckId = decks[0].id
-
-const rows = await rest(
-  `deck_words?select=position,phrase_card_id&deck_id=eq.${deckId}&phrase_card_id=not.is.null&order=position.asc&limit=1000`,
-)
+const rows = []
+const seenIds = new Set()
+for (const deck of DECKS) {
+  const found = await rest(`decks?select=id&slug=eq.${deck.slug}&limit=1`)
+  if (found.length === 0) { console.warn(`deck ${deck.slug} が見つかりません`); continue }
+  const deckRows = await rest(
+    `deck_words?select=position,phrase_card_id&deck_id=eq.${found[0].id}&phrase_card_id=not.is.null&order=position.asc&limit=3000`,
+  )
+  for (const r of deckRows) {
+    if (seenIds.has(r.phrase_card_id)) continue
+    seenIds.add(r.phrase_card_id)
+    rows.push({ ...r, deck: deck.key, volume: deck.volume })
+  }
+}
 const ids = rows.map((r) => r.phrase_card_id)
 
 const BASE_COLUMNS = 'id,phrase,type,register,locale,meaning_ja,meaning_en,explanation_ja,explanation_en,example_en,example_ja,senses,us_equivalent,audio_path,headword_audio_path,skip_reason'
@@ -101,10 +111,11 @@ for (const row of rows) {
   if (!c || c.skip_reason) continue
   const headwordAudio = await downloadAudio(c.headword_audio_path, `${c.id}-headword.mp3`)
   const exampleAudio = await downloadAudio(c.audio_path, `${c.id}-example.mp3`)
-  if (!headwordAudio || !exampleAudio) missingAudio++
+  // 音声のそろっていない表現は同梱しない (起動時の取得側も同じ条件)
+  if (!headwordAudio || !exampleAudio) { missingAudio++; continue }
   phrases.push({
     id: c.id,
-    volume: VOLUME,
+    volume: row.volume,
     position: row.position,
     phrase: c.phrase,
     type: c.type,
@@ -128,9 +139,10 @@ for (const row of rows) {
     mode: c.mode ?? null,
     formality: c.formality ?? null,
     scenes: c.scenes ?? null,
+    deck: row.deck,
   })
 }
 
 await mkdir(path.join(root, 'app', 'data'), { recursive: true })
 await writeFile(path.join(root, 'app', 'data', 'phrases.json'), JSON.stringify(phrases, null, 2) + '\n')
-console.log(`表現 ${phrases.length} 件を書き出しました (音声が欠けている表現: ${missingAudio} 件)`)
+console.log(`表現 ${phrases.length} 件を書き出しました (音声が欠けていて外した表現: ${missingAudio} 件)`)
