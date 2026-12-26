@@ -88,6 +88,7 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
                 onPlayExample={hasExampleAudio ? example.play : undefined}
                 highlights={highlights}
                 phrase={phrase.phrase}
+                translationHighlight={sense.example_ja_highlight}
               />
             )
           })}

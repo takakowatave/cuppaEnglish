@@ -1,15 +1,15 @@
 'use client'
 
-// ホーム = シーン別デッキの一覧。上に「すべての表現」、下にシーンのカードを並べる。
+// ホーム = デッキの一覧。上に「すべての表現」とデッキ (イギリス英語・職場) の行、下にシーンのカードを並べる。
 // カードを押すとそのシーンの表現だけでデッキ画面 (DeckView) を開く。
 // 画面の切り替えは state で持つ (静的書き出し + Capacitor で URL に依存しないため)。
 // 正誤・クイズ設定はここで読み、どのデッキでも共通に使う。
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { HiChevronRight } from 'react-icons/hi'
 import DeckView from '@/components/DeckView'
 import SceneCard from '@/components/SceneCard'
-import TriDonutChart from '@/components/TriDonutChart'
+import DeckRowCard from '@/components/DeckRowCard'
+import { COLLECTIONS, phrasesInCollection } from '@/lib/collections'
 import { usePhrases } from '@/lib/phrases'
 import { classifyForDonut, classifyQuizStatus, type QuizResultRow } from '@/lib/quizScope'
 import { loadQuizRows } from '@/lib/quizHistory'
@@ -53,10 +53,16 @@ export default function HomePage() {
     [PHRASES],
   )
 
+  const collections = useMemo(
+    () => COLLECTIONS.map((c) => ({ collection: c, phrases: phrasesInCollection(PHRASES, c.key) })),
+    [PHRASES],
+  )
+
   if (openDeck) {
     const deck = decks.find((d) => d.scene.slug === openDeck)
-    const phrases = openDeck === ALL ? PHRASES : deck?.phrases ?? []
-    const title = openDeck === ALL ? 'すべての表現' : deck?.scene.label ?? ''
+    const col = collections.find((c) => `col:${c.collection.key}` === openDeck)
+    const phrases = openDeck === ALL ? PHRASES : col ? col.phrases : deck?.phrases ?? []
+    const title = openDeck === ALL ? 'すべての表現' : col ? col.collection.label : deck?.scene.label ?? ''
     return (
       <DeckView
         key={openDeck}
@@ -72,29 +78,30 @@ export default function HomePage() {
     )
   }
 
-  const all = donutOf(PHRASES)
-  const allPct = PHRASES.length === 0 ? 0 : Math.round((all.mastered / PHRASES.length) * 100)
-
   return (
     <main className="min-h-screen pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]">
       <div className="mx-auto max-w-[600px] px-4 pt-4 pb-8">
         <header className="pb-3">
           <h1 className="text-xl font-bold text-gray-950">Cuppa English</h1>
-          <p className="text-sm text-muted">イギリス英語の会話表現 {PHRASES.length}表現</p>
+          <p className="text-sm text-muted">イギリス英語と英米共通の会話表現 {PHRASES.length}表現</p>
         </header>
 
-        <button
-          type="button"
-          onClick={() => setOpenDeck(ALL)}
-          className="flex w-full items-center gap-3 rounded-xl border border-line bg-white px-4 py-3 text-left shadow-[0_1px_2px_0_rgba(0,0,0,0.05)] transition-colors hover:border-primary"
-        >
-          <TriDonutChart {...all} size={44} showLegend={false} showCenter={false} />
-          <div className="min-w-0 flex-1">
-            <p className="font-bold text-gray-900">すべての表現</p>
-            <p className="text-xs text-muted">{PHRASES.length}表現 ・ 覚えた {allPct}%</p>
-          </div>
-          <HiChevronRight className="text-gray-300" size={22} />
-        </button>
+        <div className="space-y-2">
+          <DeckRowCard title="すべての表現" count={PHRASES.length} {...donutOf(PHRASES)} onClick={() => setOpenDeck(ALL)} />
+          {collections
+            .filter(({ phrases }) => phrases.length > 0)
+            .map(({ collection, phrases }) => (
+              <DeckRowCard
+                key={collection.key}
+                title={collection.label}
+                subtitle={collection.description}
+                icon={collection.icon}
+                count={phrases.length}
+                {...donutOf(phrases)}
+                onClick={() => setOpenDeck(`col:${collection.key}`)}
+              />
+            ))}
+        </div>
 
         <h2 className="pt-6 pb-2 text-sm font-semibold text-gray-800">シーンから選ぶ</h2>
         <div className="grid grid-cols-2 gap-3">
