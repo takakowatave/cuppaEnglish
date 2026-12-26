@@ -19,6 +19,8 @@ import type { Phrase } from '@/types/Phrase'
 
 const ALL = '__all__'
 
+const PRIVACY_URL = 'https://www.rootlink.app/cuppa/app/privacy'
+
 export default function HomePage() {
   const PHRASES = usePhrases()
   const [rows, setRows] = useState<QuizResultRow[]>([])
@@ -118,6 +120,13 @@ export default function HomePage() {
             />
           ))}
         </div>
+
+        <footer className="pt-10 text-center">
+          {/* Capacitor はアプリ外の URL を端末のブラウザで開く */}
+          <a href={PRIVACY_URL} className="text-xs text-muted underline">
+            プライバシーポリシー
+          </a>
+        </footer>
       </div>
     </main>
   )
