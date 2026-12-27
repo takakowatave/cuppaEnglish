@@ -12,7 +12,7 @@ import QuizProgressPanel from '@/components/QuizProgressPanel'
 import type { QuizScope } from '@/components/QuizScopeSelector'
 import QuizSession, { PhraseDetailModal, buildQuizCards, shuffleCards, type QuizCard } from '@/components/QuizSession'
 import { displayPhrase } from '@/lib/phraseDisplay'
-import { classifyForDonut, classifyQuizStatus } from '@/lib/quizScope'
+import { classifyForDonut, classifyQuizStatus, prioritizeUntouched } from '@/lib/quizScope'
 import { saveQuizResult } from '@/lib/quizHistory'
 import { saveQuizSettings, type QuizSettings } from '@/lib/quizSettings'
 import type { Phrase } from '@/types/Phrase'
@@ -41,7 +41,7 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
 
   // 正誤の集計キーは表現の文字列 (RootLink の quiz_results.word と同じ扱い)
   const keys = useMemo(() => PHRASES.map((p) => p.phrase), [PHRASES])
-  const { status, wrongCount } = useMemo(() => classifyQuizStatus(rows, keys), [rows, keys])
+  const { status, wrongCount, lastSeen } = useMemo(() => classifyQuizStatus(rows, keys), [rows, keys])
   const donut = useMemo(() => classifyForDonut(status, wrongCount, keys), [status, wrongCount, keys])
 
   const scopeSource = useMemo(() => {
@@ -65,7 +65,8 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
   const startQuiz = () => {
     if (source.length === 0) return
     const take = Math.min(questionCount, source.length)
-    setQuizCards(buildQuizCards(shuffleCards(source)).slice(0, take))
+    // 選ぶのは「未回答 → 最後に答えてから時間がたったもの」の順、選んだ中の出す順はランダム
+    setQuizCards(shuffleCards(buildQuizCards(prioritizeUntouched(source, lastSeen, (p) => p.phrase)).slice(0, take)))
   }
 
   const handleAnswer = (word: string, correct: boolean) => {
