@@ -74,7 +74,8 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
           </div>
         )}
 
-        <div className="flex flex-col gap-5">
+        {/* この画面の主役（意味と例文）を薄い水色の面で囲んで一番目立たせる */}
+        <div className="flex flex-col gap-5 rounded-xl bg-primary-subtle px-4 py-4">
           {senses.map((sense, idx) => {
             const hasExampleAudio = !example.unavailable && sense.example_en === phrase.example_en
             return (

@@ -6,10 +6,14 @@
 // アメリカ英語は補足なので、ニュアンス・使う場面と同じ地の文の見た目にそろえる（強調しない）。
 import type { Phrase } from '@/types/Phrase'
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+// 見出しの小さなクレイ素材（どの表現でも同じ組み合わせ）
+function Section({ title, icon, children }: { title: string; icon?: string; children: React.ReactNode }) {
   return (
     <section className="mt-4">
-      <h3 className="text-xs font-semibold text-muted mb-1">{title}</h3>
+      <h3 className="flex items-center gap-1 text-xs font-semibold text-muted mb-1">
+        {icon && <img src={icon} alt="" aria-hidden="true" className="h-4 w-4 object-contain" />}
+        {title}
+      </h3>
       {children}
     </section>
   )
@@ -28,17 +32,17 @@ export default function PhraseExplanation({ phrase }: { phrase: Phrase }) {
   return (
     <div>
       {nuance && (
-        <Section title="ニュアンス">
+        <Section title="ニュアンス" icon="/deco/bitten.webp">
           <p className="text-sm text-gray-800 leading-relaxed">{nuance}</p>
         </Section>
       )}
       {phrase.scene_ja && (
-        <Section title="使う場面">
+        <Section title="使う場面" icon="/deco/cup.webp">
           <p className="text-sm text-gray-800 leading-relaxed">{phrase.scene_ja}</p>
         </Section>
       )}
       {hasUs && (
-        <Section title="🇺🇸 アメリカではどう言う？">
+        <Section title="アメリカではどう言う？" icon="/deco/book.webp">
           {/* 主役はイギリス英語の見出し語なので、アメリカ英語は色も背景も付けない補足として出す */}
           <div className="text-sm text-gray-800">
             {phrase.us_equivalent && (
