@@ -5,7 +5,6 @@
 // 「すべての表現」と各シーンで共通。正誤・設定の読み込みは親 (ホーム) が持つ。
 // RootLink との違い: ログイン・課金・章ロックなし。正誤は端末に保存 (lib/quizHistory)。
 
-import PhraseThumb from '@/components/PhraseThumb'
 import { useMemo, useState } from 'react'
 import { HiChevronLeft } from 'react-icons/hi'
 import CardShell from '@/components/CardShell'
@@ -153,11 +152,8 @@ export default function DeckView({ phrases: PHRASES, title, rows, settings, onSe
                   onClick={() => setDetailId(p.id)}
                   className="flex items-center gap-3 py-2.5 border-b border-line last:border-0 text-left hover:bg-primary-subtle px-1 rounded"
                 >
-                  <span className="flex-1 min-w-0">
-                    <span className="block font-semibold text-gray-800 truncate">{displayPhrase(p.phrase)}</span>
-                    <span className="block text-gray-400 text-sm truncate">{p.meaning_ja}</span>
-                  </span>
-                  <PhraseThumb id={p.id} className="size-14" />
+                  <span className="font-semibold text-gray-800 w-40 truncate">{displayPhrase(p.phrase)}</span>
+                  <span className="text-gray-400 text-sm truncate flex-1">{p.meaning_ja}</span>
                   <span className="text-gray-300 text-base leading-none">›</span>
                 </button>
               ))}
