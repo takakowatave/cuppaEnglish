@@ -18,17 +18,20 @@ old = json.load(open(out_json)) if os.path.exists(out_json) else {}
 if isinstance(old, list):  # 旧形式（取り込み済み id の配列、ファイル名は id）
     old = {i: i for i in old}
 
-rows = [r for r in csv.DictReader(open(ASSIGN), delimiter='\t')
-        if r['phrase_card_id'] in phrase_ids and os.path.exists(os.path.join(BASE, r['file']))]
+all_rows = [r for r in csv.DictReader(open(ASSIGN), delimiter='\t') if r['phrase_card_id'] in phrase_ids]
+in_assign = {r['phrase_card_id'] for r in all_rows}
+rows = [r for r in all_rows if os.path.exists(os.path.join(BASE, r['file']))]
 by_file = {}
 for r in rows:
     by_file.setdefault(r['file'], []).append(r)
 
-mapping = {k: v for k, v in old.items() if k in phrase_ids and os.path.exists(os.path.join(dst, v + '.jpg'))}
+# 対応表にある表現は対応表だけで決める（まだ描けていない行は絵なし）。前の割り当ては key の再利用にだけ使う
+prev = {k: v for k, v in old.items() if k in phrase_ids and os.path.exists(os.path.join(dst, v + '.jpg'))}
+mapping = {k: v for k, v in prev.items() if k not in in_assign}
 imported = 0
 for f, rs in by_file.items():
     # 既にこの絵を取り込んだ表現があればその key を使う。なければ専用(own)の表現の id で取り込む
-    key = next((mapping[r['phrase_card_id']] for r in rs if r['kind'] == 'own' and r['phrase_card_id'] in mapping), None)
+    key = next((prev[r['phrase_card_id']] for r in rs if r['kind'] == 'own' and r['phrase_card_id'] in prev), None)
     if key is None:
         key = next((r['phrase_card_id'] for r in rs if r['kind'] == 'own'), rs[0]['phrase_card_id'])
         im = Image.open(os.path.join(BASE, f)).convert('RGB').resize((720, 720), Image.LANCZOS)
