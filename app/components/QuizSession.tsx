@@ -4,6 +4,7 @@
 // 変更点: Supabase / Cloud Run 音声 / 語源表示 / 単語ページを外し、
 // 同梱データ (app/data/phrases.json) と同梱 mp3 を使う。カードの見た目は RootLink と同じ。
 
+import PhraseThumb from '@/components/PhraseThumb'
 import { useEffect, useState } from 'react'
 import { HiX } from 'react-icons/hi'
 import { HiSpeakerWave } from 'react-icons/hi2'
@@ -238,8 +239,13 @@ function CardView({
         )}
         {revealed && (
           <div className="mt-5 pt-4 border-t border-line">
-            <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
-            <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+            <div className="flex items-start gap-3">
+              <div className="flex-1 min-w-0">
+                <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
+                <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+              </div>
+              <PhraseThumb id={card.id} className="size-24" />
+            </div>
             {phrase && <PhraseExplanation phrase={phrase} />}
           </div>
         )}
@@ -270,8 +276,13 @@ function CardView({
         )}
         {revealed && (
           <div className="mt-5 pt-4 border-t border-line">
-            <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
-            <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+            <div className="flex items-start gap-3">
+              <div className="flex-1 min-w-0">
+                <p className="text-2xl font-bold text-gray-800">{displayPhrase(card.word)}</p>
+                <p className="mt-1 text-xl font-semibold text-gray-800">{card.meaning}</p>
+              </div>
+              <PhraseThumb id={card.id} className="size-24" />
+            </div>
             {phrase && <PhraseExplanation phrase={phrase} />}
           </div>
         )}
@@ -310,7 +321,10 @@ function CardView({
             )}
             {revealed && mode === 'word' && (
               <div className="mt-5 pt-4 border-t border-line">
-                                <p className="text-xl font-semibold text-gray-800">{card.meaning}</p>
+                <div className="flex items-start gap-3">
+                  <p className="flex-1 min-w-0 text-xl font-semibold text-gray-800">{card.meaning}</p>
+                  <PhraseThumb id={card.id} className="size-24" />
+                </div>
                 {card.example && (
                   <div className="mt-3 bg-gray-50 rounded-xl p-3 text-base">
                     <p className="text-gray-700 leading-relaxed">{card.example}</p>

@@ -11,9 +11,7 @@ import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, ERA_LABEL, MODE_LABEL, FORMAL
 import { displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAudio } from '@/lib/useAudio'
 import type { Phrase, PhraseSense } from '@/types/Phrase'
-import phraseImages from '@/data/phraseImages.json'
-
-const WITH_IMAGE = new Set<string>(phraseImages as string[])
+import { phraseImageSrc } from '@/components/PhraseThumb'
 
 const LOCALE = 'ja' as const
 
@@ -35,6 +33,7 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
   // 同梱している例文音声は代表例文 (example_en) の 1 本だけなので、それと同じ例文の sense にだけ付ける
   const example = useAudio(phrase.example_audio, 1.2)
   const senses = sensesOf(phrase)
+  const imageSrc = phraseImageSrc(phrase.id)
 
   const typeLabel = pickLabel(TYPE_LABEL, phrase.type, LOCALE)
   const registerLabel = phrase.register && phrase.register !== 'neutral'
@@ -52,11 +51,11 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
   return (
     <div className="bg-surface">
       <CardShell>
-        {WITH_IMAGE.has(phrase.id) && (
+        {imageSrc && (
           // イラストは正方形。上下の余白を少し落として 4:3 で見せる
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`/phrases/${phrase.id}.jpg`}
+            src={imageSrc}
             alt=""
             className="w-full aspect-[4/3] object-cover rounded-xl bg-surface mb-4"
           />

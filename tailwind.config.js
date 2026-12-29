@@ -7,10 +7,11 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        // 英字は OS 標準、日本語はヒラギノ（iOS）→ 同梱の Noto Sans JP の順で使う
+        // 日本語も英字も同梱の Noto Sans JP を最優先にする（本人指定）。
+        // OS 任せだと Android で中国語用の字形が選ばれることがあるため。読み込み前だけ OS のフォントで代替する
         sans: [
-          'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto',
-          '"Hiragino Sans"', '"Hiragino Kaku Gothic ProN"', 'var(--font-noto-jp)', '"Noto Sans JP"', 'sans-serif',
+          'var(--font-noto-jp)', '"Noto Sans JP"',
+          '"Hiragino Sans"', '"Hiragino Kaku Gothic ProN"', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif',
         ],
       },
       colors: {
