@@ -6,6 +6,14 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        // 日本語も英字も同梱の Noto Sans JP を最優先にする（本人指定）。
+        // OS 任せだと Android で中国語用の字形が選ばれることがあるため。読み込み前だけ OS のフォントで代替する
+        sans: [
+          'var(--font-noto-jp)', '"Noto Sans JP"',
+          '"Hiragino Sans"', '"Hiragino Kaku Gothic ProN"', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif',
+        ],
+      },
       colors: {
         // Cuppa English: イラストの水色（ダスティブルー）に合わせた配色。RootLink の teal から変更。
         // DEFAULT は白文字とのコントラスト 4.88:1、dark は subtle 背景上で 6.4:1

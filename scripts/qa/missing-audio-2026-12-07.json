@@ -1,0 +1,398 @@
+[
+{
+"id": "0d0b2bcd-aded-4f8a-bd91-1ef50b31b664",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "0d911200-b04f-4d13-ba51-27e23f2ead01",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "0db6e89a-6166-4829-8e98-18e1fe206973",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "0db6e89a-6166-4829-8e98-18e1fe206973",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "10409aff-06ac-4ef6-ae4e-15fd3a8b23c9",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "10409aff-06ac-4ef6-ae4e-15fd3a8b23c9",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "16a2b0dd-c1cb-494a-b70c-8ac13b750c9d",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "16a2b0dd-c1cb-494a-b70c-8ac13b750c9d",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "1a9f324f-47ae-4c03-916c-3cbf334ee4fe",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "1a9f324f-47ae-4c03-916c-3cbf334ee4fe",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "1b7e7e1e-3c3e-489c-93d5-a939168a7cbd",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "1b7e7e1e-3c3e-489c-93d5-a939168a7cbd",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "2997145e-ee8d-4eff-967c-fd060b7c631c",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "2997145e-ee8d-4eff-967c-fd060b7c631c",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "35d2e817-d47a-43e2-ac4d-0921096c5ce5",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "35d2e817-d47a-43e2-ac4d-0921096c5ce5",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "3da025b8-27b8-4610-b208-773f301be8a5",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "3da025b8-27b8-4610-b208-773f301be8a5",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "4a33dec6-1293-4f5d-af92-23c5be9999cd",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "4a33dec6-1293-4f5d-af92-23c5be9999cd",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5269e36e-489e-48b3-9b7f-3c05fd2d120b",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "5269e36e-489e-48b3-9b7f-3c05fd2d120b",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5752d7cd-02aa-4835-85c7-9f7a57b52137",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "57da0d57-9f61-471f-b987-9ad26dfd3adb",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "57da0d57-9f61-471f-b987-9ad26dfd3adb",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5b54b5a2-efaa-491a-8127-a9970603641a",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "5b54b5a2-efaa-491a-8127-a9970603641a",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5cb032cc-239f-4424-881f-05f4c01cdacb",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "5cb032cc-239f-4424-881f-05f4c01cdacb",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5e4c632d-8b2c-4c6c-b11a-9a90492f5a1c",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "5e4c632d-8b2c-4c6c-b11a-9a90492f5a1c",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "5f69aaed-de57-4b57-adc3-5a5b979d50ed",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "5f69aaed-de57-4b57-adc3-5a5b979d50ed",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "65793217-e953-488b-a98f-63136dea1821",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "65793217-e953-488b-a98f-63136dea1821",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "6aa7d076-095c-44d5-809c-e12c1210bde2",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "6aa7d076-095c-44d5-809c-e12c1210bde2",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "7e12ba64-91c9-4461-aa2f-e18ce1e61e4d",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "7e12ba64-91c9-4461-aa2f-e18ce1e61e4d",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "7fb265ef-a93f-476d-b4aa-37c2e8e3bacb",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "7fb265ef-a93f-476d-b4aa-37c2e8e3bacb",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "86232c88-9ee2-46a9-8b87-16116c6edf2b",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "86232c88-9ee2-46a9-8b87-16116c6edf2b",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "8790c89e-881f-4264-937b-b654992fb989",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "8790c89e-881f-4264-937b-b654992fb989",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "88c17f5d-08db-491b-89ac-7d3a8bbfbd9b",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "88c17f5d-08db-491b-89ac-7d3a8bbfbd9b",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "8bb58fdf-907d-47ba-968b-e6cb813e328d",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "8bb58fdf-907d-47ba-968b-e6cb813e328d",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "9a023cfa-7ea5-4557-9860-015128d9d962",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "9a023cfa-7ea5-4557-9860-015128d9d962",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "a1b34fdb-eb91-4808-97fa-dfcf85fb4d63",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "a1b34fdb-eb91-4808-97fa-dfcf85fb4d63",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "a6635244-0c90-409d-bf3b-631c5012de01",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "a6635244-0c90-409d-bf3b-631c5012de01",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "b2546308-28c2-40c9-8d38-7d4d727f8778",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "b2546308-28c2-40c9-8d38-7d4d727f8778",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "b6c454d7-822a-4a34-b1b7-d7733a337e0e",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "b6c454d7-822a-4a34-b1b7-d7733a337e0e",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "ba0215c4-1ff9-4262-b9f2-716218432f49",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "ba0215c4-1ff9-4262-b9f2-716218432f49",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "ba993f4c-402b-47e3-8aac-ad860f547910",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "ba993f4c-402b-47e3-8aac-ad860f547910",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "c91d213b-8be4-45ae-9823-92009695ed79",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "c91d213b-8be4-45ae-9823-92009695ed79",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "c9b00dba-3393-4ece-a6aa-3ceb94450cfd",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "c9b00dba-3393-4ece-a6aa-3ceb94450cfd",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "c9fbbbd2-d321-4509-9467-57a877a7cc47",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "c9fbbbd2-d321-4509-9467-57a877a7cc47",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "d34b556e-ecd0-4e91-b206-1fd3f8be8058",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "d34b556e-ecd0-4e91-b206-1fd3f8be8058",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "d89be0e2-792c-46ca-9899-4a889e228b02",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "d89be0e2-792c-46ca-9899-4a889e228b02",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "db7f4f8d-ffb5-49a0-95d3-e02f038e0e05",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "db7f4f8d-ffb5-49a0-95d3-e02f038e0e05",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "dccb3e72-6ef6-496c-8b97-028f6fbaf60f",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "dccb3e72-6ef6-496c-8b97-028f6fbaf60f",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "dce4db1b-9582-49e0-95d8-90545e133d01",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "dce4db1b-9582-49e0-95d8-90545e133d01",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "df01fd09-7aa0-4eb6-aaba-70fc52caab3a",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "df01fd09-7aa0-4eb6-aaba-70fc52caab3a",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "e700e59d-0dc1-4131-b7a3-be1f39591d43",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "e700e59d-0dc1-4131-b7a3-be1f39591d43",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "eb40df7f-16b9-4854-b3e9-ad6444a3e6ac",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "eb40df7f-16b9-4854-b3e9-ad6444a3e6ac",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "ef64d28c-4c08-4dea-a8d6-5fc68a7e457e",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "ef64d28c-4c08-4dea-a8d6-5fc68a7e457e",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "f2bab261-b756-4569-be69-31df0eaa2030",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "f2bab261-b756-4569-be69-31df0eaa2030",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "f4a8b84a-6e02-4892-8fd2-bd9cd5aa5fd7",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "f4a8b84a-6e02-4892-8fd2-bd9cd5aa5fd7",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "f5277450-95f9-4823-8754-2e83a8adcd6f",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "f5277450-95f9-4823-8754-2e83a8adcd6f",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "f5ad0bf7-c647-4e6d-aaf6-866ee98abbc3",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "f5ad0bf7-c647-4e6d-aaf6-866ee98abbc3",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "f61eada5-3547-4d79-8e51-1ea7e81d0ca2",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "f61eada5-3547-4d79-8e51-1ea7e81d0ca2",
+"endpoint": "/audio/phrase"
+},
+{
+"id": "fad08051-8db3-4180-824f-82aab754b167",
+"endpoint": "/audio/phrase/headword"
+},
+{
+"id": "fad08051-8db3-4180-824f-82aab754b167",
+"endpoint": "/audio/phrase"
+}
+]

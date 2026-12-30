@@ -4,17 +4,23 @@ export type QuizScope = 'all' | 'unseen' | 'review' | 'hard' | 'recent'
 export type QuizResultRow = {
   word: string
   correct: boolean
+  /** 答えた日時 (ms)。端末の記録に入っている */
+  answeredAt?: number
 }
 
 /**
  * quiz_results 行 (answered_at desc で取得済みであること) を集計して
- * word ごとの status / wrongCount を返す。
+ * word ごとの status / wrongCount / lastSeen (最後に答えた日時) を返す。
  */
 export function classifyQuizStatus(rows: QuizResultRow[], keys: string[]) {
   const latestByWord = new Map<string, boolean>()
   const wrongByWord = new Map<string, number>()
+  const lastSeen = new Map<string, number>()
   for (const row of rows) {
-    if (!latestByWord.has(row.word)) latestByWord.set(row.word, row.correct)
+    if (!latestByWord.has(row.word)) {
+      latestByWord.set(row.word, row.correct)
+      lastSeen.set(row.word, row.answeredAt ?? 1)
+    }
     if (!row.correct) wrongByWord.set(row.word, (wrongByWord.get(row.word) ?? 0) + 1)
   }
   const status = new Map<string, WordStatus>()
@@ -22,7 +28,7 @@ export function classifyQuizStatus(rows: QuizResultRow[], keys: string[]) {
     const latest = latestByWord.get(k)
     status.set(k, latest === undefined ? 'unseen' : latest ? 'mastered' : 'review')
   }
-  return { status, wrongCount: wrongByWord }
+  return { status, wrongCount: wrongByWord, lastSeen }
 }
 
 /**
@@ -63,4 +69,16 @@ export function filterKeysByScope(
     )
   }
   return keys.filter((k) => status.get(k) === 'unseen')
+}
+
+/**
+ * 出題する順に並べる。どの出題範囲でも、一度も答えていないものを先に (その中はランダム)、
+ * 足りないぶんは最後に答えてから時間がたったものから出す。答えを覚えてしまった表現ばかり出るのを防ぐ。
+ * (RootLink の quizScope.ts prioritizeUntouched と同じ考え方)
+ */
+export function prioritizeUntouched<T>(entries: T[], lastSeen: Map<string, number>, keyOf: (entry: T) => string): T[] {
+  return entries
+    .map((entry) => ({ entry, seenAt: lastSeen.get(keyOf(entry)) ?? 0, random: Math.random() }))
+    .sort((a, b) => (a.seenAt === b.seenAt ? a.random - b.random : a.seenAt - b.seenAt))
+    .map(({ entry }) => entry)
 }

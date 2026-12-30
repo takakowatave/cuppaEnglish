@@ -11,9 +11,7 @@ import { TYPE_LABEL, REGISTER_LABEL, LOCALE_LABEL, ERA_LABEL, MODE_LABEL, FORMAL
 import { displayPhrase, phraseHighlightTerms } from '@/lib/phraseDisplay'
 import { useAudio } from '@/lib/useAudio'
 import type { Phrase, PhraseSense } from '@/types/Phrase'
-import phraseImages from '@/data/phraseImages.json'
-
-const WITH_IMAGE = new Set<string>(phraseImages as string[])
+import { phraseImageSrc } from '@/components/PhraseThumb'
 
 const LOCALE = 'ja' as const
 
@@ -35,6 +33,7 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
   // 同梱している例文音声は代表例文 (example_en) の 1 本だけなので、それと同じ例文の sense にだけ付ける
   const example = useAudio(phrase.example_audio, 1.2)
   const senses = sensesOf(phrase)
+  const imageSrc = phraseImageSrc(phrase.id)
 
   const typeLabel = pickLabel(TYPE_LABEL, phrase.type, LOCALE)
   const registerLabel = phrase.register && phrase.register !== 'neutral'
@@ -52,11 +51,11 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
   return (
     <div className="bg-surface">
       <CardShell>
-        {WITH_IMAGE.has(phrase.id) && (
+        {imageSrc && (
           // イラストは正方形。上下の余白を少し落として 4:3 で見せる
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`/phrases/${phrase.id}.jpg`}
+            src={imageSrc}
             alt=""
             className="w-full aspect-[4/3] object-cover rounded-xl bg-surface mb-4"
           />
@@ -74,7 +73,8 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
           </div>
         )}
 
-        <div className="flex flex-col gap-5">
+        {/* この画面の主役（意味と例文）を薄い水色の面で囲んで一番目立たせる */}
+        <div className="flex flex-col gap-5 rounded-xl bg-primary-subtle px-4 py-4">
           {senses.map((sense, idx) => {
             const hasExampleAudio = !example.unavailable && sense.example_en === phrase.example_en
             return (
@@ -88,6 +88,7 @@ export default function PhraseDetail({ phrase }: { phrase: Phrase }) {
                 onPlayExample={hasExampleAudio ? example.play : undefined}
                 highlights={highlights}
                 phrase={phrase.phrase}
+                translationHighlight={sense.example_ja_highlight}
               />
             )
           })}

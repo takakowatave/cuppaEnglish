@@ -1,0 +1,9250 @@
+[
+{
+"id": "f445ebdb-42ac-4b3a-b813-a66cac5582b0",
+"kind": "headword"
+},
+{
+"id": "f445ebdb-42ac-4b3a-b813-a66cac5582b0",
+"kind": "example"
+},
+{
+"id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
+"kind": "headword"
+},
+{
+"id": "484b178a-501c-4dcd-98ff-ac4cf224ae18",
+"kind": "example"
+},
+{
+"id": "ce4be844-832d-42fd-88d7-14b975de7c02",
+"kind": "headword"
+},
+{
+"id": "ce4be844-832d-42fd-88d7-14b975de7c02",
+"kind": "example"
+},
+{
+"id": "65c29e30-7350-48d6-a163-3e15155429fe",
+"kind": "headword"
+},
+{
+"id": "65c29e30-7350-48d6-a163-3e15155429fe",
+"kind": "example"
+},
+{
+"id": "d72d8e09-ba48-4d5f-8a05-767cefa0d923",
+"kind": "headword"
+},
+{
+"id": "d72d8e09-ba48-4d5f-8a05-767cefa0d923",
+"kind": "example"
+},
+{
+"id": "f88b1b9d-34be-4d74-ad5b-94724614f961",
+"kind": "headword"
+},
+{
+"id": "f88b1b9d-34be-4d74-ad5b-94724614f961",
+"kind": "example"
+},
+{
+"id": "e1c8ef01-2220-4c72-8bea-6b183c97c916",
+"kind": "headword"
+},
+{
+"id": "e1c8ef01-2220-4c72-8bea-6b183c97c916",
+"kind": "example"
+},
+{
+"id": "924a3aab-b928-414e-a42c-4be95198397d",
+"kind": "headword"
+},
+{
+"id": "924a3aab-b928-414e-a42c-4be95198397d",
+"kind": "example"
+},
+{
+"id": "df2b9322-753d-4c0e-bfee-ab2e233004cc",
+"kind": "headword"
+},
+{
+"id": "df2b9322-753d-4c0e-bfee-ab2e233004cc",
+"kind": "example"
+},
+{
+"id": "906b1b27-38a6-4b56-8ab3-204c85747419",
+"kind": "headword"
+},
+{
+"id": "906b1b27-38a6-4b56-8ab3-204c85747419",
+"kind": "example"
+},
+{
+"id": "9829f48f-53dd-4251-91e3-bc38f175ac3c",
+"kind": "headword"
+},
+{
+"id": "9829f48f-53dd-4251-91e3-bc38f175ac3c",
+"kind": "example"
+},
+{
+"id": "c1ec67e9-bda6-4828-afc3-34bef2eef62b",
+"kind": "headword"
+},
+{
+"id": "c1ec67e9-bda6-4828-afc3-34bef2eef62b",
+"kind": "example"
+},
+{
+"id": "916c75d7-8ab4-41c7-89e7-48b4ee1608da",
+"kind": "headword"
+},
+{
+"id": "916c75d7-8ab4-41c7-89e7-48b4ee1608da",
+"kind": "example"
+},
+{
+"id": "530c42e9-dee8-4345-9329-9d39485053db",
+"kind": "headword"
+},
+{
+"id": "530c42e9-dee8-4345-9329-9d39485053db",
+"kind": "example"
+},
+{
+"id": "c7628e5c-f70a-4f9d-aae5-c286425fc4d3",
+"kind": "headword"
+},
+{
+"id": "c7628e5c-f70a-4f9d-aae5-c286425fc4d3",
+"kind": "example"
+},
+{
+"id": "3fb6650d-eb8b-407f-a6e9-0c67f6596b17",
+"kind": "headword"
+},
+{
+"id": "3fb6650d-eb8b-407f-a6e9-0c67f6596b17",
+"kind": "example"
+},
+{
+"id": "77e1d6d7-fb62-4bf6-9703-7123171d5eb3",
+"kind": "headword"
+},
+{
+"id": "77e1d6d7-fb62-4bf6-9703-7123171d5eb3",
+"kind": "example"
+},
+{
+"id": "c192df4e-52c9-41cf-8821-a37423dc730a",
+"kind": "headword"
+},
+{
+"id": "c192df4e-52c9-41cf-8821-a37423dc730a",
+"kind": "example"
+},
+{
+"id": "6d82c66d-466d-4eda-9b38-9648071a46cc",
+"kind": "headword"
+},
+{
+"id": "6d82c66d-466d-4eda-9b38-9648071a46cc",
+"kind": "example"
+},
+{
+"id": "2aae9136-8165-45e6-89a9-4c15993b37bb",
+"kind": "headword"
+},
+{
+"id": "2aae9136-8165-45e6-89a9-4c15993b37bb",
+"kind": "example"
+},
+{
+"id": "c7fc8154-8c02-4fa5-a820-76e0e86d6d23",
+"kind": "headword"
+},
+{
+"id": "c7fc8154-8c02-4fa5-a820-76e0e86d6d23",
+"kind": "example"
+},
+{
+"id": "7a1d372d-f16f-4bbd-b5e6-b310ad7fc12e",
+"kind": "headword"
+},
+{
+"id": "7a1d372d-f16f-4bbd-b5e6-b310ad7fc12e",
+"kind": "example"
+},
+{
+"id": "ce6391c0-118b-4135-828d-555a302036b1",
+"kind": "headword"
+},
+{
+"id": "ce6391c0-118b-4135-828d-555a302036b1",
+"kind": "example"
+},
+{
+"id": "19121759-86d0-4181-af6e-6c91887cd0f2",
+"kind": "headword"
+},
+{
+"id": "19121759-86d0-4181-af6e-6c91887cd0f2",
+"kind": "example"
+},
+{
+"id": "86ed87b0-c644-4586-867b-d794c1227ade",
+"kind": "headword"
+},
+{
+"id": "86ed87b0-c644-4586-867b-d794c1227ade",
+"kind": "example"
+},
+{
+"id": "3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae",
+"kind": "headword"
+},
+{
+"id": "3d1b2a06-c8f0-4b16-8073-be5fd4fbb8ae",
+"kind": "example"
+},
+{
+"id": "81ca5116-f053-42b2-8148-61ab50cbb349",
+"kind": "headword"
+},
+{
+"id": "81ca5116-f053-42b2-8148-61ab50cbb349",
+"kind": "example"
+},
+{
+"id": "559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d",
+"kind": "headword"
+},
+{
+"id": "559fcdcf-fb64-4c6d-994b-1c2ce9c6ee6d",
+"kind": "example"
+},
+{
+"id": "7989a402-4f8b-4c04-a69b-5baa2721b838",
+"kind": "headword"
+},
+{
+"id": "7989a402-4f8b-4c04-a69b-5baa2721b838",
+"kind": "example"
+},
+{
+"id": "b69edcd4-33f2-4f00-ab22-b2e730735dda",
+"kind": "headword"
+},
+{
+"id": "b69edcd4-33f2-4f00-ab22-b2e730735dda",
+"kind": "example"
+},
+{
+"id": "d104a34d-bd57-4c66-95e9-0abf8a497da8",
+"kind": "headword"
+},
+{
+"id": "d104a34d-bd57-4c66-95e9-0abf8a497da8",
+"kind": "example"
+},
+{
+"id": "27804114-2a18-4e3a-9944-60e7c34893ea",
+"kind": "headword"
+},
+{
+"id": "27804114-2a18-4e3a-9944-60e7c34893ea",
+"kind": "example"
+},
+{
+"id": "8449ef36-f172-4685-a190-a0f72a4a452f",
+"kind": "headword"
+},
+{
+"id": "8449ef36-f172-4685-a190-a0f72a4a452f",
+"kind": "example"
+},
+{
+"id": "3c07033a-1ced-4388-8c54-43b2fcb5f15d",
+"kind": "headword"
+},
+{
+"id": "3c07033a-1ced-4388-8c54-43b2fcb5f15d",
+"kind": "example"
+},
+{
+"id": "62b4f40b-ed64-4dca-a1cd-ddd3103b4b01",
+"kind": "headword"
+},
+{
+"id": "62b4f40b-ed64-4dca-a1cd-ddd3103b4b01",
+"kind": "example"
+},
+{
+"id": "6dc18e32-4479-4089-a67c-6e7ac3684e77",
+"kind": "headword"
+},
+{
+"id": "6dc18e32-4479-4089-a67c-6e7ac3684e77",
+"kind": "example"
+},
+{
+"id": "f44e5cd4-523c-4cc9-b7fa-6bf6d1441bda",
+"kind": "headword"
+},
+{
+"id": "f44e5cd4-523c-4cc9-b7fa-6bf6d1441bda",
+"kind": "example"
+},
+{
+"id": "411b0feb-aaf6-434f-91f3-0bbeef886a26",
+"kind": "headword"
+},
+{
+"id": "411b0feb-aaf6-434f-91f3-0bbeef886a26",
+"kind": "example"
+},
+{
+"id": "c6a332f3-059d-4406-9b0f-26fddabce0d1",
+"kind": "headword"
+},
+{
+"id": "c6a332f3-059d-4406-9b0f-26fddabce0d1",
+"kind": "example"
+},
+{
+"id": "13461e30-40f3-4faa-9029-af5e785f5b36",
+"kind": "headword"
+},
+{
+"id": "13461e30-40f3-4faa-9029-af5e785f5b36",
+"kind": "example"
+},
+{
+"id": "1cdaf17c-6861-4615-9911-5cc7590ecca3",
+"kind": "headword"
+},
+{
+"id": "1cdaf17c-6861-4615-9911-5cc7590ecca3",
+"kind": "example"
+},
+{
+"id": "4aebbcfa-6322-4def-9932-228b67208447",
+"kind": "headword"
+},
+{
+"id": "4aebbcfa-6322-4def-9932-228b67208447",
+"kind": "example"
+},
+{
+"id": "bcd8e361-acdb-40a3-8e83-fb8a4db3c87e",
+"kind": "headword"
+},
+{
+"id": "bcd8e361-acdb-40a3-8e83-fb8a4db3c87e",
+"kind": "example"
+},
+{
+"id": "133de761-9dcd-42c0-8411-1e6793b72eb4",
+"kind": "headword"
+},
+{
+"id": "133de761-9dcd-42c0-8411-1e6793b72eb4",
+"kind": "example"
+},
+{
+"id": "3f116ecf-008c-4830-b721-11043d67e4b2",
+"kind": "headword"
+},
+{
+"id": "3f116ecf-008c-4830-b721-11043d67e4b2",
+"kind": "example"
+},
+{
+"id": "ad6eb64b-0b12-40eb-9d01-855e8f04255c",
+"kind": "headword"
+},
+{
+"id": "ad6eb64b-0b12-40eb-9d01-855e8f04255c",
+"kind": "example"
+},
+{
+"id": "62c753d0-1526-41bb-b49e-4a048ac4c731",
+"kind": "headword"
+},
+{
+"id": "62c753d0-1526-41bb-b49e-4a048ac4c731",
+"kind": "example"
+},
+{
+"id": "39b86274-b530-4ed5-8b84-711dd3f79e32",
+"kind": "headword"
+},
+{
+"id": "39b86274-b530-4ed5-8b84-711dd3f79e32",
+"kind": "example"
+},
+{
+"id": "8b80068f-a1e1-4892-b6a2-ab2d83036f69",
+"kind": "headword"
+},
+{
+"id": "8b80068f-a1e1-4892-b6a2-ab2d83036f69",
+"kind": "example"
+},
+{
+"id": "1d91f1d3-e11b-4754-bd24-ad447b5e53ef",
+"kind": "headword"
+},
+{
+"id": "1d91f1d3-e11b-4754-bd24-ad447b5e53ef",
+"kind": "example"
+},
+{
+"id": "d4013ee7-f4ea-46c8-8f1a-b9c8b771b537",
+"kind": "headword"
+},
+{
+"id": "d4013ee7-f4ea-46c8-8f1a-b9c8b771b537",
+"kind": "example"
+},
+{
+"id": "66584b89-7f6b-41be-8674-491cda9653a9",
+"kind": "headword"
+},
+{
+"id": "66584b89-7f6b-41be-8674-491cda9653a9",
+"kind": "example"
+},
+{
+"id": "f3010900-88a1-4e20-baa2-e8d3c9ff2df0",
+"kind": "headword"
+},
+{
+"id": "f3010900-88a1-4e20-baa2-e8d3c9ff2df0",
+"kind": "example"
+},
+{
+"id": "cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6",
+"kind": "headword"
+},
+{
+"id": "cf0ae57f-b7b7-47b3-89d4-b2f03d079fb6",
+"kind": "example"
+},
+{
+"id": "b78b2175-163b-45ee-a98d-d461519128fd",
+"kind": "headword"
+},
+{
+"id": "b78b2175-163b-45ee-a98d-d461519128fd",
+"kind": "example"
+},
+{
+"id": "f17adf26-2764-483d-8ce8-84512c2a014f",
+"kind": "headword"
+},
+{
+"id": "f17adf26-2764-483d-8ce8-84512c2a014f",
+"kind": "example"
+},
+{
+"id": "aa338f23-63a2-4597-ac75-7b2c841b7d16",
+"kind": "headword"
+},
+{
+"id": "aa338f23-63a2-4597-ac75-7b2c841b7d16",
+"kind": "example"
+},
+{
+"id": "76183445-1236-4782-b8bd-a2dc3dbca65f",
+"kind": "headword"
+},
+{
+"id": "76183445-1236-4782-b8bd-a2dc3dbca65f",
+"kind": "example"
+},
+{
+"id": "afee68fc-3874-4d9e-b82a-eb39663f8c1b",
+"kind": "headword"
+},
+{
+"id": "afee68fc-3874-4d9e-b82a-eb39663f8c1b",
+"kind": "example"
+},
+{
+"id": "95cea5b5-4748-4f66-8cc4-62e268a4e791",
+"kind": "headword"
+},
+{
+"id": "95cea5b5-4748-4f66-8cc4-62e268a4e791",
+"kind": "example"
+},
+{
+"id": "16476005-d7ed-4ac0-8055-1685f74ee352",
+"kind": "headword"
+},
+{
+"id": "16476005-d7ed-4ac0-8055-1685f74ee352",
+"kind": "example"
+},
+{
+"id": "f96d7d75-6124-4509-a338-af6412fbb72b",
+"kind": "headword"
+},
+{
+"id": "f96d7d75-6124-4509-a338-af6412fbb72b",
+"kind": "example"
+},
+{
+"id": "8aec7e33-7ffa-434c-9ec7-b36782a08227",
+"kind": "headword"
+},
+{
+"id": "8aec7e33-7ffa-434c-9ec7-b36782a08227",
+"kind": "example"
+},
+{
+"id": "0c1b5536-dc3c-4864-9098-be24f529cdf1",
+"kind": "headword"
+},
+{
+"id": "0c1b5536-dc3c-4864-9098-be24f529cdf1",
+"kind": "example"
+},
+{
+"id": "e4c650ea-73bc-4efe-a934-d068e12ef120",
+"kind": "headword"
+},
+{
+"id": "e4c650ea-73bc-4efe-a934-d068e12ef120",
+"kind": "example"
+},
+{
+"id": "66d1ec24-c07b-4c1b-80ca-419741023ba0",
+"kind": "headword"
+},
+{
+"id": "66d1ec24-c07b-4c1b-80ca-419741023ba0",
+"kind": "example"
+},
+{
+"id": "e2364c35-6be6-4e43-9491-5866777d8e7b",
+"kind": "headword"
+},
+{
+"id": "e2364c35-6be6-4e43-9491-5866777d8e7b",
+"kind": "example"
+},
+{
+"id": "db3f4465-1499-4083-a391-31e74080b182",
+"kind": "headword"
+},
+{
+"id": "db3f4465-1499-4083-a391-31e74080b182",
+"kind": "example"
+},
+{
+"id": "3df0dbcc-99a4-4542-a047-be375fd00d5f",
+"kind": "headword"
+},
+{
+"id": "3df0dbcc-99a4-4542-a047-be375fd00d5f",
+"kind": "example"
+},
+{
+"id": "d6581987-4020-45fe-affd-e33019b0f38c",
+"kind": "headword"
+},
+{
+"id": "d6581987-4020-45fe-affd-e33019b0f38c",
+"kind": "example"
+},
+{
+"id": "750b8e01-93e5-4502-aeb6-7f19731b6836",
+"kind": "headword"
+},
+{
+"id": "750b8e01-93e5-4502-aeb6-7f19731b6836",
+"kind": "example"
+},
+{
+"id": "803aaa60-e37c-436a-8365-448ef6655dfc",
+"kind": "headword"
+},
+{
+"id": "803aaa60-e37c-436a-8365-448ef6655dfc",
+"kind": "example"
+},
+{
+"id": "1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209",
+"kind": "headword"
+},
+{
+"id": "1bd0029e-6a3c-4625-a9ff-f5a3c3ef2209",
+"kind": "example"
+},
+{
+"id": "71c0590a-fc9f-4aa9-ba3a-3571035d8f90",
+"kind": "headword"
+},
+{
+"id": "71c0590a-fc9f-4aa9-ba3a-3571035d8f90",
+"kind": "example"
+},
+{
+"id": "2c8b39c6-f647-4ef7-a699-ebec80316526",
+"kind": "headword"
+},
+{
+"id": "2c8b39c6-f647-4ef7-a699-ebec80316526",
+"kind": "example"
+},
+{
+"id": "2589be90-3425-4c80-a0e9-e35b035bdbaf",
+"kind": "headword"
+},
+{
+"id": "2589be90-3425-4c80-a0e9-e35b035bdbaf",
+"kind": "example"
+},
+{
+"id": "e7d873c3-43f9-4956-a03d-d05a4b2034ff",
+"kind": "headword"
+},
+{
+"id": "e7d873c3-43f9-4956-a03d-d05a4b2034ff",
+"kind": "example"
+},
+{
+"id": "d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d",
+"kind": "headword"
+},
+{
+"id": "d2294d43-9a90-4ef2-b4e5-4dc3b35ec28d",
+"kind": "example"
+},
+{
+"id": "f54b9006-0509-4d11-8a0c-85b1f9f98749",
+"kind": "headword"
+},
+{
+"id": "f54b9006-0509-4d11-8a0c-85b1f9f98749",
+"kind": "example"
+},
+{
+"id": "d95a8510-2e41-4041-a62d-b6818d875f9f",
+"kind": "headword"
+},
+{
+"id": "d95a8510-2e41-4041-a62d-b6818d875f9f",
+"kind": "example"
+},
+{
+"id": "645bd93c-2042-4969-b310-3b8569dfa87f",
+"kind": "headword"
+},
+{
+"id": "645bd93c-2042-4969-b310-3b8569dfa87f",
+"kind": "example"
+},
+{
+"id": "e9956082-b98a-44cd-a899-b58f47d6be9a",
+"kind": "headword"
+},
+{
+"id": "e9956082-b98a-44cd-a899-b58f47d6be9a",
+"kind": "example"
+},
+{
+"id": "5f7015be-1026-4ebe-b790-ea89cf70c5ea",
+"kind": "headword"
+},
+{
+"id": "5f7015be-1026-4ebe-b790-ea89cf70c5ea",
+"kind": "example"
+},
+{
+"id": "09c88785-772a-4f63-b4ff-b10b7879438f",
+"kind": "headword"
+},
+{
+"id": "09c88785-772a-4f63-b4ff-b10b7879438f",
+"kind": "example"
+},
+{
+"id": "db3aea73-4dbc-44e1-bbe0-237ddb95cae2",
+"kind": "headword"
+},
+{
+"id": "db3aea73-4dbc-44e1-bbe0-237ddb95cae2",
+"kind": "example"
+},
+{
+"id": "4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191",
+"kind": "headword"
+},
+{
+"id": "4ac1aacf-7b6b-4cde-b4e3-fd0be0ae6191",
+"kind": "example"
+},
+{
+"id": "593e678d-c922-4c07-aa00-c175f37b60cf",
+"kind": "headword"
+},
+{
+"id": "593e678d-c922-4c07-aa00-c175f37b60cf",
+"kind": "example"
+},
+{
+"id": "b50ae7f8-7dbc-4cb6-af91-8f8619529ba7",
+"kind": "headword"
+},
+{
+"id": "b50ae7f8-7dbc-4cb6-af91-8f8619529ba7",
+"kind": "example"
+},
+{
+"id": "8576cfca-7770-4122-aaab-417d4328a480",
+"kind": "headword"
+},
+{
+"id": "8576cfca-7770-4122-aaab-417d4328a480",
+"kind": "example"
+},
+{
+"id": "adc669f3-6411-4599-9fee-60787e79837d",
+"kind": "headword"
+},
+{
+"id": "adc669f3-6411-4599-9fee-60787e79837d",
+"kind": "example"
+},
+{
+"id": "baa8e7b9-fb9d-4e33-86e7-4e8add2f3275",
+"kind": "headword"
+},
+{
+"id": "baa8e7b9-fb9d-4e33-86e7-4e8add2f3275",
+"kind": "example"
+},
+{
+"id": "2c669580-b441-45f9-86f1-23f3877ce7f8",
+"kind": "headword"
+},
+{
+"id": "2c669580-b441-45f9-86f1-23f3877ce7f8",
+"kind": "example"
+},
+{
+"id": "07f494e6-7f84-4f1c-a77e-89268c30c9ee",
+"kind": "headword"
+},
+{
+"id": "07f494e6-7f84-4f1c-a77e-89268c30c9ee",
+"kind": "example"
+},
+{
+"id": "11a3dab2-eee1-45e5-8766-e2a09a2ad1ee",
+"kind": "headword"
+},
+{
+"id": "11a3dab2-eee1-45e5-8766-e2a09a2ad1ee",
+"kind": "example"
+},
+{
+"id": "ad0e67c7-7f79-45a8-8956-e937deba3f98",
+"kind": "headword"
+},
+{
+"id": "ad0e67c7-7f79-45a8-8956-e937deba3f98",
+"kind": "example"
+},
+{
+"id": "bc0d6dd7-9018-42de-9f61-4f7b2dfe8bff",
+"kind": "headword"
+},
+{
+"id": "bc0d6dd7-9018-42de-9f61-4f7b2dfe8bff",
+"kind": "example"
+},
+{
+"id": "afdcb82e-f653-47c6-a8dc-19501e19c60f",
+"kind": "headword"
+},
+{
+"id": "afdcb82e-f653-47c6-a8dc-19501e19c60f",
+"kind": "example"
+},
+{
+"id": "19e5a3d5-2393-4a1d-84bc-53f32f4d1640",
+"kind": "headword"
+},
+{
+"id": "19e5a3d5-2393-4a1d-84bc-53f32f4d1640",
+"kind": "example"
+},
+{
+"id": "efccda23-1cf9-48b4-b6ea-e6c90e2f6e52",
+"kind": "headword"
+},
+{
+"id": "efccda23-1cf9-48b4-b6ea-e6c90e2f6e52",
+"kind": "example"
+},
+{
+"id": "e74bc4c5-713d-4371-a843-4558a216561f",
+"kind": "headword"
+},
+{
+"id": "e74bc4c5-713d-4371-a843-4558a216561f",
+"kind": "example"
+},
+{
+"id": "f17a9d0b-dcb8-4f92-b976-55824238236c",
+"kind": "headword"
+},
+{
+"id": "f17a9d0b-dcb8-4f92-b976-55824238236c",
+"kind": "example"
+},
+{
+"id": "f8ca309d-3753-48d4-bd5d-a779cf33e2f4",
+"kind": "headword"
+},
+{
+"id": "f8ca309d-3753-48d4-bd5d-a779cf33e2f4",
+"kind": "example"
+},
+{
+"id": "6a6d0165-4bf8-4acd-b476-fc9891847d5a",
+"kind": "headword"
+},
+{
+"id": "6a6d0165-4bf8-4acd-b476-fc9891847d5a",
+"kind": "example"
+},
+{
+"id": "34dc8ed5-0fd4-4c91-8a82-394b88a5c857",
+"kind": "headword"
+},
+{
+"id": "34dc8ed5-0fd4-4c91-8a82-394b88a5c857",
+"kind": "example"
+},
+{
+"id": "6603e4f8-4e86-4775-87b2-90a0ae7e114c",
+"kind": "headword"
+},
+{
+"id": "6603e4f8-4e86-4775-87b2-90a0ae7e114c",
+"kind": "example"
+},
+{
+"id": "16ba32e1-e4b2-4ed6-b59e-9d882929e677",
+"kind": "headword"
+},
+{
+"id": "16ba32e1-e4b2-4ed6-b59e-9d882929e677",
+"kind": "example"
+},
+{
+"id": "f6c6d09a-1d27-43e3-87ed-5f5a34027b3a",
+"kind": "headword"
+},
+{
+"id": "f6c6d09a-1d27-43e3-87ed-5f5a34027b3a",
+"kind": "example"
+},
+{
+"id": "7e46c4f3-1708-41b1-970c-1064ba0e8469",
+"kind": "headword"
+},
+{
+"id": "7e46c4f3-1708-41b1-970c-1064ba0e8469",
+"kind": "example"
+},
+{
+"id": "daef761a-e9e7-4cc9-8a30-9530d5906bc4",
+"kind": "headword"
+},
+{
+"id": "daef761a-e9e7-4cc9-8a30-9530d5906bc4",
+"kind": "example"
+},
+{
+"id": "b0df21ed-2c1d-446b-bef2-3df2d8775692",
+"kind": "headword"
+},
+{
+"id": "b0df21ed-2c1d-446b-bef2-3df2d8775692",
+"kind": "example"
+},
+{
+"id": "0ac52554-61e7-4137-9b8c-fd266714403d",
+"kind": "headword"
+},
+{
+"id": "0ac52554-61e7-4137-9b8c-fd266714403d",
+"kind": "example"
+},
+{
+"id": "4b8c38c3-ccad-41cd-9162-6837d90f2891",
+"kind": "headword"
+},
+{
+"id": "4b8c38c3-ccad-41cd-9162-6837d90f2891",
+"kind": "example"
+},
+{
+"id": "e152d3a8-1fad-44d0-bb77-66e818630e72",
+"kind": "headword"
+},
+{
+"id": "e152d3a8-1fad-44d0-bb77-66e818630e72",
+"kind": "example"
+},
+{
+"id": "0098bf52-2415-4139-8e15-0ef26f6fb9bc",
+"kind": "headword"
+},
+{
+"id": "0098bf52-2415-4139-8e15-0ef26f6fb9bc",
+"kind": "example"
+},
+{
+"id": "fca5ab88-fa1a-446b-9067-fd03635d0869",
+"kind": "headword"
+},
+{
+"id": "fca5ab88-fa1a-446b-9067-fd03635d0869",
+"kind": "example"
+},
+{
+"id": "9c65d02f-d77f-4271-b157-9431491424dc",
+"kind": "headword"
+},
+{
+"id": "9c65d02f-d77f-4271-b157-9431491424dc",
+"kind": "example"
+},
+{
+"id": "a179d7c1-d946-43da-88ef-f07cd61ff489",
+"kind": "headword"
+},
+{
+"id": "a179d7c1-d946-43da-88ef-f07cd61ff489",
+"kind": "example"
+},
+{
+"id": "5a678872-3497-47af-888c-e2bd57193314",
+"kind": "headword"
+},
+{
+"id": "5a678872-3497-47af-888c-e2bd57193314",
+"kind": "example"
+},
+{
+"id": "7ee8f0d4-6b8f-49cc-a6e5-887f5d35e8e3",
+"kind": "headword"
+},
+{
+"id": "7ee8f0d4-6b8f-49cc-a6e5-887f5d35e8e3",
+"kind": "example"
+},
+{
+"id": "fa514191-c3e5-4984-a54b-9846e045a1c4",
+"kind": "headword"
+},
+{
+"id": "fa514191-c3e5-4984-a54b-9846e045a1c4",
+"kind": "example"
+},
+{
+"id": "f3ba4394-15ed-4eb6-812d-b9a3b7b8a867",
+"kind": "headword"
+},
+{
+"id": "f3ba4394-15ed-4eb6-812d-b9a3b7b8a867",
+"kind": "example"
+},
+{
+"id": "fb6c881e-d621-440f-ac7e-93c27df33f8a",
+"kind": "headword"
+},
+{
+"id": "fb6c881e-d621-440f-ac7e-93c27df33f8a",
+"kind": "example"
+},
+{
+"id": "c72dc77a-cc7a-48c1-9530-0dde476ae29f",
+"kind": "headword"
+},
+{
+"id": "c72dc77a-cc7a-48c1-9530-0dde476ae29f",
+"kind": "example"
+},
+{
+"id": "7d78d827-52dc-45cb-8083-9dc8c759635d",
+"kind": "headword"
+},
+{
+"id": "7d78d827-52dc-45cb-8083-9dc8c759635d",
+"kind": "example"
+},
+{
+"id": "cfd6a4ff-ba55-44b0-abae-eb35649da529",
+"kind": "headword"
+},
+{
+"id": "cfd6a4ff-ba55-44b0-abae-eb35649da529",
+"kind": "example"
+},
+{
+"id": "128c93ae-4edd-4e2b-96f4-f31a78a90ff0",
+"kind": "headword"
+},
+{
+"id": "128c93ae-4edd-4e2b-96f4-f31a78a90ff0",
+"kind": "example"
+},
+{
+"id": "f5815d42-5779-4529-81db-3211922e7d07",
+"kind": "headword"
+},
+{
+"id": "f5815d42-5779-4529-81db-3211922e7d07",
+"kind": "example"
+},
+{
+"id": "7dbb9bdf-f61a-4cc3-89bd-3aee210b1271",
+"kind": "headword"
+},
+{
+"id": "7dbb9bdf-f61a-4cc3-89bd-3aee210b1271",
+"kind": "example"
+},
+{
+"id": "9dac942a-ea9b-4af3-b60b-33d2a0385a98",
+"kind": "headword"
+},
+{
+"id": "9dac942a-ea9b-4af3-b60b-33d2a0385a98",
+"kind": "example"
+},
+{
+"id": "30a3eb57-f3c6-415b-9e5d-11bba10f11b1",
+"kind": "headword"
+},
+{
+"id": "30a3eb57-f3c6-415b-9e5d-11bba10f11b1",
+"kind": "example"
+},
+{
+"id": "a194daf7-406d-44d6-80dd-8adca4812410",
+"kind": "headword"
+},
+{
+"id": "a194daf7-406d-44d6-80dd-8adca4812410",
+"kind": "example"
+},
+{
+"id": "2d9791a4-bc84-48de-810a-2fe8f7427f94",
+"kind": "headword"
+},
+{
+"id": "2d9791a4-bc84-48de-810a-2fe8f7427f94",
+"kind": "example"
+},
+{
+"id": "ca2a34d7-1bae-4094-af09-2bfe4d69e045",
+"kind": "headword"
+},
+{
+"id": "ca2a34d7-1bae-4094-af09-2bfe4d69e045",
+"kind": "example"
+},
+{
+"id": "81efcfaf-b082-42a2-8b29-eeadbfe56167",
+"kind": "headword"
+},
+{
+"id": "81efcfaf-b082-42a2-8b29-eeadbfe56167",
+"kind": "example"
+},
+{
+"id": "38160908-ace8-4924-93a3-eac849d38b3b",
+"kind": "headword"
+},
+{
+"id": "38160908-ace8-4924-93a3-eac849d38b3b",
+"kind": "example"
+},
+{
+"id": "34e53bbd-295c-4406-952b-cab56ca7279b",
+"kind": "headword"
+},
+{
+"id": "34e53bbd-295c-4406-952b-cab56ca7279b",
+"kind": "example"
+},
+{
+"id": "97b651ed-1024-41aa-9923-7188b2efbfb3",
+"kind": "headword"
+},
+{
+"id": "97b651ed-1024-41aa-9923-7188b2efbfb3",
+"kind": "example"
+},
+{
+"id": "bc2f7287-83ca-4baa-9e11-dc18d38ffce4",
+"kind": "headword"
+},
+{
+"id": "bc2f7287-83ca-4baa-9e11-dc18d38ffce4",
+"kind": "example"
+},
+{
+"id": "3fff86dd-e042-43f9-8cd4-82318475a310",
+"kind": "headword"
+},
+{
+"id": "3fff86dd-e042-43f9-8cd4-82318475a310",
+"kind": "example"
+},
+{
+"id": "f34d9f62-6ada-4e48-a9a5-381b6efae7bc",
+"kind": "headword"
+},
+{
+"id": "f34d9f62-6ada-4e48-a9a5-381b6efae7bc",
+"kind": "example"
+},
+{
+"id": "67105457-627e-4ba8-b35b-0d681cfb22b7",
+"kind": "headword"
+},
+{
+"id": "67105457-627e-4ba8-b35b-0d681cfb22b7",
+"kind": "example"
+},
+{
+"id": "8ca80684-3027-42b6-9335-a5cdd828b14b",
+"kind": "headword"
+},
+{
+"id": "8ca80684-3027-42b6-9335-a5cdd828b14b",
+"kind": "example"
+},
+{
+"id": "7cdeffb7-8e77-4d2a-84a6-3f191d46e2ba",
+"kind": "headword"
+},
+{
+"id": "7cdeffb7-8e77-4d2a-84a6-3f191d46e2ba",
+"kind": "example"
+},
+{
+"id": "0147426d-f25a-42d8-9e5d-929ac45c9ebe",
+"kind": "headword"
+},
+{
+"id": "0147426d-f25a-42d8-9e5d-929ac45c9ebe",
+"kind": "example"
+},
+{
+"id": "2182f986-f002-4d59-abd7-cf82eb37d5a6",
+"kind": "headword"
+},
+{
+"id": "2182f986-f002-4d59-abd7-cf82eb37d5a6",
+"kind": "example"
+},
+{
+"id": "d7e31154-c5b3-4dfb-a6f3-cefaf20d9442",
+"kind": "headword"
+},
+{
+"id": "d7e31154-c5b3-4dfb-a6f3-cefaf20d9442",
+"kind": "example"
+},
+{
+"id": "5f6d7478-3b53-4833-b485-3c12a37e367c",
+"kind": "headword"
+},
+{
+"id": "5f6d7478-3b53-4833-b485-3c12a37e367c",
+"kind": "example"
+},
+{
+"id": "a2b7dfa0-5647-4ebd-ac71-ae8e7ab5f305",
+"kind": "headword"
+},
+{
+"id": "a2b7dfa0-5647-4ebd-ac71-ae8e7ab5f305",
+"kind": "example"
+},
+{
+"id": "e22e1750-d039-4fbe-997a-f74ee59fea0e",
+"kind": "headword"
+},
+{
+"id": "e22e1750-d039-4fbe-997a-f74ee59fea0e",
+"kind": "example"
+},
+{
+"id": "2d2517fc-3cf0-4556-9b9b-639b5bb0e3d2",
+"kind": "headword"
+},
+{
+"id": "2d2517fc-3cf0-4556-9b9b-639b5bb0e3d2",
+"kind": "example"
+},
+{
+"id": "00a928f5-6721-442e-b9d9-73342f84a26b",
+"kind": "headword"
+},
+{
+"id": "00a928f5-6721-442e-b9d9-73342f84a26b",
+"kind": "example"
+},
+{
+"id": "c9a87990-828b-4d59-8e5c-26f30e2cd096",
+"kind": "headword"
+},
+{
+"id": "c9a87990-828b-4d59-8e5c-26f30e2cd096",
+"kind": "example"
+},
+{
+"id": "6d5b22e1-3cdf-42e4-9b90-f827c87af2f5",
+"kind": "headword"
+},
+{
+"id": "6d5b22e1-3cdf-42e4-9b90-f827c87af2f5",
+"kind": "example"
+},
+{
+"id": "fb8d9026-b155-4c23-89e7-9a036d81da98",
+"kind": "headword"
+},
+{
+"id": "fb8d9026-b155-4c23-89e7-9a036d81da98",
+"kind": "example"
+},
+{
+"id": "1305ea3e-9f9f-46b5-8c6c-3b23bfcef1fa",
+"kind": "headword"
+},
+{
+"id": "1305ea3e-9f9f-46b5-8c6c-3b23bfcef1fa",
+"kind": "example"
+},
+{
+"id": "5cbc27b2-fc16-421f-aad7-199a9699cfb0",
+"kind": "headword"
+},
+{
+"id": "5cbc27b2-fc16-421f-aad7-199a9699cfb0",
+"kind": "example"
+},
+{
+"id": "dacd099a-0505-4ba7-a995-5ebf32db3e39",
+"kind": "headword"
+},
+{
+"id": "dacd099a-0505-4ba7-a995-5ebf32db3e39",
+"kind": "example"
+},
+{
+"id": "d41aef6c-74e4-47d7-8bb9-0c025bf0a8b5",
+"kind": "headword"
+},
+{
+"id": "d41aef6c-74e4-47d7-8bb9-0c025bf0a8b5",
+"kind": "example"
+},
+{
+"id": "4ff21e7c-ce97-4704-8998-b54de733dee3",
+"kind": "headword"
+},
+{
+"id": "4ff21e7c-ce97-4704-8998-b54de733dee3",
+"kind": "example"
+},
+{
+"id": "a3cf170a-1615-40eb-b78c-1a141a0ad227",
+"kind": "headword"
+},
+{
+"id": "a3cf170a-1615-40eb-b78c-1a141a0ad227",
+"kind": "example"
+},
+{
+"id": "af55bb70-d678-4cc2-83b1-31b1d3e512d2",
+"kind": "headword"
+},
+{
+"id": "af55bb70-d678-4cc2-83b1-31b1d3e512d2",
+"kind": "example"
+},
+{
+"id": "2fc885f7-5a08-4bd0-8609-07d00bedee18",
+"kind": "headword"
+},
+{
+"id": "2fc885f7-5a08-4bd0-8609-07d00bedee18",
+"kind": "example"
+},
+{
+"id": "b1eb2053-ec88-4bfb-8ea3-7c54e769e1d3",
+"kind": "headword"
+},
+{
+"id": "b1eb2053-ec88-4bfb-8ea3-7c54e769e1d3",
+"kind": "example"
+},
+{
+"id": "cc60e29d-8a53-4f7a-acd5-5a22f653cb64",
+"kind": "headword"
+},
+{
+"id": "cc60e29d-8a53-4f7a-acd5-5a22f653cb64",
+"kind": "example"
+},
+{
+"id": "8b1d0ae6-e808-43a7-bb48-9908a635b7d2",
+"kind": "headword"
+},
+{
+"id": "8b1d0ae6-e808-43a7-bb48-9908a635b7d2",
+"kind": "example"
+},
+{
+"id": "7e2196e3-8624-43ee-bc94-583fbb9d61a1",
+"kind": "headword"
+},
+{
+"id": "7e2196e3-8624-43ee-bc94-583fbb9d61a1",
+"kind": "example"
+},
+{
+"id": "b1707715-f205-4dc6-abac-e831c67e245f",
+"kind": "headword"
+},
+{
+"id": "b1707715-f205-4dc6-abac-e831c67e245f",
+"kind": "example"
+},
+{
+"id": "042a465b-af51-4489-aceb-62500b1367d7",
+"kind": "headword"
+},
+{
+"id": "042a465b-af51-4489-aceb-62500b1367d7",
+"kind": "example"
+},
+{
+"id": "72e05ef8-e938-45a3-ad0e-82d8f5426d6c",
+"kind": "headword"
+},
+{
+"id": "72e05ef8-e938-45a3-ad0e-82d8f5426d6c",
+"kind": "example"
+},
+{
+"id": "943e612a-691e-4030-a715-98fe88314a80",
+"kind": "headword"
+},
+{
+"id": "943e612a-691e-4030-a715-98fe88314a80",
+"kind": "example"
+},
+{
+"id": "14db574a-d719-49f9-b398-39062b19c069",
+"kind": "headword"
+},
+{
+"id": "14db574a-d719-49f9-b398-39062b19c069",
+"kind": "example"
+},
+{
+"id": "bb63eb91-4740-41c4-8855-e5dc138b2852",
+"kind": "headword"
+},
+{
+"id": "bb63eb91-4740-41c4-8855-e5dc138b2852",
+"kind": "example"
+},
+{
+"id": "1acff3cb-ca5d-45a9-8fec-6a7ae8039de5",
+"kind": "headword"
+},
+{
+"id": "1acff3cb-ca5d-45a9-8fec-6a7ae8039de5",
+"kind": "example"
+},
+{
+"id": "f22f2756-53f0-417d-bd44-bc6ba7c92568",
+"kind": "headword"
+},
+{
+"id": "f22f2756-53f0-417d-bd44-bc6ba7c92568",
+"kind": "example"
+},
+{
+"id": "e9e8de01-8127-41ff-943a-2b56ad7c548a",
+"kind": "headword"
+},
+{
+"id": "e9e8de01-8127-41ff-943a-2b56ad7c548a",
+"kind": "example"
+},
+{
+"id": "d7b3cf65-e64e-4437-a537-f90d7b14342e",
+"kind": "headword"
+},
+{
+"id": "d7b3cf65-e64e-4437-a537-f90d7b14342e",
+"kind": "example"
+},
+{
+"id": "90ad2d60-34f3-4f7a-b3ff-7da15f1fc2d3",
+"kind": "headword"
+},
+{
+"id": "90ad2d60-34f3-4f7a-b3ff-7da15f1fc2d3",
+"kind": "example"
+},
+{
+"id": "df3f9bcc-153a-4a44-8d01-c3ce99a28856",
+"kind": "headword"
+},
+{
+"id": "df3f9bcc-153a-4a44-8d01-c3ce99a28856",
+"kind": "example"
+},
+{
+"id": "aed54d1a-3732-4c5c-b5db-042a5881d878",
+"kind": "headword"
+},
+{
+"id": "aed54d1a-3732-4c5c-b5db-042a5881d878",
+"kind": "example"
+},
+{
+"id": "baf1ac71-7694-4a7d-8ab9-280d2bd967c0",
+"kind": "headword"
+},
+{
+"id": "baf1ac71-7694-4a7d-8ab9-280d2bd967c0",
+"kind": "example"
+},
+{
+"id": "5d745230-9d7d-4170-9dfb-5504f0951b3e",
+"kind": "headword"
+},
+{
+"id": "5d745230-9d7d-4170-9dfb-5504f0951b3e",
+"kind": "example"
+},
+{
+"id": "a8d6310c-cde6-4d91-bd9f-94f4cbfce0eb",
+"kind": "headword"
+},
+{
+"id": "a8d6310c-cde6-4d91-bd9f-94f4cbfce0eb",
+"kind": "example"
+},
+{
+"id": "bcc24ec4-4e6b-4e3e-9748-485b77b62d76",
+"kind": "headword"
+},
+{
+"id": "bcc24ec4-4e6b-4e3e-9748-485b77b62d76",
+"kind": "example"
+},
+{
+"id": "69caafac-f0ed-4252-9ba7-5a5a1cc0ede5",
+"kind": "headword"
+},
+{
+"id": "69caafac-f0ed-4252-9ba7-5a5a1cc0ede5",
+"kind": "example"
+},
+{
+"id": "9be5c602-7099-45ca-b46d-aecd4f219e5a",
+"kind": "headword"
+},
+{
+"id": "9be5c602-7099-45ca-b46d-aecd4f219e5a",
+"kind": "example"
+},
+{
+"id": "8e03c743-6ae9-4f72-9041-d3276a9f2202",
+"kind": "headword"
+},
+{
+"id": "8e03c743-6ae9-4f72-9041-d3276a9f2202",
+"kind": "example"
+},
+{
+"id": "7a9a14d5-c41d-4b43-a73f-48d0f6b3b9ae",
+"kind": "headword"
+},
+{
+"id": "7a9a14d5-c41d-4b43-a73f-48d0f6b3b9ae",
+"kind": "example"
+},
+{
+"id": "a26d1d50-527e-426a-b0a2-f73bcb741a26",
+"kind": "headword"
+},
+{
+"id": "a26d1d50-527e-426a-b0a2-f73bcb741a26",
+"kind": "example"
+},
+{
+"id": "c877e876-dab8-4297-8570-719eb2df5f4a",
+"kind": "headword"
+},
+{
+"id": "c877e876-dab8-4297-8570-719eb2df5f4a",
+"kind": "example"
+},
+{
+"id": "5f2b1240-e022-4430-aad9-86de97746210",
+"kind": "headword"
+},
+{
+"id": "5f2b1240-e022-4430-aad9-86de97746210",
+"kind": "example"
+},
+{
+"id": "04b7b6fa-ea7e-455e-b8d9-54079873a7da",
+"kind": "headword"
+},
+{
+"id": "04b7b6fa-ea7e-455e-b8d9-54079873a7da",
+"kind": "example"
+},
+{
+"id": "142400f6-e368-45b1-9b21-c45d6b27535f",
+"kind": "headword"
+},
+{
+"id": "142400f6-e368-45b1-9b21-c45d6b27535f",
+"kind": "example"
+},
+{
+"id": "19603cf8-218e-409a-8567-34d95742b27a",
+"kind": "headword"
+},
+{
+"id": "19603cf8-218e-409a-8567-34d95742b27a",
+"kind": "example"
+},
+{
+"id": "a1655936-2560-4197-b995-c08e436e0117",
+"kind": "headword"
+},
+{
+"id": "a1655936-2560-4197-b995-c08e436e0117",
+"kind": "example"
+},
+{
+"id": "65ab6247-dc9a-4ed4-9560-4d52b6890343",
+"kind": "headword"
+},
+{
+"id": "65ab6247-dc9a-4ed4-9560-4d52b6890343",
+"kind": "example"
+},
+{
+"id": "6b3d19d8-36a4-44ee-b79f-cf67dd7bc304",
+"kind": "headword"
+},
+{
+"id": "6b3d19d8-36a4-44ee-b79f-cf67dd7bc304",
+"kind": "example"
+},
+{
+"id": "a6794f35-5fe8-418c-878d-d7323a5deabe",
+"kind": "headword"
+},
+{
+"id": "a6794f35-5fe8-418c-878d-d7323a5deabe",
+"kind": "example"
+},
+{
+"id": "7efb5eed-1e22-4055-8eef-16036cc89582",
+"kind": "headword"
+},
+{
+"id": "7efb5eed-1e22-4055-8eef-16036cc89582",
+"kind": "example"
+},
+{
+"id": "1649bf77-03b3-4f4e-8797-5ace98ec7a0f",
+"kind": "headword"
+},
+{
+"id": "1649bf77-03b3-4f4e-8797-5ace98ec7a0f",
+"kind": "example"
+},
+{
+"id": "9a820d62-cefa-4a41-a7b6-f1ecea36572e",
+"kind": "headword"
+},
+{
+"id": "9a820d62-cefa-4a41-a7b6-f1ecea36572e",
+"kind": "example"
+},
+{
+"id": "0b2b371a-9b11-46e5-8bd2-86cfb879625a",
+"kind": "headword"
+},
+{
+"id": "0b2b371a-9b11-46e5-8bd2-86cfb879625a",
+"kind": "example"
+},
+{
+"id": "b2bd988b-d8bc-4388-8ad3-88b5197ed821",
+"kind": "headword"
+},
+{
+"id": "b2bd988b-d8bc-4388-8ad3-88b5197ed821",
+"kind": "example"
+},
+{
+"id": "f2bd9735-dca6-4ba5-b7d8-687924996a2e",
+"kind": "headword"
+},
+{
+"id": "f2bd9735-dca6-4ba5-b7d8-687924996a2e",
+"kind": "example"
+},
+{
+"id": "ecf4a234-eab8-4780-8fc9-7238f9aa37f9",
+"kind": "headword"
+},
+{
+"id": "ecf4a234-eab8-4780-8fc9-7238f9aa37f9",
+"kind": "example"
+},
+{
+"id": "8e4e9b76-3696-4da8-95ea-7aef87b4d8e0",
+"kind": "headword"
+},
+{
+"id": "8e4e9b76-3696-4da8-95ea-7aef87b4d8e0",
+"kind": "example"
+},
+{
+"id": "fbc39425-46f5-4ad6-b2a9-66fb97e378c8",
+"kind": "headword"
+},
+{
+"id": "fbc39425-46f5-4ad6-b2a9-66fb97e378c8",
+"kind": "example"
+},
+{
+"id": "b4a5ee43-c3c5-43dc-bd6a-49158d0f789e",
+"kind": "headword"
+},
+{
+"id": "b4a5ee43-c3c5-43dc-bd6a-49158d0f789e",
+"kind": "example"
+},
+{
+"id": "8bdb43a4-89bc-4ee8-b9ba-3768bac5a5d9",
+"kind": "headword"
+},
+{
+"id": "8bdb43a4-89bc-4ee8-b9ba-3768bac5a5d9",
+"kind": "example"
+},
+{
+"id": "864f49ec-68cd-45e5-95cc-674f4184026f",
+"kind": "headword"
+},
+{
+"id": "864f49ec-68cd-45e5-95cc-674f4184026f",
+"kind": "example"
+},
+{
+"id": "ae4f1f32-9896-49d2-b7a8-121842bb131a",
+"kind": "headword"
+},
+{
+"id": "ae4f1f32-9896-49d2-b7a8-121842bb131a",
+"kind": "example"
+},
+{
+"id": "9c9cdd4e-4564-403a-b8cb-f787ebf71e0f",
+"kind": "headword"
+},
+{
+"id": "9c9cdd4e-4564-403a-b8cb-f787ebf71e0f",
+"kind": "example"
+},
+{
+"id": "d6809ebc-a164-4dc0-8a4b-601e35c384f5",
+"kind": "headword"
+},
+{
+"id": "d6809ebc-a164-4dc0-8a4b-601e35c384f5",
+"kind": "example"
+},
+{
+"id": "cd15ec12-a76e-4eb1-8a77-0e1e1d1d3b4f",
+"kind": "headword"
+},
+{
+"id": "cd15ec12-a76e-4eb1-8a77-0e1e1d1d3b4f",
+"kind": "example"
+},
+{
+"id": "ef8a7320-53d2-451f-b788-e8a9edc8819b",
+"kind": "headword"
+},
+{
+"id": "ef8a7320-53d2-451f-b788-e8a9edc8819b",
+"kind": "example"
+},
+{
+"id": "cf0646e4-5d57-4ca5-bb7e-98a162e30edb",
+"kind": "headword"
+},
+{
+"id": "cf0646e4-5d57-4ca5-bb7e-98a162e30edb",
+"kind": "example"
+},
+{
+"id": "9ec30d66-d069-46d8-a7e6-afde456b6a1c",
+"kind": "headword"
+},
+{
+"id": "9ec30d66-d069-46d8-a7e6-afde456b6a1c",
+"kind": "example"
+},
+{
+"id": "cd57e1b8-df8c-45ba-8582-f8f9685ebb99",
+"kind": "headword"
+},
+{
+"id": "cd57e1b8-df8c-45ba-8582-f8f9685ebb99",
+"kind": "example"
+},
+{
+"id": "9e28d26c-db75-4c1a-b796-b2cced35ad71",
+"kind": "headword"
+},
+{
+"id": "9e28d26c-db75-4c1a-b796-b2cced35ad71",
+"kind": "example"
+},
+{
+"id": "6bbf50a0-8efc-4e67-9b10-42383ac7d211",
+"kind": "headword"
+},
+{
+"id": "6bbf50a0-8efc-4e67-9b10-42383ac7d211",
+"kind": "example"
+},
+{
+"id": "68b8ec68-ba5a-4112-96b0-25e7ae17ab60",
+"kind": "headword"
+},
+{
+"id": "68b8ec68-ba5a-4112-96b0-25e7ae17ab60",
+"kind": "example"
+},
+{
+"id": "26f3f5ce-8067-4fe4-97ed-aab53fdbae66",
+"kind": "headword"
+},
+{
+"id": "26f3f5ce-8067-4fe4-97ed-aab53fdbae66",
+"kind": "example"
+},
+{
+"id": "ef92e631-33e3-4876-8838-2d5d9eea86ad",
+"kind": "headword"
+},
+{
+"id": "ef92e631-33e3-4876-8838-2d5d9eea86ad",
+"kind": "example"
+},
+{
+"id": "5c76e6f1-d90e-464b-b656-79a193137400",
+"kind": "headword"
+},
+{
+"id": "5c76e6f1-d90e-464b-b656-79a193137400",
+"kind": "example"
+},
+{
+"id": "4a297519-2456-41df-8a69-5d6eb57a9719",
+"kind": "headword"
+},
+{
+"id": "4a297519-2456-41df-8a69-5d6eb57a9719",
+"kind": "example"
+},
+{
+"id": "ffdfa7ee-3c1d-482c-af5d-f684571e2fa6",
+"kind": "headword"
+},
+{
+"id": "ffdfa7ee-3c1d-482c-af5d-f684571e2fa6",
+"kind": "example"
+},
+{
+"id": "31351887-fe39-475e-85d1-ffa9abb0da1a",
+"kind": "headword"
+},
+{
+"id": "31351887-fe39-475e-85d1-ffa9abb0da1a",
+"kind": "example"
+},
+{
+"id": "1b4b79f3-444c-4e59-8259-f96d9c643e9f",
+"kind": "headword"
+},
+{
+"id": "1b4b79f3-444c-4e59-8259-f96d9c643e9f",
+"kind": "example"
+},
+{
+"id": "cb6d2383-e40b-4aff-869e-6d14a5f44df1",
+"kind": "headword"
+},
+{
+"id": "cb6d2383-e40b-4aff-869e-6d14a5f44df1",
+"kind": "example"
+},
+{
+"id": "9cc5e84d-68c7-4f3b-a852-57dcc934e0b2",
+"kind": "headword"
+},
+{
+"id": "9cc5e84d-68c7-4f3b-a852-57dcc934e0b2",
+"kind": "example"
+},
+{
+"id": "8a6b53c5-c435-408e-90c5-1db517ea8ebd",
+"kind": "headword"
+},
+{
+"id": "8a6b53c5-c435-408e-90c5-1db517ea8ebd",
+"kind": "example"
+},
+{
+"id": "8e3842d8-1ec1-442c-9d30-cdb3d69fa39b",
+"kind": "headword"
+},
+{
+"id": "8e3842d8-1ec1-442c-9d30-cdb3d69fa39b",
+"kind": "example"
+},
+{
+"id": "8d459bb8-efcc-4e9b-b819-abe8cd4e37d3",
+"kind": "headword"
+},
+{
+"id": "8d459bb8-efcc-4e9b-b819-abe8cd4e37d3",
+"kind": "example"
+},
+{
+"id": "d2d3ec3b-6367-4372-a262-2d6000302365",
+"kind": "headword"
+},
+{
+"id": "d2d3ec3b-6367-4372-a262-2d6000302365",
+"kind": "example"
+},
+{
+"id": "3f60a144-4b68-48dd-82c0-106589d986a0",
+"kind": "headword"
+},
+{
+"id": "3f60a144-4b68-48dd-82c0-106589d986a0",
+"kind": "example"
+},
+{
+"id": "e00c4feb-30e6-436c-9bbf-8489ade58ae7",
+"kind": "headword"
+},
+{
+"id": "e00c4feb-30e6-436c-9bbf-8489ade58ae7",
+"kind": "example"
+},
+{
+"id": "c0915b61-e8a1-4b37-ad04-b60c5ebe6358",
+"kind": "headword"
+},
+{
+"id": "c0915b61-e8a1-4b37-ad04-b60c5ebe6358",
+"kind": "example"
+},
+{
+"id": "a76cd55f-0aac-42b5-8fa3-fc836ac795a5",
+"kind": "headword"
+},
+{
+"id": "a76cd55f-0aac-42b5-8fa3-fc836ac795a5",
+"kind": "example"
+},
+{
+"id": "d7918b01-722e-4d63-bb66-cd22cc94a495",
+"kind": "headword"
+},
+{
+"id": "d7918b01-722e-4d63-bb66-cd22cc94a495",
+"kind": "example"
+},
+{
+"id": "fb33a150-3737-44e4-bdf2-638acbc5317f",
+"kind": "headword"
+},
+{
+"id": "fb33a150-3737-44e4-bdf2-638acbc5317f",
+"kind": "example"
+},
+{
+"id": "96ffda9b-6762-4ee0-ad97-665f99432116",
+"kind": "headword"
+},
+{
+"id": "96ffda9b-6762-4ee0-ad97-665f99432116",
+"kind": "example"
+},
+{
+"id": "cf7c210a-6427-4877-ac85-18fd3b060a7f",
+"kind": "headword"
+},
+{
+"id": "cf7c210a-6427-4877-ac85-18fd3b060a7f",
+"kind": "example"
+},
+{
+"id": "2ab0188e-c8b5-4358-b5c4-f22e6ae0efb7",
+"kind": "headword"
+},
+{
+"id": "2ab0188e-c8b5-4358-b5c4-f22e6ae0efb7",
+"kind": "example"
+},
+{
+"id": "355d6163-63aa-4e3e-90ab-cf4d573bd8ea",
+"kind": "headword"
+},
+{
+"id": "355d6163-63aa-4e3e-90ab-cf4d573bd8ea",
+"kind": "example"
+},
+{
+"id": "a717a498-f409-4b79-92cb-4fd5695b86b6",
+"kind": "headword"
+},
+{
+"id": "a717a498-f409-4b79-92cb-4fd5695b86b6",
+"kind": "example"
+},
+{
+"id": "6a4cc2c6-88f6-41cf-b07b-339b19e18f4b",
+"kind": "headword"
+},
+{
+"id": "6a4cc2c6-88f6-41cf-b07b-339b19e18f4b",
+"kind": "example"
+},
+{
+"id": "3a8866dc-2d31-4c59-ab19-7a2fa6832802",
+"kind": "headword"
+},
+{
+"id": "3a8866dc-2d31-4c59-ab19-7a2fa6832802",
+"kind": "example"
+},
+{
+"id": "c9777cbc-6286-4b69-a605-e160b0a57899",
+"kind": "headword"
+},
+{
+"id": "c9777cbc-6286-4b69-a605-e160b0a57899",
+"kind": "example"
+},
+{
+"id": "38afd61a-cb13-447c-9684-5a2f644480be",
+"kind": "headword"
+},
+{
+"id": "38afd61a-cb13-447c-9684-5a2f644480be",
+"kind": "example"
+},
+{
+"id": "2a4d3a3b-df69-46b5-a33f-1a559afed03e",
+"kind": "headword"
+},
+{
+"id": "2a4d3a3b-df69-46b5-a33f-1a559afed03e",
+"kind": "example"
+},
+{
+"id": "287b6022-5dfc-4b2a-91e6-dd74c1699451",
+"kind": "headword"
+},
+{
+"id": "287b6022-5dfc-4b2a-91e6-dd74c1699451",
+"kind": "example"
+},
+{
+"id": "2110ce37-86ca-464f-8076-37caa28c120b",
+"kind": "headword"
+},
+{
+"id": "2110ce37-86ca-464f-8076-37caa28c120b",
+"kind": "example"
+},
+{
+"id": "abd617fe-0969-4ab7-b770-cf4c09fc3859",
+"kind": "headword"
+},
+{
+"id": "abd617fe-0969-4ab7-b770-cf4c09fc3859",
+"kind": "example"
+},
+{
+"id": "dfe94723-8ca8-4e2f-aeb1-e77df7c43772",
+"kind": "headword"
+},
+{
+"id": "dfe94723-8ca8-4e2f-aeb1-e77df7c43772",
+"kind": "example"
+},
+{
+"id": "439082e6-7e23-48c7-b6a7-0f560f984de8",
+"kind": "headword"
+},
+{
+"id": "439082e6-7e23-48c7-b6a7-0f560f984de8",
+"kind": "example"
+},
+{
+"id": "de2c8820-b39e-408a-a830-4bec1b452d46",
+"kind": "headword"
+},
+{
+"id": "de2c8820-b39e-408a-a830-4bec1b452d46",
+"kind": "example"
+},
+{
+"id": "b6b7fb69-1e70-4173-aee8-4856fc7fee32",
+"kind": "headword"
+},
+{
+"id": "b6b7fb69-1e70-4173-aee8-4856fc7fee32",
+"kind": "example"
+},
+{
+"id": "af9be75e-749f-4243-b6f0-9bf9f234fbec",
+"kind": "headword"
+},
+{
+"id": "af9be75e-749f-4243-b6f0-9bf9f234fbec",
+"kind": "example"
+},
+{
+"id": "c5c41b64-4eb0-40d1-9057-cc5aa2cca5e6",
+"kind": "headword"
+},
+{
+"id": "c5c41b64-4eb0-40d1-9057-cc5aa2cca5e6",
+"kind": "example"
+},
+{
+"id": "8bcd2c6c-ddae-48ac-bf9a-1941f37f86a3",
+"kind": "headword"
+},
+{
+"id": "8bcd2c6c-ddae-48ac-bf9a-1941f37f86a3",
+"kind": "example"
+},
+{
+"id": "83add927-dcfe-4c52-828e-eb2364def50a",
+"kind": "headword"
+},
+{
+"id": "83add927-dcfe-4c52-828e-eb2364def50a",
+"kind": "example"
+},
+{
+"id": "7677c9bb-63ca-4e46-bc01-942411f46af5",
+"kind": "headword"
+},
+{
+"id": "7677c9bb-63ca-4e46-bc01-942411f46af5",
+"kind": "example"
+},
+{
+"id": "8038cbbe-1433-4266-9f6e-f1ad94f81788",
+"kind": "headword"
+},
+{
+"id": "8038cbbe-1433-4266-9f6e-f1ad94f81788",
+"kind": "example"
+},
+{
+"id": "61bdefd4-3894-4707-b3c5-34f8e502d334",
+"kind": "headword"
+},
+{
+"id": "61bdefd4-3894-4707-b3c5-34f8e502d334",
+"kind": "example"
+},
+{
+"id": "c0ae68bd-f5b0-41f1-acf6-2e2bc6201a36",
+"kind": "headword"
+},
+{
+"id": "c0ae68bd-f5b0-41f1-acf6-2e2bc6201a36",
+"kind": "example"
+},
+{
+"id": "a02ac9ac-f701-42fe-900d-cae6aa5544dd",
+"kind": "headword"
+},
+{
+"id": "a02ac9ac-f701-42fe-900d-cae6aa5544dd",
+"kind": "example"
+},
+{
+"id": "8c5a04d9-eae4-4387-9d0e-68c0dca5d685",
+"kind": "headword"
+},
+{
+"id": "8c5a04d9-eae4-4387-9d0e-68c0dca5d685",
+"kind": "example"
+},
+{
+"id": "ee35e07d-ec3f-45f8-b0a5-75c876f27e33",
+"kind": "headword"
+},
+{
+"id": "ee35e07d-ec3f-45f8-b0a5-75c876f27e33",
+"kind": "example"
+},
+{
+"id": "b8bf1d4e-8dad-4fdd-8a6c-2e9adfcc6726",
+"kind": "headword"
+},
+{
+"id": "b8bf1d4e-8dad-4fdd-8a6c-2e9adfcc6726",
+"kind": "example"
+},
+{
+"id": "e4bc6634-2ca6-40b5-aa06-90126e442fad",
+"kind": "headword"
+},
+{
+"id": "e4bc6634-2ca6-40b5-aa06-90126e442fad",
+"kind": "example"
+},
+{
+"id": "040e271d-ea94-455d-9be0-2de64ad29781",
+"kind": "headword"
+},
+{
+"id": "040e271d-ea94-455d-9be0-2de64ad29781",
+"kind": "example"
+},
+{
+"id": "f22f5ce5-9d26-4488-9e6b-7258429a91ae",
+"kind": "headword"
+},
+{
+"id": "f22f5ce5-9d26-4488-9e6b-7258429a91ae",
+"kind": "example"
+},
+{
+"id": "ef8fdcc3-e85c-4254-a853-2a3cb39de44b",
+"kind": "headword"
+},
+{
+"id": "ef8fdcc3-e85c-4254-a853-2a3cb39de44b",
+"kind": "example"
+},
+{
+"id": "84184edb-5c79-40ec-b81b-add29891d6eb",
+"kind": "headword"
+},
+{
+"id": "84184edb-5c79-40ec-b81b-add29891d6eb",
+"kind": "example"
+},
+{
+"id": "5742d40c-2d9a-4328-811e-8d1bb208de0e",
+"kind": "headword"
+},
+{
+"id": "5742d40c-2d9a-4328-811e-8d1bb208de0e",
+"kind": "example"
+},
+{
+"id": "898c8043-01a2-4ea9-b584-43181b0f33b2",
+"kind": "headword"
+},
+{
+"id": "898c8043-01a2-4ea9-b584-43181b0f33b2",
+"kind": "example"
+},
+{
+"id": "af14d5e3-e0f3-4b5c-ad46-936bfba757fa",
+"kind": "headword"
+},
+{
+"id": "af14d5e3-e0f3-4b5c-ad46-936bfba757fa",
+"kind": "example"
+},
+{
+"id": "7403c39b-fd0d-480c-9c64-8fca3eae2ab1",
+"kind": "headword"
+},
+{
+"id": "7403c39b-fd0d-480c-9c64-8fca3eae2ab1",
+"kind": "example"
+},
+{
+"id": "d34a1833-6cb9-472a-9557-3aa036ea64ec",
+"kind": "headword"
+},
+{
+"id": "d34a1833-6cb9-472a-9557-3aa036ea64ec",
+"kind": "example"
+},
+{
+"id": "f4bba210-187e-49fc-af72-4502850c21ff",
+"kind": "headword"
+},
+{
+"id": "f4bba210-187e-49fc-af72-4502850c21ff",
+"kind": "example"
+},
+{
+"id": "582518be-f191-4ccd-81a0-654f46ce4ffc",
+"kind": "headword"
+},
+{
+"id": "582518be-f191-4ccd-81a0-654f46ce4ffc",
+"kind": "example"
+},
+{
+"id": "fd3ca43b-1017-460b-b295-ec7e66aae60e",
+"kind": "headword"
+},
+{
+"id": "fd3ca43b-1017-460b-b295-ec7e66aae60e",
+"kind": "example"
+},
+{
+"id": "f6ea3793-b12d-4d4e-8688-8c2036a06e0b",
+"kind": "headword"
+},
+{
+"id": "f6ea3793-b12d-4d4e-8688-8c2036a06e0b",
+"kind": "example"
+},
+{
+"id": "2fc69f12-0c6b-43ee-af70-3888ba3b9584",
+"kind": "headword"
+},
+{
+"id": "2fc69f12-0c6b-43ee-af70-3888ba3b9584",
+"kind": "example"
+},
+{
+"id": "4d25c449-c737-4917-8078-0bebf1c28f5b",
+"kind": "headword"
+},
+{
+"id": "4d25c449-c737-4917-8078-0bebf1c28f5b",
+"kind": "example"
+},
+{
+"id": "8155fbf3-ade6-4b55-83d5-e752fd472433",
+"kind": "headword"
+},
+{
+"id": "8155fbf3-ade6-4b55-83d5-e752fd472433",
+"kind": "example"
+},
+{
+"id": "48d6aa06-7f28-4040-b77f-3e3bef4780c1",
+"kind": "headword"
+},
+{
+"id": "48d6aa06-7f28-4040-b77f-3e3bef4780c1",
+"kind": "example"
+},
+{
+"id": "259908e8-37c0-4b6b-8384-5c38417563ac",
+"kind": "headword"
+},
+{
+"id": "259908e8-37c0-4b6b-8384-5c38417563ac",
+"kind": "example"
+},
+{
+"id": "2771b32d-21f4-4f1c-b0ea-ee089a4ee45e",
+"kind": "headword"
+},
+{
+"id": "2771b32d-21f4-4f1c-b0ea-ee089a4ee45e",
+"kind": "example"
+},
+{
+"id": "72fd5180-9409-4ac3-926c-01df7b037def",
+"kind": "headword"
+},
+{
+"id": "72fd5180-9409-4ac3-926c-01df7b037def",
+"kind": "example"
+},
+{
+"id": "f8d76e7a-a256-4d9f-9a9b-ef883c8a3677",
+"kind": "headword"
+},
+{
+"id": "f8d76e7a-a256-4d9f-9a9b-ef883c8a3677",
+"kind": "example"
+},
+{
+"id": "98631318-54f4-49fb-b5cd-20add519f899",
+"kind": "headword"
+},
+{
+"id": "98631318-54f4-49fb-b5cd-20add519f899",
+"kind": "example"
+},
+{
+"id": "3b311419-2342-4c5f-b366-f9d9df64f4cf",
+"kind": "headword"
+},
+{
+"id": "3b311419-2342-4c5f-b366-f9d9df64f4cf",
+"kind": "example"
+},
+{
+"id": "2514b75e-bacc-4568-8cdb-1a4113ba8ea5",
+"kind": "headword"
+},
+{
+"id": "2514b75e-bacc-4568-8cdb-1a4113ba8ea5",
+"kind": "example"
+},
+{
+"id": "c7a9b428-a749-44af-b4c7-bfdb47a6a029",
+"kind": "headword"
+},
+{
+"id": "c7a9b428-a749-44af-b4c7-bfdb47a6a029",
+"kind": "example"
+},
+{
+"id": "e794cb38-02ac-4764-a683-1ccaf2e6ee59",
+"kind": "headword"
+},
+{
+"id": "e794cb38-02ac-4764-a683-1ccaf2e6ee59",
+"kind": "example"
+},
+{
+"id": "536658e4-1099-4170-80d5-4573e99a1be2",
+"kind": "headword"
+},
+{
+"id": "536658e4-1099-4170-80d5-4573e99a1be2",
+"kind": "example"
+},
+{
+"id": "53079604-59cd-4619-ae5a-8a1af828b056",
+"kind": "headword"
+},
+{
+"id": "53079604-59cd-4619-ae5a-8a1af828b056",
+"kind": "example"
+},
+{
+"id": "2b99ee28-fc62-49a6-a39a-6b6f85eb7c04",
+"kind": "headword"
+},
+{
+"id": "2b99ee28-fc62-49a6-a39a-6b6f85eb7c04",
+"kind": "example"
+},
+{
+"id": "2b428f30-2c8e-4d34-8cbd-d426b04e4d34",
+"kind": "headword"
+},
+{
+"id": "2b428f30-2c8e-4d34-8cbd-d426b04e4d34",
+"kind": "example"
+},
+{
+"id": "8f4c0f4d-5a53-4782-8e5b-b7245dbc3928",
+"kind": "headword"
+},
+{
+"id": "8f4c0f4d-5a53-4782-8e5b-b7245dbc3928",
+"kind": "example"
+},
+{
+"id": "45f62080-a2cb-428a-b409-6531ad715b92",
+"kind": "headword"
+},
+{
+"id": "45f62080-a2cb-428a-b409-6531ad715b92",
+"kind": "example"
+},
+{
+"id": "5019cd8f-223a-401b-8499-fc1bcc12d75f",
+"kind": "headword"
+},
+{
+"id": "5019cd8f-223a-401b-8499-fc1bcc12d75f",
+"kind": "example"
+},
+{
+"id": "81f25e94-18c9-4db7-aedf-62164a73ff09",
+"kind": "headword"
+},
+{
+"id": "81f25e94-18c9-4db7-aedf-62164a73ff09",
+"kind": "example"
+},
+{
+"id": "d6e17171-40f8-4dda-b879-9341758384a4",
+"kind": "headword"
+},
+{
+"id": "d6e17171-40f8-4dda-b879-9341758384a4",
+"kind": "example"
+},
+{
+"id": "67a0ef30-3a16-47d5-891b-3379dc68b179",
+"kind": "headword"
+},
+{
+"id": "67a0ef30-3a16-47d5-891b-3379dc68b179",
+"kind": "example"
+},
+{
+"id": "d50ffd71-56c2-416b-a2f2-1e39f0ca8db8",
+"kind": "headword"
+},
+{
+"id": "d50ffd71-56c2-416b-a2f2-1e39f0ca8db8",
+"kind": "example"
+},
+{
+"id": "b5ebdb73-5812-4567-91cd-f4077830eff0",
+"kind": "headword"
+},
+{
+"id": "b5ebdb73-5812-4567-91cd-f4077830eff0",
+"kind": "example"
+},
+{
+"id": "08410cc1-f3e4-4680-8855-7c0441abc45e",
+"kind": "headword"
+},
+{
+"id": "08410cc1-f3e4-4680-8855-7c0441abc45e",
+"kind": "example"
+},
+{
+"id": "501cd51c-64fc-4572-8f8f-c6fad3a0d7d1",
+"kind": "headword"
+},
+{
+"id": "501cd51c-64fc-4572-8f8f-c6fad3a0d7d1",
+"kind": "example"
+},
+{
+"id": "c114c828-45ff-43e6-8d6c-5a74ce0a0f2b",
+"kind": "headword"
+},
+{
+"id": "c114c828-45ff-43e6-8d6c-5a74ce0a0f2b",
+"kind": "example"
+},
+{
+"id": "c6d25c5c-df0d-484c-845f-9ce429eeacd2",
+"kind": "headword"
+},
+{
+"id": "c6d25c5c-df0d-484c-845f-9ce429eeacd2",
+"kind": "example"
+},
+{
+"id": "3a381beb-6429-4e66-9ff7-bcda662a0bc6",
+"kind": "headword"
+},
+{
+"id": "3a381beb-6429-4e66-9ff7-bcda662a0bc6",
+"kind": "example"
+},
+{
+"id": "1f2e7df3-a1d9-4f18-8191-9a4e1d4f22d9",
+"kind": "headword"
+},
+{
+"id": "1f2e7df3-a1d9-4f18-8191-9a4e1d4f22d9",
+"kind": "example"
+},
+{
+"id": "7e30b9e4-3065-49c9-bdfe-91f427abdbe5",
+"kind": "headword"
+},
+{
+"id": "7e30b9e4-3065-49c9-bdfe-91f427abdbe5",
+"kind": "example"
+},
+{
+"id": "6d77e5ed-eaed-4d4b-8e2e-ca0776b23b99",
+"kind": "headword"
+},
+{
+"id": "6d77e5ed-eaed-4d4b-8e2e-ca0776b23b99",
+"kind": "example"
+},
+{
+"id": "9938cf46-99f1-46b8-9faa-1ce28d69b038",
+"kind": "headword"
+},
+{
+"id": "9938cf46-99f1-46b8-9faa-1ce28d69b038",
+"kind": "example"
+},
+{
+"id": "5931e1f5-d4f9-49b3-8498-f4c03c30147c",
+"kind": "headword"
+},
+{
+"id": "5931e1f5-d4f9-49b3-8498-f4c03c30147c",
+"kind": "example"
+},
+{
+"id": "e8363e81-c05f-49e5-a696-f11c7219acd2",
+"kind": "headword"
+},
+{
+"id": "e8363e81-c05f-49e5-a696-f11c7219acd2",
+"kind": "example"
+},
+{
+"id": "ea88752a-8b3e-4551-b124-4774d41317d6",
+"kind": "headword"
+},
+{
+"id": "ea88752a-8b3e-4551-b124-4774d41317d6",
+"kind": "example"
+},
+{
+"id": "7c905a51-cab6-4ef0-84ed-e490d24d764a",
+"kind": "headword"
+},
+{
+"id": "7c905a51-cab6-4ef0-84ed-e490d24d764a",
+"kind": "example"
+},
+{
+"id": "d1acd9ff-29cb-46b2-b1e8-d18a3e897759",
+"kind": "headword"
+},
+{
+"id": "d1acd9ff-29cb-46b2-b1e8-d18a3e897759",
+"kind": "example"
+},
+{
+"id": "2f5b914c-8db3-4a7b-874e-78a814dbcfec",
+"kind": "headword"
+},
+{
+"id": "2f5b914c-8db3-4a7b-874e-78a814dbcfec",
+"kind": "example"
+},
+{
+"id": "8fa25a6f-f99c-40ba-ad84-82a17bfd4f9c",
+"kind": "headword"
+},
+{
+"id": "8fa25a6f-f99c-40ba-ad84-82a17bfd4f9c",
+"kind": "example"
+},
+{
+"id": "11e0179b-06f1-46ca-b1aa-76301a8706ac",
+"kind": "headword"
+},
+{
+"id": "11e0179b-06f1-46ca-b1aa-76301a8706ac",
+"kind": "example"
+},
+{
+"id": "913e737d-18b6-4de8-8aa8-a9d50f2449c4",
+"kind": "headword"
+},
+{
+"id": "913e737d-18b6-4de8-8aa8-a9d50f2449c4",
+"kind": "example"
+},
+{
+"id": "505f11e8-1c26-4c1a-bc0f-eeaba16dd07b",
+"kind": "headword"
+},
+{
+"id": "505f11e8-1c26-4c1a-bc0f-eeaba16dd07b",
+"kind": "example"
+},
+{
+"id": "402c3788-3220-4975-be78-7498007d4248",
+"kind": "headword"
+},
+{
+"id": "402c3788-3220-4975-be78-7498007d4248",
+"kind": "example"
+},
+{
+"id": "b53033da-1dbd-4606-92fa-246593e8b37b",
+"kind": "headword"
+},
+{
+"id": "b53033da-1dbd-4606-92fa-246593e8b37b",
+"kind": "example"
+},
+{
+"id": "a3e272f9-2f7b-430b-9bf8-27c157ab956e",
+"kind": "headword"
+},
+{
+"id": "a3e272f9-2f7b-430b-9bf8-27c157ab956e",
+"kind": "example"
+},
+{
+"id": "9eb9b43e-3642-4fc3-91c6-779939bf6d8b",
+"kind": "headword"
+},
+{
+"id": "9eb9b43e-3642-4fc3-91c6-779939bf6d8b",
+"kind": "example"
+},
+{
+"id": "aad027bd-e9b2-4fdc-946f-28864802bd95",
+"kind": "headword"
+},
+{
+"id": "aad027bd-e9b2-4fdc-946f-28864802bd95",
+"kind": "example"
+},
+{
+"id": "14b3cc4c-3ce4-41ce-aecc-f3dd2147ab7b",
+"kind": "headword"
+},
+{
+"id": "14b3cc4c-3ce4-41ce-aecc-f3dd2147ab7b",
+"kind": "example"
+},
+{
+"id": "1863cb9d-7398-4411-8593-2043517774e5",
+"kind": "headword"
+},
+{
+"id": "1863cb9d-7398-4411-8593-2043517774e5",
+"kind": "example"
+},
+{
+"id": "94a16a52-32a3-4807-b438-6edac625c715",
+"kind": "headword"
+},
+{
+"id": "94a16a52-32a3-4807-b438-6edac625c715",
+"kind": "example"
+},
+{
+"id": "c4071ce9-3f23-446b-a38b-83325e0ce126",
+"kind": "headword"
+},
+{
+"id": "c4071ce9-3f23-446b-a38b-83325e0ce126",
+"kind": "example"
+},
+{
+"id": "5722860d-fdcc-4d9e-be02-704fd380127f",
+"kind": "headword"
+},
+{
+"id": "5722860d-fdcc-4d9e-be02-704fd380127f",
+"kind": "example"
+},
+{
+"id": "46f168d6-49f2-4486-812f-a422cad9ff78",
+"kind": "headword"
+},
+{
+"id": "46f168d6-49f2-4486-812f-a422cad9ff78",
+"kind": "example"
+},
+{
+"id": "0efe1b8b-2109-490e-a0f7-f790eb6acec4",
+"kind": "headword"
+},
+{
+"id": "0efe1b8b-2109-490e-a0f7-f790eb6acec4",
+"kind": "example"
+},
+{
+"id": "42a00ae1-58d5-4e7d-acf8-bad8d1dfc58a",
+"kind": "headword"
+},
+{
+"id": "42a00ae1-58d5-4e7d-acf8-bad8d1dfc58a",
+"kind": "example"
+},
+{
+"id": "f91f5933-39f4-466d-8b75-0a033c2420e1",
+"kind": "headword"
+},
+{
+"id": "f91f5933-39f4-466d-8b75-0a033c2420e1",
+"kind": "example"
+},
+{
+"id": "468c27ed-986c-4a78-9c59-3ea653395356",
+"kind": "headword"
+},
+{
+"id": "468c27ed-986c-4a78-9c59-3ea653395356",
+"kind": "example"
+},
+{
+"id": "8b6fcc26-97d5-4de5-9dc8-c3347372accd",
+"kind": "headword"
+},
+{
+"id": "8b6fcc26-97d5-4de5-9dc8-c3347372accd",
+"kind": "example"
+},
+{
+"id": "493a0b0e-2763-49fd-ae84-3460bb76fed4",
+"kind": "headword"
+},
+{
+"id": "493a0b0e-2763-49fd-ae84-3460bb76fed4",
+"kind": "example"
+},
+{
+"id": "f59695d6-d714-4f85-838a-7140ac901d24",
+"kind": "headword"
+},
+{
+"id": "f59695d6-d714-4f85-838a-7140ac901d24",
+"kind": "example"
+},
+{
+"id": "fa0460ea-9e0d-48cf-a7cd-9647dc33434c",
+"kind": "headword"
+},
+{
+"id": "fa0460ea-9e0d-48cf-a7cd-9647dc33434c",
+"kind": "example"
+},
+{
+"id": "c492dbd7-17fb-411b-ade4-70b0583bb4dd",
+"kind": "headword"
+},
+{
+"id": "c492dbd7-17fb-411b-ade4-70b0583bb4dd",
+"kind": "example"
+},
+{
+"id": "8c03325f-f63f-4f1c-bd7a-1376f257355a",
+"kind": "headword"
+},
+{
+"id": "8c03325f-f63f-4f1c-bd7a-1376f257355a",
+"kind": "example"
+},
+{
+"id": "5bf7aeec-ae07-405a-bc0c-6a3ef66ca330",
+"kind": "headword"
+},
+{
+"id": "5bf7aeec-ae07-405a-bc0c-6a3ef66ca330",
+"kind": "example"
+},
+{
+"id": "d1bf7ec5-032f-4685-982f-b7f1677aa58e",
+"kind": "headword"
+},
+{
+"id": "d1bf7ec5-032f-4685-982f-b7f1677aa58e",
+"kind": "example"
+},
+{
+"id": "acef18a1-1160-4293-85e4-466c86dcd45c",
+"kind": "headword"
+},
+{
+"id": "acef18a1-1160-4293-85e4-466c86dcd45c",
+"kind": "example"
+},
+{
+"id": "f27bbe2a-0cab-4c39-b671-8b554770b81f",
+"kind": "headword"
+},
+{
+"id": "f27bbe2a-0cab-4c39-b671-8b554770b81f",
+"kind": "example"
+},
+{
+"id": "badd68db-2175-4c0f-840d-5dbf84dbaa2b",
+"kind": "headword"
+},
+{
+"id": "badd68db-2175-4c0f-840d-5dbf84dbaa2b",
+"kind": "example"
+},
+{
+"id": "ef70ce64-99a5-4c20-ae13-9167dcbde6eb",
+"kind": "headword"
+},
+{
+"id": "ef70ce64-99a5-4c20-ae13-9167dcbde6eb",
+"kind": "example"
+},
+{
+"id": "e7126967-6406-40ec-8a88-befd228aaf12",
+"kind": "headword"
+},
+{
+"id": "e7126967-6406-40ec-8a88-befd228aaf12",
+"kind": "example"
+},
+{
+"id": "c86e02db-da69-4634-bf18-8ff28a67648f",
+"kind": "headword"
+},
+{
+"id": "c86e02db-da69-4634-bf18-8ff28a67648f",
+"kind": "example"
+},
+{
+"id": "71dcac39-ed4b-4a2b-a5c6-e8d25cc147c3",
+"kind": "headword"
+},
+{
+"id": "71dcac39-ed4b-4a2b-a5c6-e8d25cc147c3",
+"kind": "example"
+},
+{
+"id": "b2639039-29df-41f7-8314-5f9e879b4767",
+"kind": "headword"
+},
+{
+"id": "b2639039-29df-41f7-8314-5f9e879b4767",
+"kind": "example"
+},
+{
+"id": "666ad830-9f4e-482d-b899-56e7b527734b",
+"kind": "headword"
+},
+{
+"id": "666ad830-9f4e-482d-b899-56e7b527734b",
+"kind": "example"
+},
+{
+"id": "65e3f71a-3146-4531-ba41-8754e3b99fd3",
+"kind": "headword"
+},
+{
+"id": "65e3f71a-3146-4531-ba41-8754e3b99fd3",
+"kind": "example"
+},
+{
+"id": "1ad06485-b38e-499b-81ca-229e597d6758",
+"kind": "headword"
+},
+{
+"id": "1ad06485-b38e-499b-81ca-229e597d6758",
+"kind": "example"
+},
+{
+"id": "36b5dbf7-3b12-4f7b-8788-fef6e3b012f0",
+"kind": "headword"
+},
+{
+"id": "36b5dbf7-3b12-4f7b-8788-fef6e3b012f0",
+"kind": "example"
+},
+{
+"id": "b34cbbd8-b2cc-4446-847e-87a63525ff4d",
+"kind": "headword"
+},
+{
+"id": "b34cbbd8-b2cc-4446-847e-87a63525ff4d",
+"kind": "example"
+},
+{
+"id": "62073126-73e6-4328-8816-f1c66fbd520f",
+"kind": "headword"
+},
+{
+"id": "62073126-73e6-4328-8816-f1c66fbd520f",
+"kind": "example"
+},
+{
+"id": "59b68566-2e39-4b54-a0c7-9be914906a86",
+"kind": "headword"
+},
+{
+"id": "59b68566-2e39-4b54-a0c7-9be914906a86",
+"kind": "example"
+},
+{
+"id": "d959ba4a-410b-47e8-8c20-0d39714c21a1",
+"kind": "headword"
+},
+{
+"id": "d959ba4a-410b-47e8-8c20-0d39714c21a1",
+"kind": "example"
+},
+{
+"id": "3db1cc1b-3bc4-4fd6-ad82-9c8ed9bf32e4",
+"kind": "headword"
+},
+{
+"id": "3db1cc1b-3bc4-4fd6-ad82-9c8ed9bf32e4",
+"kind": "example"
+},
+{
+"id": "7c715a0c-839c-4e7b-a16f-09aa4d0362f3",
+"kind": "headword"
+},
+{
+"id": "7c715a0c-839c-4e7b-a16f-09aa4d0362f3",
+"kind": "example"
+},
+{
+"id": "8f4e520f-6f8c-4c02-b837-19d916352320",
+"kind": "headword"
+},
+{
+"id": "8f4e520f-6f8c-4c02-b837-19d916352320",
+"kind": "example"
+},
+{
+"id": "0d0b2bcd-aded-4f8a-bd91-1ef50b31b664",
+"kind": "headword"
+},
+{
+"id": "0d0b2bcd-aded-4f8a-bd91-1ef50b31b664",
+"kind": "example"
+},
+{
+"id": "fc428b85-151c-46a3-a2a0-5e644785aa19",
+"kind": "headword"
+},
+{
+"id": "fc428b85-151c-46a3-a2a0-5e644785aa19",
+"kind": "example"
+},
+{
+"id": "dbf67484-0836-4b91-b7ab-60774e3bbfbb",
+"kind": "headword"
+},
+{
+"id": "dbf67484-0836-4b91-b7ab-60774e3bbfbb",
+"kind": "example"
+},
+{
+"id": "2f4608d7-02c6-4b69-bd00-c0fb376922cf",
+"kind": "headword"
+},
+{
+"id": "2f4608d7-02c6-4b69-bd00-c0fb376922cf",
+"kind": "example"
+},
+{
+"id": "120c3a23-04b3-49ee-9b11-3d5f2471f3d3",
+"kind": "headword"
+},
+{
+"id": "120c3a23-04b3-49ee-9b11-3d5f2471f3d3",
+"kind": "example"
+},
+{
+"id": "3a1e7fd6-e919-47a7-9899-89c7ed47ea8f",
+"kind": "headword"
+},
+{
+"id": "3a1e7fd6-e919-47a7-9899-89c7ed47ea8f",
+"kind": "example"
+},
+{
+"id": "9a59bdd2-25fc-424d-8a94-9a4dcbcca048",
+"kind": "headword"
+},
+{
+"id": "9a59bdd2-25fc-424d-8a94-9a4dcbcca048",
+"kind": "example"
+},
+{
+"id": "cb6b12d0-7535-4105-8ace-ac5e9c7ab475",
+"kind": "headword"
+},
+{
+"id": "cb6b12d0-7535-4105-8ace-ac5e9c7ab475",
+"kind": "example"
+},
+{
+"id": "c01adc6d-d76a-4e62-a623-2d02aa6a0f7a",
+"kind": "headword"
+},
+{
+"id": "c01adc6d-d76a-4e62-a623-2d02aa6a0f7a",
+"kind": "example"
+},
+{
+"id": "c2479c4d-a1cd-45fc-a1c2-abe112190ce0",
+"kind": "headword"
+},
+{
+"id": "c2479c4d-a1cd-45fc-a1c2-abe112190ce0",
+"kind": "example"
+},
+{
+"id": "7dd2e01e-1eca-4b9c-9c34-d2a4bd0b8ce9",
+"kind": "headword"
+},
+{
+"id": "7dd2e01e-1eca-4b9c-9c34-d2a4bd0b8ce9",
+"kind": "example"
+},
+{
+"id": "17fccec7-86a4-415c-be0a-660e7aa8d63b",
+"kind": "headword"
+},
+{
+"id": "17fccec7-86a4-415c-be0a-660e7aa8d63b",
+"kind": "example"
+},
+{
+"id": "ef31d032-ac06-4e5f-91d0-0eb1f41e2f4f",
+"kind": "headword"
+},
+{
+"id": "ef31d032-ac06-4e5f-91d0-0eb1f41e2f4f",
+"kind": "example"
+},
+{
+"id": "f7b8c87c-7664-41b1-bfe3-41d21ff0c1da",
+"kind": "headword"
+},
+{
+"id": "f7b8c87c-7664-41b1-bfe3-41d21ff0c1da",
+"kind": "example"
+},
+{
+"id": "6936aed0-537e-4994-8066-ce3d6e976c09",
+"kind": "headword"
+},
+{
+"id": "6936aed0-537e-4994-8066-ce3d6e976c09",
+"kind": "example"
+},
+{
+"id": "4212963f-c776-4a48-b17b-72a59eff3177",
+"kind": "headword"
+},
+{
+"id": "4212963f-c776-4a48-b17b-72a59eff3177",
+"kind": "example"
+},
+{
+"id": "79838749-c2d7-4c5a-8cab-98792a59c7c2",
+"kind": "headword"
+},
+{
+"id": "79838749-c2d7-4c5a-8cab-98792a59c7c2",
+"kind": "example"
+},
+{
+"id": "0b7ae042-5fe1-4d30-8825-18351b485a84",
+"kind": "headword"
+},
+{
+"id": "0b7ae042-5fe1-4d30-8825-18351b485a84",
+"kind": "example"
+},
+{
+"id": "24f1f4ac-8664-46c7-a6c6-5224c73e2749",
+"kind": "headword"
+},
+{
+"id": "24f1f4ac-8664-46c7-a6c6-5224c73e2749",
+"kind": "example"
+},
+{
+"id": "a977de86-9f2a-4ea1-ba6e-6efa2a411291",
+"kind": "headword"
+},
+{
+"id": "a977de86-9f2a-4ea1-ba6e-6efa2a411291",
+"kind": "example"
+},
+{
+"id": "5ad70753-3243-46e7-a03e-c78e7373c91d",
+"kind": "headword"
+},
+{
+"id": "5ad70753-3243-46e7-a03e-c78e7373c91d",
+"kind": "example"
+},
+{
+"id": "d665d3fd-18a1-4746-9e75-4eb9c92b80b5",
+"kind": "headword"
+},
+{
+"id": "d665d3fd-18a1-4746-9e75-4eb9c92b80b5",
+"kind": "example"
+},
+{
+"id": "387e860f-a432-4d33-9649-f9a0221c3744",
+"kind": "headword"
+},
+{
+"id": "387e860f-a432-4d33-9649-f9a0221c3744",
+"kind": "example"
+},
+{
+"id": "a45495ea-db41-4c3c-aba8-1ec21234e670",
+"kind": "headword"
+},
+{
+"id": "a45495ea-db41-4c3c-aba8-1ec21234e670",
+"kind": "example"
+},
+{
+"id": "710878e9-bb6f-4db1-9b89-c80a8d9eb561",
+"kind": "headword"
+},
+{
+"id": "710878e9-bb6f-4db1-9b89-c80a8d9eb561",
+"kind": "example"
+},
+{
+"id": "1703a384-dc16-4376-9cc0-34b98ffbdf3c",
+"kind": "headword"
+},
+{
+"id": "1703a384-dc16-4376-9cc0-34b98ffbdf3c",
+"kind": "example"
+},
+{
+"id": "a77b942b-6d7d-4b87-b8c1-d7ef592b92e9",
+"kind": "headword"
+},
+{
+"id": "a77b942b-6d7d-4b87-b8c1-d7ef592b92e9",
+"kind": "example"
+},
+{
+"id": "0a68bd2d-4028-4180-899c-57bc3f3a3474",
+"kind": "headword"
+},
+{
+"id": "0a68bd2d-4028-4180-899c-57bc3f3a3474",
+"kind": "example"
+},
+{
+"id": "baf9ea05-f819-4bf4-ae20-adf88d4aadf8",
+"kind": "headword"
+},
+{
+"id": "baf9ea05-f819-4bf4-ae20-adf88d4aadf8",
+"kind": "example"
+},
+{
+"id": "f138e663-16c0-4075-a8d5-bee09dd51641",
+"kind": "headword"
+},
+{
+"id": "f138e663-16c0-4075-a8d5-bee09dd51641",
+"kind": "example"
+},
+{
+"id": "962c683a-08c4-478b-a8d4-e580f4ebb551",
+"kind": "headword"
+},
+{
+"id": "962c683a-08c4-478b-a8d4-e580f4ebb551",
+"kind": "example"
+},
+{
+"id": "32874d2b-b110-4bdc-9a10-3c5a329aae73",
+"kind": "headword"
+},
+{
+"id": "32874d2b-b110-4bdc-9a10-3c5a329aae73",
+"kind": "example"
+},
+{
+"id": "fb4af865-f6a5-43f9-ab96-dba5db191f4b",
+"kind": "headword"
+},
+{
+"id": "fb4af865-f6a5-43f9-ab96-dba5db191f4b",
+"kind": "example"
+},
+{
+"id": "927de7f5-0c45-4fa4-8a02-0ce930775dc6",
+"kind": "headword"
+},
+{
+"id": "927de7f5-0c45-4fa4-8a02-0ce930775dc6",
+"kind": "example"
+},
+{
+"id": "5513f5e0-ddba-41b6-87fc-380f30a0764f",
+"kind": "headword"
+},
+{
+"id": "5513f5e0-ddba-41b6-87fc-380f30a0764f",
+"kind": "example"
+},
+{
+"id": "23950fe1-a08c-41e7-805a-097d2a640e8a",
+"kind": "headword"
+},
+{
+"id": "23950fe1-a08c-41e7-805a-097d2a640e8a",
+"kind": "example"
+},
+{
+"id": "214505e3-e98b-4706-8492-fb8c83c1643e",
+"kind": "headword"
+},
+{
+"id": "214505e3-e98b-4706-8492-fb8c83c1643e",
+"kind": "example"
+},
+{
+"id": "75033a84-e109-4575-bcf5-63890b2fd583",
+"kind": "headword"
+},
+{
+"id": "75033a84-e109-4575-bcf5-63890b2fd583",
+"kind": "example"
+},
+{
+"id": "4296aa93-53fc-461f-af20-89a56bfe02e1",
+"kind": "headword"
+},
+{
+"id": "4296aa93-53fc-461f-af20-89a56bfe02e1",
+"kind": "example"
+},
+{
+"id": "65059bea-face-4ddf-93e7-e5cb4be63f30",
+"kind": "headword"
+},
+{
+"id": "65059bea-face-4ddf-93e7-e5cb4be63f30",
+"kind": "example"
+},
+{
+"id": "608fbfdd-107a-4d3c-824d-453f46fea1b4",
+"kind": "headword"
+},
+{
+"id": "608fbfdd-107a-4d3c-824d-453f46fea1b4",
+"kind": "example"
+},
+{
+"id": "255d5a9b-933a-4ccf-ab1d-b8f0514b1fad",
+"kind": "headword"
+},
+{
+"id": "255d5a9b-933a-4ccf-ab1d-b8f0514b1fad",
+"kind": "example"
+},
+{
+"id": "79108ddb-b953-4a79-b42e-0bf077a38410",
+"kind": "headword"
+},
+{
+"id": "79108ddb-b953-4a79-b42e-0bf077a38410",
+"kind": "example"
+},
+{
+"id": "00a0b2ca-623a-42e7-a404-1037ac957601",
+"kind": "headword"
+},
+{
+"id": "00a0b2ca-623a-42e7-a404-1037ac957601",
+"kind": "example"
+},
+{
+"id": "b2143559-9da6-42b1-8111-06206eb1001e",
+"kind": "headword"
+},
+{
+"id": "b2143559-9da6-42b1-8111-06206eb1001e",
+"kind": "example"
+},
+{
+"id": "23263417-e22b-4602-b667-d0b4d1de304e",
+"kind": "headword"
+},
+{
+"id": "23263417-e22b-4602-b667-d0b4d1de304e",
+"kind": "example"
+},
+{
+"id": "5f0c942b-5d0d-48b5-8b99-db46dc8e920c",
+"kind": "headword"
+},
+{
+"id": "5f0c942b-5d0d-48b5-8b99-db46dc8e920c",
+"kind": "example"
+},
+{
+"id": "6f50ba18-d6b7-4386-bd01-442dd039399e",
+"kind": "headword"
+},
+{
+"id": "6f50ba18-d6b7-4386-bd01-442dd039399e",
+"kind": "example"
+},
+{
+"id": "cbc89721-7002-46f8-beb8-c991dab8ac63",
+"kind": "headword"
+},
+{
+"id": "cbc89721-7002-46f8-beb8-c991dab8ac63",
+"kind": "example"
+},
+{
+"id": "1140a96a-adbb-40c5-b15e-2a51fc64346c",
+"kind": "headword"
+},
+{
+"id": "1140a96a-adbb-40c5-b15e-2a51fc64346c",
+"kind": "example"
+},
+{
+"id": "0232ba2a-307b-4665-a04d-43cd08a851c1",
+"kind": "headword"
+},
+{
+"id": "0232ba2a-307b-4665-a04d-43cd08a851c1",
+"kind": "example"
+},
+{
+"id": "c9ea4a6e-72b1-47d3-a83e-b38b2b2079f6",
+"kind": "headword"
+},
+{
+"id": "c9ea4a6e-72b1-47d3-a83e-b38b2b2079f6",
+"kind": "example"
+},
+{
+"id": "11efca4e-ffa0-4eb5-9616-b233aabf29fc",
+"kind": "headword"
+},
+{
+"id": "11efca4e-ffa0-4eb5-9616-b233aabf29fc",
+"kind": "example"
+},
+{
+"id": "275e72a3-95db-4098-9584-7e1d8bdbcf70",
+"kind": "headword"
+},
+{
+"id": "275e72a3-95db-4098-9584-7e1d8bdbcf70",
+"kind": "example"
+},
+{
+"id": "4f067456-a5df-4b52-96a8-9e120c3f280a",
+"kind": "headword"
+},
+{
+"id": "4f067456-a5df-4b52-96a8-9e120c3f280a",
+"kind": "example"
+},
+{
+"id": "b44cf50c-6f8a-4c28-aa5b-a75438ae41eb",
+"kind": "headword"
+},
+{
+"id": "b44cf50c-6f8a-4c28-aa5b-a75438ae41eb",
+"kind": "example"
+},
+{
+"id": "78d09c63-5670-4ace-8558-50389b1ddb2c",
+"kind": "headword"
+},
+{
+"id": "78d09c63-5670-4ace-8558-50389b1ddb2c",
+"kind": "example"
+},
+{
+"id": "be79a70e-e98a-41f3-a21e-fe9356d8a71a",
+"kind": "headword"
+},
+{
+"id": "be79a70e-e98a-41f3-a21e-fe9356d8a71a",
+"kind": "example"
+},
+{
+"id": "55c3a71e-f4ff-4401-a2e4-da44ce376ff0",
+"kind": "headword"
+},
+{
+"id": "55c3a71e-f4ff-4401-a2e4-da44ce376ff0",
+"kind": "example"
+},
+{
+"id": "90c98d52-3fa3-4ee1-97ec-de72f0d98727",
+"kind": "headword"
+},
+{
+"id": "90c98d52-3fa3-4ee1-97ec-de72f0d98727",
+"kind": "example"
+},
+{
+"id": "bcc5729e-2cba-4c4f-8963-3de01c6d146b",
+"kind": "headword"
+},
+{
+"id": "bcc5729e-2cba-4c4f-8963-3de01c6d146b",
+"kind": "example"
+},
+{
+"id": "e69d6dfd-2ecc-46d0-8862-d14fc75dc58d",
+"kind": "headword"
+},
+{
+"id": "e69d6dfd-2ecc-46d0-8862-d14fc75dc58d",
+"kind": "example"
+},
+{
+"id": "cc656814-b890-4910-8776-5cd8de3dfd71",
+"kind": "headword"
+},
+{
+"id": "cc656814-b890-4910-8776-5cd8de3dfd71",
+"kind": "example"
+},
+{
+"id": "dd5f76a8-0d58-44b9-8ebb-bbad5a47376a",
+"kind": "headword"
+},
+{
+"id": "dd5f76a8-0d58-44b9-8ebb-bbad5a47376a",
+"kind": "example"
+},
+{
+"id": "7db7c57f-3505-467b-b90b-0a558eded26f",
+"kind": "headword"
+},
+{
+"id": "7db7c57f-3505-467b-b90b-0a558eded26f",
+"kind": "example"
+},
+{
+"id": "415d9e2b-364e-4117-811b-0eabad45db0e",
+"kind": "headword"
+},
+{
+"id": "415d9e2b-364e-4117-811b-0eabad45db0e",
+"kind": "example"
+},
+{
+"id": "8feb6df6-eea6-4be3-97a8-a0db077b15ea",
+"kind": "headword"
+},
+{
+"id": "8feb6df6-eea6-4be3-97a8-a0db077b15ea",
+"kind": "example"
+},
+{
+"id": "b432a96a-9f36-4a56-96dd-1c1983590279",
+"kind": "headword"
+},
+{
+"id": "b432a96a-9f36-4a56-96dd-1c1983590279",
+"kind": "example"
+},
+{
+"id": "a8fb06f8-5256-46cd-82c1-8c8bfe3cfcdd",
+"kind": "headword"
+},
+{
+"id": "a8fb06f8-5256-46cd-82c1-8c8bfe3cfcdd",
+"kind": "example"
+},
+{
+"id": "30830062-9f6e-434d-aa33-0a6d5ba9a93d",
+"kind": "headword"
+},
+{
+"id": "30830062-9f6e-434d-aa33-0a6d5ba9a93d",
+"kind": "example"
+},
+{
+"id": "345659f5-13d4-4c42-a6a6-3450c19eecb6",
+"kind": "headword"
+},
+{
+"id": "345659f5-13d4-4c42-a6a6-3450c19eecb6",
+"kind": "example"
+},
+{
+"id": "629a0799-4bc5-42c6-8d1c-e5fb7f9adb92",
+"kind": "headword"
+},
+{
+"id": "629a0799-4bc5-42c6-8d1c-e5fb7f9adb92",
+"kind": "example"
+},
+{
+"id": "743f868f-6b57-47d7-9b4e-b4d57e04c5a3",
+"kind": "headword"
+},
+{
+"id": "743f868f-6b57-47d7-9b4e-b4d57e04c5a3",
+"kind": "example"
+},
+{
+"id": "a5efe830-455a-47a0-bb58-ef9dc12589e9",
+"kind": "headword"
+},
+{
+"id": "a5efe830-455a-47a0-bb58-ef9dc12589e9",
+"kind": "example"
+},
+{
+"id": "c60db313-2539-47eb-a018-03d3fff9cce8",
+"kind": "headword"
+},
+{
+"id": "c60db313-2539-47eb-a018-03d3fff9cce8",
+"kind": "example"
+},
+{
+"id": "5f55acbc-cb4f-44a3-b866-ac5b57ed81cb",
+"kind": "headword"
+},
+{
+"id": "5f55acbc-cb4f-44a3-b866-ac5b57ed81cb",
+"kind": "example"
+},
+{
+"id": "8a75e3c3-941e-4a0c-a2cf-a05cf732921e",
+"kind": "headword"
+},
+{
+"id": "8a75e3c3-941e-4a0c-a2cf-a05cf732921e",
+"kind": "example"
+},
+{
+"id": "95c10fca-8b4d-40d3-b740-25231a15f0d1",
+"kind": "headword"
+},
+{
+"id": "95c10fca-8b4d-40d3-b740-25231a15f0d1",
+"kind": "example"
+},
+{
+"id": "501855ef-68fe-42b8-a564-0c81006cf27a",
+"kind": "headword"
+},
+{
+"id": "501855ef-68fe-42b8-a564-0c81006cf27a",
+"kind": "example"
+},
+{
+"id": "a2b6345e-dde9-4472-b054-1c9097201239",
+"kind": "headword"
+},
+{
+"id": "a2b6345e-dde9-4472-b054-1c9097201239",
+"kind": "example"
+},
+{
+"id": "befeedf2-383c-44ca-9310-106306182d86",
+"kind": "headword"
+},
+{
+"id": "befeedf2-383c-44ca-9310-106306182d86",
+"kind": "example"
+},
+{
+"id": "6653937e-f28e-4ba6-9a23-1f1b5c70d447",
+"kind": "headword"
+},
+{
+"id": "6653937e-f28e-4ba6-9a23-1f1b5c70d447",
+"kind": "example"
+},
+{
+"id": "7159cd28-d614-4f11-b81d-e3a949203683",
+"kind": "headword"
+},
+{
+"id": "7159cd28-d614-4f11-b81d-e3a949203683",
+"kind": "example"
+},
+{
+"id": "0c85ea4b-553f-4e08-a5f0-ba4e8c28c65f",
+"kind": "headword"
+},
+{
+"id": "0c85ea4b-553f-4e08-a5f0-ba4e8c28c65f",
+"kind": "example"
+},
+{
+"id": "c6b67ee8-5515-4407-ba0f-b6e4c6fe4a89",
+"kind": "headword"
+},
+{
+"id": "c6b67ee8-5515-4407-ba0f-b6e4c6fe4a89",
+"kind": "example"
+},
+{
+"id": "c76621f7-99e8-438d-86e8-add922cf1bc1",
+"kind": "headword"
+},
+{
+"id": "c76621f7-99e8-438d-86e8-add922cf1bc1",
+"kind": "example"
+},
+{
+"id": "642ccf83-d292-42f7-98e0-4c9bfcaa5989",
+"kind": "headword"
+},
+{
+"id": "642ccf83-d292-42f7-98e0-4c9bfcaa5989",
+"kind": "example"
+},
+{
+"id": "7ab22715-762c-419b-a334-b84c35df944f",
+"kind": "headword"
+},
+{
+"id": "7ab22715-762c-419b-a334-b84c35df944f",
+"kind": "example"
+},
+{
+"id": "54fecffc-ff32-49d4-9aa6-086b2efd17f6",
+"kind": "headword"
+},
+{
+"id": "54fecffc-ff32-49d4-9aa6-086b2efd17f6",
+"kind": "example"
+},
+{
+"id": "0323d4ec-dd14-419f-a63d-fef3a339370b",
+"kind": "headword"
+},
+{
+"id": "0323d4ec-dd14-419f-a63d-fef3a339370b",
+"kind": "example"
+},
+{
+"id": "330dfb12-749d-43fe-875a-4118d8344973",
+"kind": "headword"
+},
+{
+"id": "330dfb12-749d-43fe-875a-4118d8344973",
+"kind": "example"
+},
+{
+"id": "c83383fc-88fe-4be4-9cfd-e1d32bd1c75b",
+"kind": "headword"
+},
+{
+"id": "c83383fc-88fe-4be4-9cfd-e1d32bd1c75b",
+"kind": "example"
+},
+{
+"id": "8b2dd0a8-c8a8-451e-bde1-83c71ee174a6",
+"kind": "headword"
+},
+{
+"id": "8b2dd0a8-c8a8-451e-bde1-83c71ee174a6",
+"kind": "example"
+},
+{
+"id": "58eb895c-b68a-4bcc-b7c9-c99e45f63307",
+"kind": "headword"
+},
+{
+"id": "58eb895c-b68a-4bcc-b7c9-c99e45f63307",
+"kind": "example"
+},
+{
+"id": "fa5d1682-13f3-4c13-b96d-8dd701158fe1",
+"kind": "headword"
+},
+{
+"id": "fa5d1682-13f3-4c13-b96d-8dd701158fe1",
+"kind": "example"
+},
+{
+"id": "28cde997-0984-4ae2-8956-cc6fbd42479b",
+"kind": "headword"
+},
+{
+"id": "28cde997-0984-4ae2-8956-cc6fbd42479b",
+"kind": "example"
+},
+{
+"id": "c4950df8-c100-40b0-a2a8-1aebad3cc1bf",
+"kind": "headword"
+},
+{
+"id": "c4950df8-c100-40b0-a2a8-1aebad3cc1bf",
+"kind": "example"
+},
+{
+"id": "1d14deec-e83a-4684-a85e-711e4a9f0eef",
+"kind": "headword"
+},
+{
+"id": "1d14deec-e83a-4684-a85e-711e4a9f0eef",
+"kind": "example"
+},
+{
+"id": "67afdad9-27a5-4bc6-9e41-4d01982d17cf",
+"kind": "headword"
+},
+{
+"id": "67afdad9-27a5-4bc6-9e41-4d01982d17cf",
+"kind": "example"
+},
+{
+"id": "b296fb1a-c810-48cb-a5e4-ea1b5f50b26d",
+"kind": "headword"
+},
+{
+"id": "b296fb1a-c810-48cb-a5e4-ea1b5f50b26d",
+"kind": "example"
+},
+{
+"id": "18b88e3d-af52-4300-ae5e-3f2b0896d21d",
+"kind": "headword"
+},
+{
+"id": "18b88e3d-af52-4300-ae5e-3f2b0896d21d",
+"kind": "example"
+},
+{
+"id": "b2806293-35ff-405b-8018-475fa1dbde4e",
+"kind": "headword"
+},
+{
+"id": "b2806293-35ff-405b-8018-475fa1dbde4e",
+"kind": "example"
+},
+{
+"id": "4d032c58-b388-423d-8f21-a3a07ac4326a",
+"kind": "headword"
+},
+{
+"id": "4d032c58-b388-423d-8f21-a3a07ac4326a",
+"kind": "example"
+},
+{
+"id": "4696d437-ac68-4e68-8ac6-933361c9f400",
+"kind": "headword"
+},
+{
+"id": "4696d437-ac68-4e68-8ac6-933361c9f400",
+"kind": "example"
+},
+{
+"id": "79eb1372-2467-4cb0-a5fe-385b86814206",
+"kind": "headword"
+},
+{
+"id": "79eb1372-2467-4cb0-a5fe-385b86814206",
+"kind": "example"
+},
+{
+"id": "e9e74604-3544-4a06-b78d-849aa3fd5e75",
+"kind": "headword"
+},
+{
+"id": "e9e74604-3544-4a06-b78d-849aa3fd5e75",
+"kind": "example"
+},
+{
+"id": "9737e5a2-cbb5-44a4-a0e5-e6cc68c37d94",
+"kind": "headword"
+},
+{
+"id": "9737e5a2-cbb5-44a4-a0e5-e6cc68c37d94",
+"kind": "example"
+},
+{
+"id": "3c960c30-96d6-471e-9016-6dcea9949e9b",
+"kind": "headword"
+},
+{
+"id": "3c960c30-96d6-471e-9016-6dcea9949e9b",
+"kind": "example"
+},
+{
+"id": "808e499f-63f6-48d9-a9b0-0a4a919b18a9",
+"kind": "headword"
+},
+{
+"id": "808e499f-63f6-48d9-a9b0-0a4a919b18a9",
+"kind": "example"
+},
+{
+"id": "62791335-7e84-4856-9af3-84c9da8ef254",
+"kind": "headword"
+},
+{
+"id": "62791335-7e84-4856-9af3-84c9da8ef254",
+"kind": "example"
+},
+{
+"id": "ff21b07b-8075-478d-90f9-d0001edc9a17",
+"kind": "headword"
+},
+{
+"id": "ff21b07b-8075-478d-90f9-d0001edc9a17",
+"kind": "example"
+},
+{
+"id": "14a52ce9-5028-4456-a241-0d818d686339",
+"kind": "headword"
+},
+{
+"id": "14a52ce9-5028-4456-a241-0d818d686339",
+"kind": "example"
+},
+{
+"id": "589b182e-42f5-4919-9855-863a9fa402fc",
+"kind": "headword"
+},
+{
+"id": "589b182e-42f5-4919-9855-863a9fa402fc",
+"kind": "example"
+},
+{
+"id": "c5c7c1f1-a482-4e92-a1f4-8847886ea495",
+"kind": "headword"
+},
+{
+"id": "c5c7c1f1-a482-4e92-a1f4-8847886ea495",
+"kind": "example"
+},
+{
+"id": "9cc13b1d-bd6a-4199-8c79-b55472539a3b",
+"kind": "headword"
+},
+{
+"id": "9cc13b1d-bd6a-4199-8c79-b55472539a3b",
+"kind": "example"
+},
+{
+"id": "af7e0f5f-e0f6-4695-8ed3-fe12e184e097",
+"kind": "headword"
+},
+{
+"id": "af7e0f5f-e0f6-4695-8ed3-fe12e184e097",
+"kind": "example"
+},
+{
+"id": "ca1de16f-ee79-48e2-9f9d-4dd9fece252a",
+"kind": "headword"
+},
+{
+"id": "ca1de16f-ee79-48e2-9f9d-4dd9fece252a",
+"kind": "example"
+},
+{
+"id": "93c05278-794a-4ac6-8e24-00a732c55b7b",
+"kind": "headword"
+},
+{
+"id": "93c05278-794a-4ac6-8e24-00a732c55b7b",
+"kind": "example"
+},
+{
+"id": "5703db28-074a-419f-bda5-b2623434114e",
+"kind": "headword"
+},
+{
+"id": "5703db28-074a-419f-bda5-b2623434114e",
+"kind": "example"
+},
+{
+"id": "34402089-2799-4029-be08-e6e3b69e0178",
+"kind": "headword"
+},
+{
+"id": "34402089-2799-4029-be08-e6e3b69e0178",
+"kind": "example"
+},
+{
+"id": "96614b1e-6272-498b-b8ba-1844e7978d29",
+"kind": "headword"
+},
+{
+"id": "96614b1e-6272-498b-b8ba-1844e7978d29",
+"kind": "example"
+},
+{
+"id": "da996c25-5346-49a9-9b62-aa94b96afe6d",
+"kind": "headword"
+},
+{
+"id": "da996c25-5346-49a9-9b62-aa94b96afe6d",
+"kind": "example"
+},
+{
+"id": "832f98eb-5a1d-4d20-94ef-801e560d6591",
+"kind": "headword"
+},
+{
+"id": "832f98eb-5a1d-4d20-94ef-801e560d6591",
+"kind": "example"
+},
+{
+"id": "b6f0d13d-6466-4e97-ae17-b688e3836ea1",
+"kind": "headword"
+},
+{
+"id": "b6f0d13d-6466-4e97-ae17-b688e3836ea1",
+"kind": "example"
+},
+{
+"id": "8b497c92-a761-4d54-9d01-38f9172a717c",
+"kind": "headword"
+},
+{
+"id": "8b497c92-a761-4d54-9d01-38f9172a717c",
+"kind": "example"
+},
+{
+"id": "3775b638-ef3b-4003-aefd-c21d5cb7afa7",
+"kind": "headword"
+},
+{
+"id": "3775b638-ef3b-4003-aefd-c21d5cb7afa7",
+"kind": "example"
+},
+{
+"id": "41797a7b-f3dc-4783-82c3-9d51679cef8f",
+"kind": "headword"
+},
+{
+"id": "41797a7b-f3dc-4783-82c3-9d51679cef8f",
+"kind": "example"
+},
+{
+"id": "0225d27e-08c2-40b1-946f-c76f88a9e06a",
+"kind": "headword"
+},
+{
+"id": "0225d27e-08c2-40b1-946f-c76f88a9e06a",
+"kind": "example"
+},
+{
+"id": "eca70e6c-f357-4df4-9c47-9dc1e6a09dac",
+"kind": "headword"
+},
+{
+"id": "eca70e6c-f357-4df4-9c47-9dc1e6a09dac",
+"kind": "example"
+},
+{
+"id": "1ff15cbe-9fa0-44a3-a354-b3728e4ba59a",
+"kind": "headword"
+},
+{
+"id": "1ff15cbe-9fa0-44a3-a354-b3728e4ba59a",
+"kind": "example"
+},
+{
+"id": "41d7f3be-56bd-420a-bd60-ecd7938cb79c",
+"kind": "headword"
+},
+{
+"id": "41d7f3be-56bd-420a-bd60-ecd7938cb79c",
+"kind": "example"
+},
+{
+"id": "511ed531-cf06-4c9d-8998-33e296c6efac",
+"kind": "headword"
+},
+{
+"id": "511ed531-cf06-4c9d-8998-33e296c6efac",
+"kind": "example"
+},
+{
+"id": "585dbf10-bb2b-41a3-aefa-4e76603b47a4",
+"kind": "headword"
+},
+{
+"id": "585dbf10-bb2b-41a3-aefa-4e76603b47a4",
+"kind": "example"
+},
+{
+"id": "7f2cc83b-adad-4847-8232-58fb763178b5",
+"kind": "headword"
+},
+{
+"id": "7f2cc83b-adad-4847-8232-58fb763178b5",
+"kind": "example"
+},
+{
+"id": "340e8780-ffa6-4d2d-be88-de7444876cb3",
+"kind": "headword"
+},
+{
+"id": "340e8780-ffa6-4d2d-be88-de7444876cb3",
+"kind": "example"
+},
+{
+"id": "3f987517-cdeb-49db-b809-32084bf284ee",
+"kind": "headword"
+},
+{
+"id": "3f987517-cdeb-49db-b809-32084bf284ee",
+"kind": "example"
+},
+{
+"id": "2c18d247-6401-4384-ba92-f3c6e288cf8d",
+"kind": "headword"
+},
+{
+"id": "2c18d247-6401-4384-ba92-f3c6e288cf8d",
+"kind": "example"
+},
+{
+"id": "0c1de73b-1912-47ee-8647-8fe1ffff13c9",
+"kind": "headword"
+},
+{
+"id": "0c1de73b-1912-47ee-8647-8fe1ffff13c9",
+"kind": "example"
+},
+{
+"id": "b9b3f85f-3662-472b-97bf-5d4fb39efc46",
+"kind": "headword"
+},
+{
+"id": "b9b3f85f-3662-472b-97bf-5d4fb39efc46",
+"kind": "example"
+},
+{
+"id": "c73b3649-a607-4414-be96-fc6b4023439a",
+"kind": "headword"
+},
+{
+"id": "c73b3649-a607-4414-be96-fc6b4023439a",
+"kind": "example"
+},
+{
+"id": "26dc8989-4c56-4a5c-a8d4-73db1d493fd5",
+"kind": "headword"
+},
+{
+"id": "26dc8989-4c56-4a5c-a8d4-73db1d493fd5",
+"kind": "example"
+},
+{
+"id": "7d4df472-c14a-462d-ae8c-6b588d1d08f7",
+"kind": "headword"
+},
+{
+"id": "7d4df472-c14a-462d-ae8c-6b588d1d08f7",
+"kind": "example"
+},
+{
+"id": "026738ba-6719-4d9e-96b8-7993da0a8878",
+"kind": "headword"
+},
+{
+"id": "026738ba-6719-4d9e-96b8-7993da0a8878",
+"kind": "example"
+},
+{
+"id": "24495d7e-1ff9-4f66-b22f-4061c25b9c26",
+"kind": "headword"
+},
+{
+"id": "24495d7e-1ff9-4f66-b22f-4061c25b9c26",
+"kind": "example"
+},
+{
+"id": "0672f87d-3665-498f-b7f1-8e9d164c4cd9",
+"kind": "headword"
+},
+{
+"id": "0672f87d-3665-498f-b7f1-8e9d164c4cd9",
+"kind": "example"
+},
+{
+"id": "d567a673-170f-4457-98dd-65cdb63426a5",
+"kind": "headword"
+},
+{
+"id": "d567a673-170f-4457-98dd-65cdb63426a5",
+"kind": "example"
+},
+{
+"id": "cfd34513-1468-4ecc-bb7e-2b47b8820dbe",
+"kind": "headword"
+},
+{
+"id": "cfd34513-1468-4ecc-bb7e-2b47b8820dbe",
+"kind": "example"
+},
+{
+"id": "17dbb25b-8d76-4c05-9215-3c253de38772",
+"kind": "headword"
+},
+{
+"id": "17dbb25b-8d76-4c05-9215-3c253de38772",
+"kind": "example"
+},
+{
+"id": "894817ec-6935-41b1-bd2a-dac1b0ea3df8",
+"kind": "headword"
+},
+{
+"id": "894817ec-6935-41b1-bd2a-dac1b0ea3df8",
+"kind": "example"
+},
+{
+"id": "364bdc0d-33d5-4646-b234-024eff6b0f49",
+"kind": "headword"
+},
+{
+"id": "364bdc0d-33d5-4646-b234-024eff6b0f49",
+"kind": "example"
+},
+{
+"id": "dc0f2169-79e1-4a83-ac52-ed1d127c35e4",
+"kind": "headword"
+},
+{
+"id": "dc0f2169-79e1-4a83-ac52-ed1d127c35e4",
+"kind": "example"
+},
+{
+"id": "d681fcdc-b191-4527-a351-c6bd0ceec0b2",
+"kind": "headword"
+},
+{
+"id": "d681fcdc-b191-4527-a351-c6bd0ceec0b2",
+"kind": "example"
+},
+{
+"id": "a0d14675-0c4c-4ca7-8d16-6aea8762df27",
+"kind": "headword"
+},
+{
+"id": "a0d14675-0c4c-4ca7-8d16-6aea8762df27",
+"kind": "example"
+},
+{
+"id": "66f0f4d8-17de-43d6-a48f-cc7654690ce7",
+"kind": "headword"
+},
+{
+"id": "66f0f4d8-17de-43d6-a48f-cc7654690ce7",
+"kind": "example"
+},
+{
+"id": "918b37ef-48aa-4ac7-9526-625c37d6b506",
+"kind": "headword"
+},
+{
+"id": "918b37ef-48aa-4ac7-9526-625c37d6b506",
+"kind": "example"
+},
+{
+"id": "f2f2ac06-63cd-43f5-bc4c-cd41fc81198f",
+"kind": "headword"
+},
+{
+"id": "f2f2ac06-63cd-43f5-bc4c-cd41fc81198f",
+"kind": "example"
+},
+{
+"id": "d26f933a-9d8e-4e1c-b335-7bfb668d74df",
+"kind": "headword"
+},
+{
+"id": "d26f933a-9d8e-4e1c-b335-7bfb668d74df",
+"kind": "example"
+},
+{
+"id": "7b3b8ea2-9c0a-4867-8f82-e61208dd44d5",
+"kind": "headword"
+},
+{
+"id": "7b3b8ea2-9c0a-4867-8f82-e61208dd44d5",
+"kind": "example"
+},
+{
+"id": "d8757ccd-b8e6-478b-968e-cee9be95bf1c",
+"kind": "headword"
+},
+{
+"id": "d8757ccd-b8e6-478b-968e-cee9be95bf1c",
+"kind": "example"
+},
+{
+"id": "b935011a-cce4-4fdc-ad60-1ec14541ea43",
+"kind": "headword"
+},
+{
+"id": "b935011a-cce4-4fdc-ad60-1ec14541ea43",
+"kind": "example"
+},
+{
+"id": "964cf3c6-2108-47b8-9b96-6c2360aaa1c1",
+"kind": "headword"
+},
+{
+"id": "964cf3c6-2108-47b8-9b96-6c2360aaa1c1",
+"kind": "example"
+},
+{
+"id": "bf409e7e-e763-43f9-8120-58e1ad91238d",
+"kind": "headword"
+},
+{
+"id": "bf409e7e-e763-43f9-8120-58e1ad91238d",
+"kind": "example"
+},
+{
+"id": "e7e06a59-8623-42a0-a0bc-19dd0b17d7ea",
+"kind": "headword"
+},
+{
+"id": "e7e06a59-8623-42a0-a0bc-19dd0b17d7ea",
+"kind": "example"
+},
+{
+"id": "fb420d60-16c8-4797-9966-7b7dd7b10336",
+"kind": "headword"
+},
+{
+"id": "fb420d60-16c8-4797-9966-7b7dd7b10336",
+"kind": "example"
+},
+{
+"id": "5f817e4a-3042-4c80-8c62-dad03a6fb69d",
+"kind": "headword"
+},
+{
+"id": "5f817e4a-3042-4c80-8c62-dad03a6fb69d",
+"kind": "example"
+},
+{
+"id": "e64403e0-1188-42e5-8adb-c168976e448c",
+"kind": "headword"
+},
+{
+"id": "e64403e0-1188-42e5-8adb-c168976e448c",
+"kind": "example"
+},
+{
+"id": "bb8e283a-bc82-4cf1-b907-41e2c90546e7",
+"kind": "headword"
+},
+{
+"id": "bb8e283a-bc82-4cf1-b907-41e2c90546e7",
+"kind": "example"
+},
+{
+"id": "492ef4c6-db63-420b-adab-97cbb71826be",
+"kind": "headword"
+},
+{
+"id": "492ef4c6-db63-420b-adab-97cbb71826be",
+"kind": "example"
+},
+{
+"id": "f74dd93e-9416-489a-ad58-30079cc78374",
+"kind": "headword"
+},
+{
+"id": "f74dd93e-9416-489a-ad58-30079cc78374",
+"kind": "example"
+},
+{
+"id": "0aaaa1cb-7a67-4633-b4a7-9f1e2b8585a4",
+"kind": "headword"
+},
+{
+"id": "0aaaa1cb-7a67-4633-b4a7-9f1e2b8585a4",
+"kind": "example"
+},
+{
+"id": "432538c7-d4c8-40ee-b0a7-5e105ef9d360",
+"kind": "headword"
+},
+{
+"id": "432538c7-d4c8-40ee-b0a7-5e105ef9d360",
+"kind": "example"
+},
+{
+"id": "711c5004-d1bd-4de7-ae88-ecfb4a600918",
+"kind": "headword"
+},
+{
+"id": "711c5004-d1bd-4de7-ae88-ecfb4a600918",
+"kind": "example"
+},
+{
+"id": "5c40c38a-3c1c-479b-bc32-44b6aa434cf3",
+"kind": "headword"
+},
+{
+"id": "5c40c38a-3c1c-479b-bc32-44b6aa434cf3",
+"kind": "example"
+},
+{
+"id": "17147355-32db-4abd-b307-092e653339f7",
+"kind": "headword"
+},
+{
+"id": "17147355-32db-4abd-b307-092e653339f7",
+"kind": "example"
+},
+{
+"id": "5543ae6b-5836-4143-bec0-d24b66107ed5",
+"kind": "headword"
+},
+{
+"id": "5543ae6b-5836-4143-bec0-d24b66107ed5",
+"kind": "example"
+},
+{
+"id": "0aad38bc-156a-4998-894f-8deb30f94e21",
+"kind": "headword"
+},
+{
+"id": "0aad38bc-156a-4998-894f-8deb30f94e21",
+"kind": "example"
+},
+{
+"id": "e61f79b3-e20d-4b77-9da7-075880d6cc6d",
+"kind": "headword"
+},
+{
+"id": "e61f79b3-e20d-4b77-9da7-075880d6cc6d",
+"kind": "example"
+},
+{
+"id": "fdda9b33-aae7-479a-a607-0aa3fd8919d8",
+"kind": "headword"
+},
+{
+"id": "fdda9b33-aae7-479a-a607-0aa3fd8919d8",
+"kind": "example"
+},
+{
+"id": "d9c749a6-f262-4a76-a93e-7ff44b5b130a",
+"kind": "headword"
+},
+{
+"id": "d9c749a6-f262-4a76-a93e-7ff44b5b130a",
+"kind": "example"
+},
+{
+"id": "84e9f57e-5b56-48a9-a3b1-d7f2b9ba5703",
+"kind": "headword"
+},
+{
+"id": "84e9f57e-5b56-48a9-a3b1-d7f2b9ba5703",
+"kind": "example"
+},
+{
+"id": "50089388-bba6-4fb6-aa52-9296c617e6af",
+"kind": "headword"
+},
+{
+"id": "50089388-bba6-4fb6-aa52-9296c617e6af",
+"kind": "example"
+},
+{
+"id": "ed23801b-9822-40d2-94a6-149b0564ba9b",
+"kind": "headword"
+},
+{
+"id": "ed23801b-9822-40d2-94a6-149b0564ba9b",
+"kind": "example"
+},
+{
+"id": "2817b0b9-467a-4dde-b5a8-8f40676ffd9f",
+"kind": "headword"
+},
+{
+"id": "2817b0b9-467a-4dde-b5a8-8f40676ffd9f",
+"kind": "example"
+},
+{
+"id": "a24444f8-18ee-4f90-804b-9a03c1be9979",
+"kind": "headword"
+},
+{
+"id": "a24444f8-18ee-4f90-804b-9a03c1be9979",
+"kind": "example"
+},
+{
+"id": "91203d85-7a37-479a-97c7-e6f7b2dd08d2",
+"kind": "headword"
+},
+{
+"id": "91203d85-7a37-479a-97c7-e6f7b2dd08d2",
+"kind": "example"
+},
+{
+"id": "b45a69f2-00f8-4954-869a-3816bf16d637",
+"kind": "headword"
+},
+{
+"id": "b45a69f2-00f8-4954-869a-3816bf16d637",
+"kind": "example"
+},
+{
+"id": "0eba0e29-afe4-4bc9-a9f9-d6d518a3d9c4",
+"kind": "headword"
+},
+{
+"id": "0eba0e29-afe4-4bc9-a9f9-d6d518a3d9c4",
+"kind": "example"
+},
+{
+"id": "e1494ab3-d620-4a84-bd7c-c6cb29130d30",
+"kind": "headword"
+},
+{
+"id": "e1494ab3-d620-4a84-bd7c-c6cb29130d30",
+"kind": "example"
+},
+{
+"id": "66e36eb3-0e92-4e2b-89ca-04006839a16a",
+"kind": "headword"
+},
+{
+"id": "66e36eb3-0e92-4e2b-89ca-04006839a16a",
+"kind": "example"
+},
+{
+"id": "ec7a50e8-8c1f-4431-a91f-f857c24c0f94",
+"kind": "headword"
+},
+{
+"id": "ec7a50e8-8c1f-4431-a91f-f857c24c0f94",
+"kind": "example"
+},
+{
+"id": "4ba32cd4-bb10-4818-a399-92532e81de87",
+"kind": "headword"
+},
+{
+"id": "4ba32cd4-bb10-4818-a399-92532e81de87",
+"kind": "example"
+},
+{
+"id": "6628d840-dd5b-45dd-b583-c4c89ec96ea9",
+"kind": "headword"
+},
+{
+"id": "6628d840-dd5b-45dd-b583-c4c89ec96ea9",
+"kind": "example"
+},
+{
+"id": "b8586c11-d111-4833-8512-84d66218fe00",
+"kind": "headword"
+},
+{
+"id": "b8586c11-d111-4833-8512-84d66218fe00",
+"kind": "example"
+},
+{
+"id": "d158575c-d38d-4fc1-9614-addfa7108319",
+"kind": "headword"
+},
+{
+"id": "d158575c-d38d-4fc1-9614-addfa7108319",
+"kind": "example"
+},
+{
+"id": "c5b1f865-4202-4bed-abcf-24cc9c513bd0",
+"kind": "headword"
+},
+{
+"id": "c5b1f865-4202-4bed-abcf-24cc9c513bd0",
+"kind": "example"
+},
+{
+"id": "66a1080e-5ace-44c7-b9dd-9100d1605149",
+"kind": "headword"
+},
+{
+"id": "66a1080e-5ace-44c7-b9dd-9100d1605149",
+"kind": "example"
+},
+{
+"id": "cea7c28d-d788-4553-9e29-2a71e4257504",
+"kind": "headword"
+},
+{
+"id": "cea7c28d-d788-4553-9e29-2a71e4257504",
+"kind": "example"
+},
+{
+"id": "4ab43faa-80ac-4a3d-a291-08975422fbd9",
+"kind": "headword"
+},
+{
+"id": "4ab43faa-80ac-4a3d-a291-08975422fbd9",
+"kind": "example"
+},
+{
+"id": "0deb2546-e904-42bf-94b5-fac8243bcb65",
+"kind": "headword"
+},
+{
+"id": "0deb2546-e904-42bf-94b5-fac8243bcb65",
+"kind": "example"
+},
+{
+"id": "b26ce435-f855-4cdd-a4b5-2bd715727797",
+"kind": "headword"
+},
+{
+"id": "b26ce435-f855-4cdd-a4b5-2bd715727797",
+"kind": "example"
+},
+{
+"id": "acb2716b-73ea-42ae-8001-4271229b3c63",
+"kind": "headword"
+},
+{
+"id": "acb2716b-73ea-42ae-8001-4271229b3c63",
+"kind": "example"
+},
+{
+"id": "9133c63e-3155-4efb-907d-afb12259f612",
+"kind": "headword"
+},
+{
+"id": "9133c63e-3155-4efb-907d-afb12259f612",
+"kind": "example"
+},
+{
+"id": "d2f8cc7b-a161-4bc8-b60a-95d5b0e2e97c",
+"kind": "headword"
+},
+{
+"id": "d2f8cc7b-a161-4bc8-b60a-95d5b0e2e97c",
+"kind": "example"
+},
+{
+"id": "ba04159c-5ded-4b52-8c17-497a9e31805f",
+"kind": "headword"
+},
+{
+"id": "ba04159c-5ded-4b52-8c17-497a9e31805f",
+"kind": "example"
+},
+{
+"id": "30f2a72f-040d-4f29-9661-4bb342c13d4b",
+"kind": "headword"
+},
+{
+"id": "30f2a72f-040d-4f29-9661-4bb342c13d4b",
+"kind": "example"
+},
+{
+"id": "1e525a7f-a6e1-4a7f-8e95-641da4e77c2c",
+"kind": "headword"
+},
+{
+"id": "1e525a7f-a6e1-4a7f-8e95-641da4e77c2c",
+"kind": "example"
+},
+{
+"id": "104c2db1-7946-4532-8a4e-2c9a1d5afda0",
+"kind": "headword"
+},
+{
+"id": "104c2db1-7946-4532-8a4e-2c9a1d5afda0",
+"kind": "example"
+},
+{
+"id": "b6293682-89b0-4255-88ce-3ade49aec5dc",
+"kind": "headword"
+},
+{
+"id": "b6293682-89b0-4255-88ce-3ade49aec5dc",
+"kind": "example"
+},
+{
+"id": "fb11b000-4381-43cc-a7ff-3e9606490722",
+"kind": "headword"
+},
+{
+"id": "fb11b000-4381-43cc-a7ff-3e9606490722",
+"kind": "example"
+},
+{
+"id": "2e68a255-c46d-442c-af33-50c8bb98564a",
+"kind": "headword"
+},
+{
+"id": "2e68a255-c46d-442c-af33-50c8bb98564a",
+"kind": "example"
+},
+{
+"id": "7a4fcef5-bf0e-4053-9128-c4f2d35205f8",
+"kind": "headword"
+},
+{
+"id": "7a4fcef5-bf0e-4053-9128-c4f2d35205f8",
+"kind": "example"
+},
+{
+"id": "f9aab37f-ecf2-444d-bee7-bdb3d1b6fe15",
+"kind": "headword"
+},
+{
+"id": "f9aab37f-ecf2-444d-bee7-bdb3d1b6fe15",
+"kind": "example"
+},
+{
+"id": "0a24d725-4584-48ad-8a01-906ce515f180",
+"kind": "headword"
+},
+{
+"id": "0a24d725-4584-48ad-8a01-906ce515f180",
+"kind": "example"
+},
+{
+"id": "5079a456-fbca-42a3-af81-b3d5c6f9e65f",
+"kind": "headword"
+},
+{
+"id": "5079a456-fbca-42a3-af81-b3d5c6f9e65f",
+"kind": "example"
+},
+{
+"id": "dcbacc72-e430-40d2-b0cc-32624ccac10a",
+"kind": "headword"
+},
+{
+"id": "dcbacc72-e430-40d2-b0cc-32624ccac10a",
+"kind": "example"
+},
+{
+"id": "670daff9-fd61-495d-8709-fec7e70bda39",
+"kind": "headword"
+},
+{
+"id": "670daff9-fd61-495d-8709-fec7e70bda39",
+"kind": "example"
+},
+{
+"id": "77950724-31d3-4a0d-9ee8-947def18fae6",
+"kind": "headword"
+},
+{
+"id": "77950724-31d3-4a0d-9ee8-947def18fae6",
+"kind": "example"
+},
+{
+"id": "7dbd6d8d-9190-4967-aedc-2758b651b97e",
+"kind": "headword"
+},
+{
+"id": "7dbd6d8d-9190-4967-aedc-2758b651b97e",
+"kind": "example"
+},
+{
+"id": "cab2c9b3-5415-4876-b6cb-e39cf0af6553",
+"kind": "headword"
+},
+{
+"id": "cab2c9b3-5415-4876-b6cb-e39cf0af6553",
+"kind": "example"
+},
+{
+"id": "f76781b7-a98f-41be-8361-54f61a1a52cc",
+"kind": "headword"
+},
+{
+"id": "f76781b7-a98f-41be-8361-54f61a1a52cc",
+"kind": "example"
+},
+{
+"id": "bc57bfe1-3df1-4634-a7cf-021bdca49079",
+"kind": "headword"
+},
+{
+"id": "bc57bfe1-3df1-4634-a7cf-021bdca49079",
+"kind": "example"
+},
+{
+"id": "fcb956bb-b94c-4325-872c-bf142f567c61",
+"kind": "headword"
+},
+{
+"id": "fcb956bb-b94c-4325-872c-bf142f567c61",
+"kind": "example"
+},
+{
+"id": "df820ba2-ec4f-42ad-b25e-fb5146e76efc",
+"kind": "headword"
+},
+{
+"id": "df820ba2-ec4f-42ad-b25e-fb5146e76efc",
+"kind": "example"
+},
+{
+"id": "e8640e8c-8acf-4a11-82ec-20cdeafb3140",
+"kind": "headword"
+},
+{
+"id": "e8640e8c-8acf-4a11-82ec-20cdeafb3140",
+"kind": "example"
+},
+{
+"id": "5c30c123-eee5-49a6-8633-8b9555ad60b6",
+"kind": "headword"
+},
+{
+"id": "5c30c123-eee5-49a6-8633-8b9555ad60b6",
+"kind": "example"
+},
+{
+"id": "7dd107d4-10b4-427e-9441-4085d4efe78e",
+"kind": "headword"
+},
+{
+"id": "7dd107d4-10b4-427e-9441-4085d4efe78e",
+"kind": "example"
+},
+{
+"id": "cab833c7-1cef-4a42-bedf-429a782d2007",
+"kind": "headword"
+},
+{
+"id": "cab833c7-1cef-4a42-bedf-429a782d2007",
+"kind": "example"
+},
+{
+"id": "3c88598a-c6e1-4916-9384-f93e44e0fb39",
+"kind": "headword"
+},
+{
+"id": "3c88598a-c6e1-4916-9384-f93e44e0fb39",
+"kind": "example"
+},
+{
+"id": "956106ff-e66b-4676-902b-5acf4eac8388",
+"kind": "headword"
+},
+{
+"id": "956106ff-e66b-4676-902b-5acf4eac8388",
+"kind": "example"
+},
+{
+"id": "6e2534dc-5427-4a93-8cec-9752b3a5a704",
+"kind": "headword"
+},
+{
+"id": "6e2534dc-5427-4a93-8cec-9752b3a5a704",
+"kind": "example"
+},
+{
+"id": "2d030732-8385-4882-a43b-0d371de6226a",
+"kind": "headword"
+},
+{
+"id": "2d030732-8385-4882-a43b-0d371de6226a",
+"kind": "example"
+},
+{
+"id": "69735edf-e612-4e0c-a6ae-9b3d0f7119b0",
+"kind": "headword"
+},
+{
+"id": "69735edf-e612-4e0c-a6ae-9b3d0f7119b0",
+"kind": "example"
+},
+{
+"id": "62320a0d-3184-4b67-ba42-e29c89799d1e",
+"kind": "headword"
+},
+{
+"id": "62320a0d-3184-4b67-ba42-e29c89799d1e",
+"kind": "example"
+},
+{
+"id": "e31f5748-5554-4030-8c4a-b06dd02b047d",
+"kind": "headword"
+},
+{
+"id": "e31f5748-5554-4030-8c4a-b06dd02b047d",
+"kind": "example"
+},
+{
+"id": "94a0da6f-04f7-4c66-867b-c6030bea51db",
+"kind": "headword"
+},
+{
+"id": "94a0da6f-04f7-4c66-867b-c6030bea51db",
+"kind": "example"
+},
+{
+"id": "acf1f2c9-17cf-4522-bd46-c91bafedb200",
+"kind": "headword"
+},
+{
+"id": "acf1f2c9-17cf-4522-bd46-c91bafedb200",
+"kind": "example"
+},
+{
+"id": "d2ea84f9-9743-43d1-a698-9bf248090baf",
+"kind": "headword"
+},
+{
+"id": "d2ea84f9-9743-43d1-a698-9bf248090baf",
+"kind": "example"
+},
+{
+"id": "15eb2825-7c6a-4753-90e4-3d6ccd228669",
+"kind": "headword"
+},
+{
+"id": "15eb2825-7c6a-4753-90e4-3d6ccd228669",
+"kind": "example"
+},
+{
+"id": "c074e327-112d-40b4-a950-ec663351a50c",
+"kind": "headword"
+},
+{
+"id": "c074e327-112d-40b4-a950-ec663351a50c",
+"kind": "example"
+},
+{
+"id": "f22e4b3a-3a7a-4267-a931-05cfd77cf0dc",
+"kind": "headword"
+},
+{
+"id": "f22e4b3a-3a7a-4267-a931-05cfd77cf0dc",
+"kind": "example"
+},
+{
+"id": "4d38f0c4-887b-447b-920a-a4ac4db9cdd3",
+"kind": "headword"
+},
+{
+"id": "4d38f0c4-887b-447b-920a-a4ac4db9cdd3",
+"kind": "example"
+},
+{
+"id": "3f0db2de-77a7-49db-98c8-b9e764aa3c8b",
+"kind": "headword"
+},
+{
+"id": "3f0db2de-77a7-49db-98c8-b9e764aa3c8b",
+"kind": "example"
+},
+{
+"id": "9c36e011-30cb-4466-8c1c-cf665d278b35",
+"kind": "headword"
+},
+{
+"id": "9c36e011-30cb-4466-8c1c-cf665d278b35",
+"kind": "example"
+},
+{
+"id": "c9c1d4bd-7dad-4bda-8179-1880f09321a3",
+"kind": "headword"
+},
+{
+"id": "c9c1d4bd-7dad-4bda-8179-1880f09321a3",
+"kind": "example"
+},
+{
+"id": "d311cd57-57bf-4a75-95b3-0bfa3e698890",
+"kind": "headword"
+},
+{
+"id": "d311cd57-57bf-4a75-95b3-0bfa3e698890",
+"kind": "example"
+},
+{
+"id": "a0acc614-9c3a-4a4b-a615-5a2b424d3ccd",
+"kind": "headword"
+},
+{
+"id": "a0acc614-9c3a-4a4b-a615-5a2b424d3ccd",
+"kind": "example"
+},
+{
+"id": "239fbefe-15ef-4712-be21-072f46084594",
+"kind": "headword"
+},
+{
+"id": "239fbefe-15ef-4712-be21-072f46084594",
+"kind": "example"
+},
+{
+"id": "2c29d356-4a1c-42a4-a159-7f85861c5f03",
+"kind": "headword"
+},
+{
+"id": "2c29d356-4a1c-42a4-a159-7f85861c5f03",
+"kind": "example"
+},
+{
+"id": "d6b07506-1a03-475e-9373-c42ccee46dbd",
+"kind": "headword"
+},
+{
+"id": "d6b07506-1a03-475e-9373-c42ccee46dbd",
+"kind": "example"
+},
+{
+"id": "e2ab2e83-3713-4f8a-aa33-1c3f2127c3b5",
+"kind": "headword"
+},
+{
+"id": "e2ab2e83-3713-4f8a-aa33-1c3f2127c3b5",
+"kind": "example"
+},
+{
+"id": "20105414-a623-42fc-95f5-5ff98b4e47ce",
+"kind": "headword"
+},
+{
+"id": "20105414-a623-42fc-95f5-5ff98b4e47ce",
+"kind": "example"
+},
+{
+"id": "8edda94c-f6c7-4f7d-b401-c0c4094dc784",
+"kind": "headword"
+},
+{
+"id": "8edda94c-f6c7-4f7d-b401-c0c4094dc784",
+"kind": "example"
+},
+{
+"id": "3f5a2403-808b-43ca-8891-6a3e59c1e488",
+"kind": "headword"
+},
+{
+"id": "3f5a2403-808b-43ca-8891-6a3e59c1e488",
+"kind": "example"
+},
+{
+"id": "5db02796-2eee-4651-818d-43b4f668ffcb",
+"kind": "headword"
+},
+{
+"id": "5db02796-2eee-4651-818d-43b4f668ffcb",
+"kind": "example"
+},
+{
+"id": "a3ba5994-4fdd-4f07-b59d-7f2595fa5b3e",
+"kind": "headword"
+},
+{
+"id": "a3ba5994-4fdd-4f07-b59d-7f2595fa5b3e",
+"kind": "example"
+},
+{
+"id": "f7540a11-aa3a-4673-81b8-910bb0e5a6f1",
+"kind": "headword"
+},
+{
+"id": "f7540a11-aa3a-4673-81b8-910bb0e5a6f1",
+"kind": "example"
+},
+{
+"id": "74941868-6f49-4854-889e-2b53f49e395e",
+"kind": "headword"
+},
+{
+"id": "74941868-6f49-4854-889e-2b53f49e395e",
+"kind": "example"
+},
+{
+"id": "96b3a017-1406-4884-9d82-c15a4f6873a4",
+"kind": "headword"
+},
+{
+"id": "96b3a017-1406-4884-9d82-c15a4f6873a4",
+"kind": "example"
+},
+{
+"id": "aaca8cd2-9f5c-40bd-a5fc-4068ec0dac88",
+"kind": "headword"
+},
+{
+"id": "aaca8cd2-9f5c-40bd-a5fc-4068ec0dac88",
+"kind": "example"
+},
+{
+"id": "3307a9c3-ad45-4f49-93db-773e781be569",
+"kind": "headword"
+},
+{
+"id": "3307a9c3-ad45-4f49-93db-773e781be569",
+"kind": "example"
+},
+{
+"id": "4ae2d7b2-73ac-4ed8-b8d7-47e404061ec9",
+"kind": "headword"
+},
+{
+"id": "4ae2d7b2-73ac-4ed8-b8d7-47e404061ec9",
+"kind": "example"
+},
+{
+"id": "4d441210-49ba-456a-8ed3-8549537458ea",
+"kind": "headword"
+},
+{
+"id": "4d441210-49ba-456a-8ed3-8549537458ea",
+"kind": "example"
+},
+{
+"id": "99b40c9e-ca79-4edd-849f-2084c9c49ec8",
+"kind": "headword"
+},
+{
+"id": "99b40c9e-ca79-4edd-849f-2084c9c49ec8",
+"kind": "example"
+},
+{
+"id": "73e4f9a8-9fe1-47be-badc-772f7ef98f7c",
+"kind": "headword"
+},
+{
+"id": "73e4f9a8-9fe1-47be-badc-772f7ef98f7c",
+"kind": "example"
+},
+{
+"id": "02c735a9-9bbf-43e7-b454-01b19f417510",
+"kind": "headword"
+},
+{
+"id": "02c735a9-9bbf-43e7-b454-01b19f417510",
+"kind": "example"
+},
+{
+"id": "d21a3b51-2fb6-43f6-9e7a-796afef8a5e8",
+"kind": "headword"
+},
+{
+"id": "d21a3b51-2fb6-43f6-9e7a-796afef8a5e8",
+"kind": "example"
+},
+{
+"id": "8219dae7-2c9f-4c43-879a-d7445a152973",
+"kind": "headword"
+},
+{
+"id": "8219dae7-2c9f-4c43-879a-d7445a152973",
+"kind": "example"
+},
+{
+"id": "10db43d5-6eaa-43bc-8c2b-8a64f27545bc",
+"kind": "headword"
+},
+{
+"id": "10db43d5-6eaa-43bc-8c2b-8a64f27545bc",
+"kind": "example"
+},
+{
+"id": "3124e17f-8cef-4e1a-aef8-2dcecda575a6",
+"kind": "headword"
+},
+{
+"id": "3124e17f-8cef-4e1a-aef8-2dcecda575a6",
+"kind": "example"
+},
+{
+"id": "ec1f3b25-b3e2-4057-b011-b6c12a0c815d",
+"kind": "headword"
+},
+{
+"id": "ec1f3b25-b3e2-4057-b011-b6c12a0c815d",
+"kind": "example"
+},
+{
+"id": "0678683c-378b-419a-a228-f3fc48257ad9",
+"kind": "headword"
+},
+{
+"id": "0678683c-378b-419a-a228-f3fc48257ad9",
+"kind": "example"
+},
+{
+"id": "d9d434d8-6196-41a6-840d-7d7362d6c290",
+"kind": "headword"
+},
+{
+"id": "d9d434d8-6196-41a6-840d-7d7362d6c290",
+"kind": "example"
+},
+{
+"id": "e62c6873-9d5b-4bd5-b5fd-53fded6777fb",
+"kind": "headword"
+},
+{
+"id": "e62c6873-9d5b-4bd5-b5fd-53fded6777fb",
+"kind": "example"
+},
+{
+"id": "f762a39d-a3e7-4bbd-a8ea-a234bc9d50c7",
+"kind": "headword"
+},
+{
+"id": "f762a39d-a3e7-4bbd-a8ea-a234bc9d50c7",
+"kind": "example"
+},
+{
+"id": "10091a29-f50e-4d35-abd2-3218a82f1c41",
+"kind": "headword"
+},
+{
+"id": "10091a29-f50e-4d35-abd2-3218a82f1c41",
+"kind": "example"
+},
+{
+"id": "04765966-f89c-49bf-9f01-932013d27606",
+"kind": "headword"
+},
+{
+"id": "04765966-f89c-49bf-9f01-932013d27606",
+"kind": "example"
+},
+{
+"id": "73607285-0ee5-427c-a2ea-bc4a3f091c19",
+"kind": "headword"
+},
+{
+"id": "73607285-0ee5-427c-a2ea-bc4a3f091c19",
+"kind": "example"
+},
+{
+"id": "b339456d-0f4b-4e37-b420-168c22414229",
+"kind": "headword"
+},
+{
+"id": "b339456d-0f4b-4e37-b420-168c22414229",
+"kind": "example"
+},
+{
+"id": "6e3c7175-836e-4909-ba38-fe7763f6c6b6",
+"kind": "headword"
+},
+{
+"id": "6e3c7175-836e-4909-ba38-fe7763f6c6b6",
+"kind": "example"
+},
+{
+"id": "8720e1d8-8276-421f-a54f-500aa5df95ae",
+"kind": "headword"
+},
+{
+"id": "8720e1d8-8276-421f-a54f-500aa5df95ae",
+"kind": "example"
+},
+{
+"id": "1522460a-4abb-40f4-aee7-01907898f129",
+"kind": "headword"
+},
+{
+"id": "1522460a-4abb-40f4-aee7-01907898f129",
+"kind": "example"
+},
+{
+"id": "9db0314e-c634-4d6e-88e0-f1ca342457a3",
+"kind": "headword"
+},
+{
+"id": "9db0314e-c634-4d6e-88e0-f1ca342457a3",
+"kind": "example"
+},
+{
+"id": "8b6f0e17-5e37-476b-9ce7-7ecd75199e68",
+"kind": "headword"
+},
+{
+"id": "8b6f0e17-5e37-476b-9ce7-7ecd75199e68",
+"kind": "example"
+},
+{
+"id": "285fb085-81ca-4ea6-9c2e-ed162e047d4b",
+"kind": "headword"
+},
+{
+"id": "285fb085-81ca-4ea6-9c2e-ed162e047d4b",
+"kind": "example"
+},
+{
+"id": "e9e7fa7e-2016-4e34-b010-1311e7f4275d",
+"kind": "headword"
+},
+{
+"id": "e9e7fa7e-2016-4e34-b010-1311e7f4275d",
+"kind": "example"
+},
+{
+"id": "1b1e4bd7-3be0-4eb1-bc08-1a8730482e6a",
+"kind": "headword"
+},
+{
+"id": "1b1e4bd7-3be0-4eb1-bc08-1a8730482e6a",
+"kind": "example"
+},
+{
+"id": "e26af21e-59f5-4932-8499-3ac87ac10294",
+"kind": "headword"
+},
+{
+"id": "e26af21e-59f5-4932-8499-3ac87ac10294",
+"kind": "example"
+},
+{
+"id": "4c8a057a-0de9-4b43-bbcd-82d13b901616",
+"kind": "headword"
+},
+{
+"id": "4c8a057a-0de9-4b43-bbcd-82d13b901616",
+"kind": "example"
+},
+{
+"id": "0814dba6-b28c-4a49-8685-ce40ce3628c2",
+"kind": "headword"
+},
+{
+"id": "0814dba6-b28c-4a49-8685-ce40ce3628c2",
+"kind": "example"
+},
+{
+"id": "019c549a-3755-4a58-9901-2557fe9ac855",
+"kind": "headword"
+},
+{
+"id": "019c549a-3755-4a58-9901-2557fe9ac855",
+"kind": "example"
+},
+{
+"id": "afbb06c1-1fcd-44c5-acd5-dc8881af5ab0",
+"kind": "headword"
+},
+{
+"id": "afbb06c1-1fcd-44c5-acd5-dc8881af5ab0",
+"kind": "example"
+},
+{
+"id": "c859813a-1e6c-47cb-9b59-364e57504939",
+"kind": "headword"
+},
+{
+"id": "c859813a-1e6c-47cb-9b59-364e57504939",
+"kind": "example"
+},
+{
+"id": "bed8be8e-06f7-45ce-9f08-7d921a0e703f",
+"kind": "headword"
+},
+{
+"id": "bed8be8e-06f7-45ce-9f08-7d921a0e703f",
+"kind": "example"
+},
+{
+"id": "bc4b3224-62d5-4d57-92a4-620d377a6e45",
+"kind": "headword"
+},
+{
+"id": "bc4b3224-62d5-4d57-92a4-620d377a6e45",
+"kind": "example"
+},
+{
+"id": "5a243086-aea4-4c73-b16f-5105acda1a71",
+"kind": "headword"
+},
+{
+"id": "5a243086-aea4-4c73-b16f-5105acda1a71",
+"kind": "example"
+},
+{
+"id": "ead6fcc3-5ed0-4ee1-a7a6-43f256ab9a38",
+"kind": "headword"
+},
+{
+"id": "ead6fcc3-5ed0-4ee1-a7a6-43f256ab9a38",
+"kind": "example"
+},
+{
+"id": "0f9b20f8-e054-4b67-89d5-29789b10b99a",
+"kind": "headword"
+},
+{
+"id": "0f9b20f8-e054-4b67-89d5-29789b10b99a",
+"kind": "example"
+},
+{
+"id": "936bd4dc-0b79-4a2a-bb86-e0c2bd439391",
+"kind": "headword"
+},
+{
+"id": "936bd4dc-0b79-4a2a-bb86-e0c2bd439391",
+"kind": "example"
+},
+{
+"id": "f0fe7783-8678-42d0-b2b2-150b65f0391a",
+"kind": "headword"
+},
+{
+"id": "f0fe7783-8678-42d0-b2b2-150b65f0391a",
+"kind": "example"
+},
+{
+"id": "44960819-5b45-4079-9edc-bd4b4f5e198e",
+"kind": "headword"
+},
+{
+"id": "44960819-5b45-4079-9edc-bd4b4f5e198e",
+"kind": "example"
+},
+{
+"id": "1d74f8db-4973-4d08-9461-d5bdbb4277f6",
+"kind": "headword"
+},
+{
+"id": "1d74f8db-4973-4d08-9461-d5bdbb4277f6",
+"kind": "example"
+},
+{
+"id": "9711e63d-1da7-4361-b1be-a3b2585254fb",
+"kind": "headword"
+},
+{
+"id": "9711e63d-1da7-4361-b1be-a3b2585254fb",
+"kind": "example"
+},
+{
+"id": "845d1ec3-f85c-49c1-8ea1-c19b76772c08",
+"kind": "headword"
+},
+{
+"id": "845d1ec3-f85c-49c1-8ea1-c19b76772c08",
+"kind": "example"
+},
+{
+"id": "65d3fc2d-8eee-47a8-ae50-cbfbc5558fa4",
+"kind": "headword"
+},
+{
+"id": "65d3fc2d-8eee-47a8-ae50-cbfbc5558fa4",
+"kind": "example"
+},
+{
+"id": "7e9a22e8-f77a-49a6-9709-581d0d02c8fa",
+"kind": "headword"
+},
+{
+"id": "7e9a22e8-f77a-49a6-9709-581d0d02c8fa",
+"kind": "example"
+},
+{
+"id": "92fb25ef-75c8-4907-94b6-4cfa70a7c231",
+"kind": "headword"
+},
+{
+"id": "92fb25ef-75c8-4907-94b6-4cfa70a7c231",
+"kind": "example"
+},
+{
+"id": "be133641-cb68-484c-89ef-58fb0e584a13",
+"kind": "headword"
+},
+{
+"id": "be133641-cb68-484c-89ef-58fb0e584a13",
+"kind": "example"
+},
+{
+"id": "5a7f03cb-3413-474e-826d-faac7772b07d",
+"kind": "headword"
+},
+{
+"id": "5a7f03cb-3413-474e-826d-faac7772b07d",
+"kind": "example"
+},
+{
+"id": "a1ab47f6-415c-418e-982e-4cf06eae19ed",
+"kind": "headword"
+},
+{
+"id": "a1ab47f6-415c-418e-982e-4cf06eae19ed",
+"kind": "example"
+},
+{
+"id": "20c818f5-ab84-4e8e-ba7f-9f91d5aecb81",
+"kind": "headword"
+},
+{
+"id": "20c818f5-ab84-4e8e-ba7f-9f91d5aecb81",
+"kind": "example"
+},
+{
+"id": "88d29015-9565-4471-a9b6-9378380fdcdd",
+"kind": "headword"
+},
+{
+"id": "88d29015-9565-4471-a9b6-9378380fdcdd",
+"kind": "example"
+},
+{
+"id": "b4d07e88-d8f5-4f10-9d93-16e2026d6aa1",
+"kind": "headword"
+},
+{
+"id": "b4d07e88-d8f5-4f10-9d93-16e2026d6aa1",
+"kind": "example"
+},
+{
+"id": "e6f284ca-9233-44a5-a30e-25977ad2de87",
+"kind": "headword"
+},
+{
+"id": "e6f284ca-9233-44a5-a30e-25977ad2de87",
+"kind": "example"
+},
+{
+"id": "f0653df4-d01c-44d4-ae2c-d6344f66b93b",
+"kind": "headword"
+},
+{
+"id": "f0653df4-d01c-44d4-ae2c-d6344f66b93b",
+"kind": "example"
+},
+{
+"id": "06dfb7c6-4edf-47d7-89b2-107de5f691a8",
+"kind": "headword"
+},
+{
+"id": "06dfb7c6-4edf-47d7-89b2-107de5f691a8",
+"kind": "example"
+},
+{
+"id": "c16cff0b-c9cf-4204-acf7-929525b3d1cf",
+"kind": "headword"
+},
+{
+"id": "c16cff0b-c9cf-4204-acf7-929525b3d1cf",
+"kind": "example"
+},
+{
+"id": "59de94ab-3fc2-4bad-8750-c7dd09cbbc83",
+"kind": "headword"
+},
+{
+"id": "59de94ab-3fc2-4bad-8750-c7dd09cbbc83",
+"kind": "example"
+},
+{
+"id": "89533515-b41b-4a57-9b54-d030d68d023e",
+"kind": "headword"
+},
+{
+"id": "89533515-b41b-4a57-9b54-d030d68d023e",
+"kind": "example"
+},
+{
+"id": "3df84441-a485-402a-9200-8d40905d4f79",
+"kind": "headword"
+},
+{
+"id": "3df84441-a485-402a-9200-8d40905d4f79",
+"kind": "example"
+},
+{
+"id": "1f9b5a19-447b-4fba-bc6d-2806013fd513",
+"kind": "headword"
+},
+{
+"id": "1f9b5a19-447b-4fba-bc6d-2806013fd513",
+"kind": "example"
+},
+{
+"id": "5e2340be-1422-4e97-b96d-c50670ab7eb2",
+"kind": "headword"
+},
+{
+"id": "5e2340be-1422-4e97-b96d-c50670ab7eb2",
+"kind": "example"
+},
+{
+"id": "5ba61534-3064-4f9b-849a-d82a646d5321",
+"kind": "headword"
+},
+{
+"id": "5ba61534-3064-4f9b-849a-d82a646d5321",
+"kind": "example"
+},
+{
+"id": "7a8a5db2-a81b-446f-ba61-6616acc2b3f8",
+"kind": "headword"
+},
+{
+"id": "7a8a5db2-a81b-446f-ba61-6616acc2b3f8",
+"kind": "example"
+},
+{
+"id": "ca253b92-e5eb-401c-9ddc-974c596c0ee0",
+"kind": "headword"
+},
+{
+"id": "ca253b92-e5eb-401c-9ddc-974c596c0ee0",
+"kind": "example"
+},
+{
+"id": "b9c219fc-6daa-46ce-a93a-59eeda36363d",
+"kind": "headword"
+},
+{
+"id": "b9c219fc-6daa-46ce-a93a-59eeda36363d",
+"kind": "example"
+},
+{
+"id": "3c519489-b42e-41a4-9cc4-ec8d383fab98",
+"kind": "headword"
+},
+{
+"id": "3c519489-b42e-41a4-9cc4-ec8d383fab98",
+"kind": "example"
+},
+{
+"id": "0cd23c1b-e1be-446a-a684-cc5ca139c76f",
+"kind": "headword"
+},
+{
+"id": "0cd23c1b-e1be-446a-a684-cc5ca139c76f",
+"kind": "example"
+},
+{
+"id": "f366915b-0073-4902-9bab-e65c25cbcca3",
+"kind": "headword"
+},
+{
+"id": "f366915b-0073-4902-9bab-e65c25cbcca3",
+"kind": "example"
+},
+{
+"id": "c7d2bcdb-bc60-4968-978b-852a3b202deb",
+"kind": "headword"
+},
+{
+"id": "c7d2bcdb-bc60-4968-978b-852a3b202deb",
+"kind": "example"
+},
+{
+"id": "f1c9faae-2658-4c2a-8a7b-c48ef88abec4",
+"kind": "headword"
+},
+{
+"id": "f1c9faae-2658-4c2a-8a7b-c48ef88abec4",
+"kind": "example"
+},
+{
+"id": "b73ff5d7-2df4-4e44-9cb6-53a585b2ac51",
+"kind": "headword"
+},
+{
+"id": "b73ff5d7-2df4-4e44-9cb6-53a585b2ac51",
+"kind": "example"
+},
+{
+"id": "7b1b9318-0f03-4d91-bffb-eb473e81bc4f",
+"kind": "headword"
+},
+{
+"id": "7b1b9318-0f03-4d91-bffb-eb473e81bc4f",
+"kind": "example"
+},
+{
+"id": "4325041d-355c-4550-a83f-2930cf4bc2f6",
+"kind": "headword"
+},
+{
+"id": "4325041d-355c-4550-a83f-2930cf4bc2f6",
+"kind": "example"
+},
+{
+"id": "ac7f0335-f14c-4d48-b7f8-a129cb809d9d",
+"kind": "headword"
+},
+{
+"id": "ac7f0335-f14c-4d48-b7f8-a129cb809d9d",
+"kind": "example"
+},
+{
+"id": "bf60d907-e4a5-41bf-bf88-e7e3d17a510f",
+"kind": "headword"
+},
+{
+"id": "bf60d907-e4a5-41bf-bf88-e7e3d17a510f",
+"kind": "example"
+},
+{
+"id": "e77d318c-ab6b-4876-8b19-6d9333fde5a9",
+"kind": "headword"
+},
+{
+"id": "e77d318c-ab6b-4876-8b19-6d9333fde5a9",
+"kind": "example"
+},
+{
+"id": "89e56217-2711-4598-b6fb-a303c5dd2284",
+"kind": "headword"
+},
+{
+"id": "89e56217-2711-4598-b6fb-a303c5dd2284",
+"kind": "example"
+},
+{
+"id": "a6189de5-2148-439e-97a4-cb17c0316bf8",
+"kind": "headword"
+},
+{
+"id": "a6189de5-2148-439e-97a4-cb17c0316bf8",
+"kind": "example"
+},
+{
+"id": "3ee5f3c3-9a5b-40ab-85a7-a854c7f0dac7",
+"kind": "headword"
+},
+{
+"id": "3ee5f3c3-9a5b-40ab-85a7-a854c7f0dac7",
+"kind": "example"
+},
+{
+"id": "e059267f-83c0-4b4f-ab81-2b7c8e675ac4",
+"kind": "headword"
+},
+{
+"id": "e059267f-83c0-4b4f-ab81-2b7c8e675ac4",
+"kind": "example"
+},
+{
+"id": "ca9fa11a-48a9-4ceb-aa71-2fe2c09f2f06",
+"kind": "headword"
+},
+{
+"id": "ca9fa11a-48a9-4ceb-aa71-2fe2c09f2f06",
+"kind": "example"
+},
+{
+"id": "f78b3bb6-4e46-4452-9baa-0762b32b41ee",
+"kind": "headword"
+},
+{
+"id": "f78b3bb6-4e46-4452-9baa-0762b32b41ee",
+"kind": "example"
+},
+{
+"id": "05e8b670-fb7a-4fe8-9858-f1ffbf17127a",
+"kind": "headword"
+},
+{
+"id": "05e8b670-fb7a-4fe8-9858-f1ffbf17127a",
+"kind": "example"
+},
+{
+"id": "3413929d-6acf-4bb9-9a13-dbad18754ffb",
+"kind": "headword"
+},
+{
+"id": "3413929d-6acf-4bb9-9a13-dbad18754ffb",
+"kind": "example"
+},
+{
+"id": "2b279e6c-6a78-405c-934b-71f957ce26ce",
+"kind": "headword"
+},
+{
+"id": "2b279e6c-6a78-405c-934b-71f957ce26ce",
+"kind": "example"
+},
+{
+"id": "e1c829f1-906a-463e-863e-bfaa5cba8f57",
+"kind": "headword"
+},
+{
+"id": "e1c829f1-906a-463e-863e-bfaa5cba8f57",
+"kind": "example"
+},
+{
+"id": "0aad2346-f8e6-45b2-b219-2e3e0c431a08",
+"kind": "headword"
+},
+{
+"id": "0aad2346-f8e6-45b2-b219-2e3e0c431a08",
+"kind": "example"
+},
+{
+"id": "90087df2-a77b-4848-8a58-348fa7d0e884",
+"kind": "headword"
+},
+{
+"id": "90087df2-a77b-4848-8a58-348fa7d0e884",
+"kind": "example"
+},
+{
+"id": "2346455b-acf4-41a0-818a-1626aea229ee",
+"kind": "headword"
+},
+{
+"id": "2346455b-acf4-41a0-818a-1626aea229ee",
+"kind": "example"
+},
+{
+"id": "3effefc1-f0a3-4a72-8047-7f08decd6948",
+"kind": "headword"
+},
+{
+"id": "3effefc1-f0a3-4a72-8047-7f08decd6948",
+"kind": "example"
+},
+{
+"id": "06ea4fce-d58d-453b-afea-88e108c0f223",
+"kind": "headword"
+},
+{
+"id": "06ea4fce-d58d-453b-afea-88e108c0f223",
+"kind": "example"
+},
+{
+"id": "47116f4c-8812-4742-97d5-1b26bfeaa396",
+"kind": "headword"
+},
+{
+"id": "47116f4c-8812-4742-97d5-1b26bfeaa396",
+"kind": "example"
+},
+{
+"id": "9fa0d6e4-da12-4a96-a267-cc280b0597d5",
+"kind": "headword"
+},
+{
+"id": "9fa0d6e4-da12-4a96-a267-cc280b0597d5",
+"kind": "example"
+},
+{
+"id": "f92404f3-991c-4f27-ac0f-f77e251190de",
+"kind": "headword"
+},
+{
+"id": "f92404f3-991c-4f27-ac0f-f77e251190de",
+"kind": "example"
+},
+{
+"id": "31b2cba1-b143-48d3-bfea-bea8345e2a7b",
+"kind": "headword"
+},
+{
+"id": "31b2cba1-b143-48d3-bfea-bea8345e2a7b",
+"kind": "example"
+},
+{
+"id": "a2618ae7-06aa-47a6-bdd9-831e00199034",
+"kind": "headword"
+},
+{
+"id": "a2618ae7-06aa-47a6-bdd9-831e00199034",
+"kind": "example"
+},
+{
+"id": "52982cba-9bc9-47d9-8576-992ef6da6002",
+"kind": "headword"
+},
+{
+"id": "52982cba-9bc9-47d9-8576-992ef6da6002",
+"kind": "example"
+},
+{
+"id": "06108eda-2be4-4e61-a76a-db9e5ebfafab",
+"kind": "headword"
+},
+{
+"id": "06108eda-2be4-4e61-a76a-db9e5ebfafab",
+"kind": "example"
+},
+{
+"id": "6a74602c-ae83-4074-9ee6-1c2b1232430b",
+"kind": "headword"
+},
+{
+"id": "6a74602c-ae83-4074-9ee6-1c2b1232430b",
+"kind": "example"
+},
+{
+"id": "a7f0115b-4a13-4e2f-b8b3-7c5b1b52af97",
+"kind": "headword"
+},
+{
+"id": "a7f0115b-4a13-4e2f-b8b3-7c5b1b52af97",
+"kind": "example"
+},
+{
+"id": "9b62b457-d62a-4a95-91fe-440957a5b01a",
+"kind": "headword"
+},
+{
+"id": "9b62b457-d62a-4a95-91fe-440957a5b01a",
+"kind": "example"
+},
+{
+"id": "9f2b1147-6340-4b89-879f-17f7f063c511",
+"kind": "headword"
+},
+{
+"id": "9f2b1147-6340-4b89-879f-17f7f063c511",
+"kind": "example"
+},
+{
+"id": "e0b0c437-89db-40e3-abbb-1cef45dce9d7",
+"kind": "headword"
+},
+{
+"id": "e0b0c437-89db-40e3-abbb-1cef45dce9d7",
+"kind": "example"
+},
+{
+"id": "9875cf7d-69f3-4f2e-8682-4970179ffc3d",
+"kind": "headword"
+},
+{
+"id": "9875cf7d-69f3-4f2e-8682-4970179ffc3d",
+"kind": "example"
+},
+{
+"id": "abb107b3-5563-42b8-8ba7-e20b5428b596",
+"kind": "headword"
+},
+{
+"id": "abb107b3-5563-42b8-8ba7-e20b5428b596",
+"kind": "example"
+},
+{
+"id": "dac64d03-08bc-4291-96c0-7228fec1756d",
+"kind": "headword"
+},
+{
+"id": "dac64d03-08bc-4291-96c0-7228fec1756d",
+"kind": "example"
+},
+{
+"id": "411f04f6-dc46-46e1-9fd0-8b0509e78f3d",
+"kind": "headword"
+},
+{
+"id": "411f04f6-dc46-46e1-9fd0-8b0509e78f3d",
+"kind": "example"
+},
+{
+"id": "82c19b60-c16e-4b2d-9d9d-e59f26acb2a5",
+"kind": "headword"
+},
+{
+"id": "82c19b60-c16e-4b2d-9d9d-e59f26acb2a5",
+"kind": "example"
+},
+{
+"id": "7e799e4d-2676-4acb-b39e-6354411067b6",
+"kind": "headword"
+},
+{
+"id": "7e799e4d-2676-4acb-b39e-6354411067b6",
+"kind": "example"
+},
+{
+"id": "e02ef675-1a4f-4068-88d9-2c57b78a6377",
+"kind": "headword"
+},
+{
+"id": "e02ef675-1a4f-4068-88d9-2c57b78a6377",
+"kind": "example"
+},
+{
+"id": "2094588a-7d53-471c-ba41-ed211f54c806",
+"kind": "headword"
+},
+{
+"id": "2094588a-7d53-471c-ba41-ed211f54c806",
+"kind": "example"
+},
+{
+"id": "4287aab4-d63e-489b-963b-b00f43f9528a",
+"kind": "headword"
+},
+{
+"id": "4287aab4-d63e-489b-963b-b00f43f9528a",
+"kind": "example"
+},
+{
+"id": "f1409e35-f24e-4645-9d81-ed23c6adc822",
+"kind": "headword"
+},
+{
+"id": "f1409e35-f24e-4645-9d81-ed23c6adc822",
+"kind": "example"
+},
+{
+"id": "325e7eff-eabf-4e4f-80db-214958a5dd34",
+"kind": "headword"
+},
+{
+"id": "325e7eff-eabf-4e4f-80db-214958a5dd34",
+"kind": "example"
+},
+{
+"id": "fcdea178-084b-4bb5-a7db-becedc92c24e",
+"kind": "headword"
+},
+{
+"id": "fcdea178-084b-4bb5-a7db-becedc92c24e",
+"kind": "example"
+},
+{
+"id": "18201ace-dfa0-4f24-906b-b350fc6d24f9",
+"kind": "headword"
+},
+{
+"id": "18201ace-dfa0-4f24-906b-b350fc6d24f9",
+"kind": "example"
+},
+{
+"id": "e2851806-a34e-4dbe-8040-215a818d3ea2",
+"kind": "headword"
+},
+{
+"id": "e2851806-a34e-4dbe-8040-215a818d3ea2",
+"kind": "example"
+},
+{
+"id": "79a4875a-2efb-412c-b487-4f67ab8f5557",
+"kind": "headword"
+},
+{
+"id": "79a4875a-2efb-412c-b487-4f67ab8f5557",
+"kind": "example"
+},
+{
+"id": "5d8e678e-33c8-45a7-a2bb-b99afb3dbbe1",
+"kind": "headword"
+},
+{
+"id": "5d8e678e-33c8-45a7-a2bb-b99afb3dbbe1",
+"kind": "example"
+},
+{
+"id": "0ce8347b-cc2a-4c39-bc1a-2004fce9516a",
+"kind": "headword"
+},
+{
+"id": "0ce8347b-cc2a-4c39-bc1a-2004fce9516a",
+"kind": "example"
+},
+{
+"id": "4077b0bc-6243-4125-b4d0-d2a4e2f30433",
+"kind": "headword"
+},
+{
+"id": "4077b0bc-6243-4125-b4d0-d2a4e2f30433",
+"kind": "example"
+},
+{
+"id": "2da26d16-7ee7-47ce-90ce-4520747ccb5e",
+"kind": "headword"
+},
+{
+"id": "2da26d16-7ee7-47ce-90ce-4520747ccb5e",
+"kind": "example"
+},
+{
+"id": "cc6c8dd7-0149-4df6-bed3-64067dafdc10",
+"kind": "headword"
+},
+{
+"id": "cc6c8dd7-0149-4df6-bed3-64067dafdc10",
+"kind": "example"
+},
+{
+"id": "56d42f4c-33dc-4b29-8bb3-882fb32040f6",
+"kind": "headword"
+},
+{
+"id": "56d42f4c-33dc-4b29-8bb3-882fb32040f6",
+"kind": "example"
+},
+{
+"id": "cdf29bf6-c28c-45b0-850a-db5b0e1e1957",
+"kind": "headword"
+},
+{
+"id": "cdf29bf6-c28c-45b0-850a-db5b0e1e1957",
+"kind": "example"
+},
+{
+"id": "1d802bd0-d2eb-406a-8599-4f65f78c0b49",
+"kind": "headword"
+},
+{
+"id": "1d802bd0-d2eb-406a-8599-4f65f78c0b49",
+"kind": "example"
+},
+{
+"id": "6868eb50-5756-4880-a251-afa3500eee41",
+"kind": "headword"
+},
+{
+"id": "6868eb50-5756-4880-a251-afa3500eee41",
+"kind": "example"
+},
+{
+"id": "8a7e309b-a0b8-4616-953b-7bb32ad2a453",
+"kind": "headword"
+},
+{
+"id": "8a7e309b-a0b8-4616-953b-7bb32ad2a453",
+"kind": "example"
+},
+{
+"id": "4cce6e6f-b8bf-4e75-9e34-48d58ce52480",
+"kind": "headword"
+},
+{
+"id": "4cce6e6f-b8bf-4e75-9e34-48d58ce52480",
+"kind": "example"
+},
+{
+"id": "3879f166-1de9-4958-8a55-1b51aa24a189",
+"kind": "headword"
+},
+{
+"id": "3879f166-1de9-4958-8a55-1b51aa24a189",
+"kind": "example"
+},
+{
+"id": "adccffb9-ec70-4ccc-9ea3-7bcc3ac2dbca",
+"kind": "headword"
+},
+{
+"id": "adccffb9-ec70-4ccc-9ea3-7bcc3ac2dbca",
+"kind": "example"
+},
+{
+"id": "53d5b275-ef78-4785-b02f-f785165f60be",
+"kind": "headword"
+},
+{
+"id": "53d5b275-ef78-4785-b02f-f785165f60be",
+"kind": "example"
+},
+{
+"id": "69ec4bac-8b3b-47ae-b234-057d1085d2c7",
+"kind": "headword"
+},
+{
+"id": "69ec4bac-8b3b-47ae-b234-057d1085d2c7",
+"kind": "example"
+},
+{
+"id": "2a449b30-45f2-4156-876a-6ca1ee87f205",
+"kind": "headword"
+},
+{
+"id": "2a449b30-45f2-4156-876a-6ca1ee87f205",
+"kind": "example"
+},
+{
+"id": "b8d4cbf7-3abe-454d-a7d2-b317efe511c2",
+"kind": "headword"
+},
+{
+"id": "b8d4cbf7-3abe-454d-a7d2-b317efe511c2",
+"kind": "example"
+},
+{
+"id": "4ba98c4c-2149-4752-afcf-39f36f4b9d35",
+"kind": "headword"
+},
+{
+"id": "4ba98c4c-2149-4752-afcf-39f36f4b9d35",
+"kind": "example"
+},
+{
+"id": "aaa89431-6e73-452e-991a-ff9e27d0d832",
+"kind": "headword"
+},
+{
+"id": "aaa89431-6e73-452e-991a-ff9e27d0d832",
+"kind": "example"
+},
+{
+"id": "d118f2e4-706e-4b10-986f-ba2e00428c42",
+"kind": "headword"
+},
+{
+"id": "d118f2e4-706e-4b10-986f-ba2e00428c42",
+"kind": "example"
+},
+{
+"id": "6e459615-d160-493d-be81-0573cb13ea8d",
+"kind": "headword"
+},
+{
+"id": "6e459615-d160-493d-be81-0573cb13ea8d",
+"kind": "example"
+},
+{
+"id": "25472a86-7126-4030-951c-2014e744a13b",
+"kind": "headword"
+},
+{
+"id": "25472a86-7126-4030-951c-2014e744a13b",
+"kind": "example"
+},
+{
+"id": "c44219f5-ccb4-4e9c-9f84-8a8021b7c6d8",
+"kind": "headword"
+},
+{
+"id": "c44219f5-ccb4-4e9c-9f84-8a8021b7c6d8",
+"kind": "example"
+},
+{
+"id": "a9babb15-24ba-4046-b983-7639886b11be",
+"kind": "headword"
+},
+{
+"id": "a9babb15-24ba-4046-b983-7639886b11be",
+"kind": "example"
+},
+{
+"id": "610a186f-daac-462a-8580-02f18ba5a4a3",
+"kind": "headword"
+},
+{
+"id": "610a186f-daac-462a-8580-02f18ba5a4a3",
+"kind": "example"
+},
+{
+"id": "8a531f83-e5c1-4e99-ac50-dd197c1f57a2",
+"kind": "headword"
+},
+{
+"id": "8a531f83-e5c1-4e99-ac50-dd197c1f57a2",
+"kind": "example"
+},
+{
+"id": "fe15920d-e5f8-4706-8be9-fd5974da5567",
+"kind": "headword"
+},
+{
+"id": "fe15920d-e5f8-4706-8be9-fd5974da5567",
+"kind": "example"
+},
+{
+"id": "be08d0a4-151e-4339-b021-b1a465c9092f",
+"kind": "headword"
+},
+{
+"id": "be08d0a4-151e-4339-b021-b1a465c9092f",
+"kind": "example"
+},
+{
+"id": "ac14578f-0a94-4bc9-804c-d14bceaec00f",
+"kind": "headword"
+},
+{
+"id": "ac14578f-0a94-4bc9-804c-d14bceaec00f",
+"kind": "example"
+},
+{
+"id": "14131257-4ba4-4709-a94a-1159e47c2c65",
+"kind": "headword"
+},
+{
+"id": "14131257-4ba4-4709-a94a-1159e47c2c65",
+"kind": "example"
+},
+{
+"id": "42218956-63d9-4064-b129-01670116be22",
+"kind": "headword"
+},
+{
+"id": "42218956-63d9-4064-b129-01670116be22",
+"kind": "example"
+},
+{
+"id": "1247bb10-5900-4c63-ad20-44765c5b55df",
+"kind": "headword"
+},
+{
+"id": "1247bb10-5900-4c63-ad20-44765c5b55df",
+"kind": "example"
+},
+{
+"id": "0b97b647-5528-4ddb-8107-8d695d10f17b",
+"kind": "headword"
+},
+{
+"id": "0b97b647-5528-4ddb-8107-8d695d10f17b",
+"kind": "example"
+},
+{
+"id": "c3951512-252d-4b27-b020-3924b187e84a",
+"kind": "headword"
+},
+{
+"id": "c3951512-252d-4b27-b020-3924b187e84a",
+"kind": "example"
+},
+{
+"id": "7d285968-894b-4eaa-8d9d-1bb40f7a9a73",
+"kind": "headword"
+},
+{
+"id": "7d285968-894b-4eaa-8d9d-1bb40f7a9a73",
+"kind": "example"
+},
+{
+"id": "3f29acde-3d72-41e7-97b3-02bf10eca9c3",
+"kind": "headword"
+},
+{
+"id": "3f29acde-3d72-41e7-97b3-02bf10eca9c3",
+"kind": "example"
+},
+{
+"id": "de22d958-1111-49b6-ab09-09bc15cc6380",
+"kind": "headword"
+},
+{
+"id": "de22d958-1111-49b6-ab09-09bc15cc6380",
+"kind": "example"
+},
+{
+"id": "c2cf6df7-a059-43c9-8512-1757b617c5ee",
+"kind": "headword"
+},
+{
+"id": "c2cf6df7-a059-43c9-8512-1757b617c5ee",
+"kind": "example"
+},
+{
+"id": "74d695ce-704a-4463-8ea7-ddbf43d1eb4f",
+"kind": "headword"
+},
+{
+"id": "74d695ce-704a-4463-8ea7-ddbf43d1eb4f",
+"kind": "example"
+},
+{
+"id": "0e3ab5e3-8a97-43b3-b2a2-6df12284797b",
+"kind": "headword"
+},
+{
+"id": "0e3ab5e3-8a97-43b3-b2a2-6df12284797b",
+"kind": "example"
+},
+{
+"id": "410ace02-5843-48c9-913d-26c2c8b511f8",
+"kind": "headword"
+},
+{
+"id": "410ace02-5843-48c9-913d-26c2c8b511f8",
+"kind": "example"
+},
+{
+"id": "6a87e22a-1f6e-49ca-9edb-8fad2aadc1dd",
+"kind": "headword"
+},
+{
+"id": "6a87e22a-1f6e-49ca-9edb-8fad2aadc1dd",
+"kind": "example"
+},
+{
+"id": "63b8852f-d226-4ac1-a12b-df3939268b96",
+"kind": "headword"
+},
+{
+"id": "63b8852f-d226-4ac1-a12b-df3939268b96",
+"kind": "example"
+},
+{
+"id": "6430ff55-85dc-4347-b1c0-a2fd4b6c5c79",
+"kind": "headword"
+},
+{
+"id": "6430ff55-85dc-4347-b1c0-a2fd4b6c5c79",
+"kind": "example"
+},
+{
+"id": "07cfb61b-c808-4312-8377-12123e7980e1",
+"kind": "headword"
+},
+{
+"id": "07cfb61b-c808-4312-8377-12123e7980e1",
+"kind": "example"
+},
+{
+"id": "44357581-f675-4e81-af6d-931c06fd9446",
+"kind": "headword"
+},
+{
+"id": "44357581-f675-4e81-af6d-931c06fd9446",
+"kind": "example"
+},
+{
+"id": "cad63ee6-dbf4-4e2f-ab0b-26de0eabd9aa",
+"kind": "headword"
+},
+{
+"id": "cad63ee6-dbf4-4e2f-ab0b-26de0eabd9aa",
+"kind": "example"
+},
+{
+"id": "ea9889c3-405f-4ee2-9055-ed4fa8631134",
+"kind": "headword"
+},
+{
+"id": "ea9889c3-405f-4ee2-9055-ed4fa8631134",
+"kind": "example"
+},
+{
+"id": "b267d389-e2e2-4833-96c0-32c3d07b2cd4",
+"kind": "headword"
+},
+{
+"id": "b267d389-e2e2-4833-96c0-32c3d07b2cd4",
+"kind": "example"
+},
+{
+"id": "793808ec-8f17-4cbd-9cab-31b1b60f870b",
+"kind": "headword"
+},
+{
+"id": "793808ec-8f17-4cbd-9cab-31b1b60f870b",
+"kind": "example"
+},
+{
+"id": "38235c1e-c3ee-4043-92ee-d3ca9b2bff31",
+"kind": "headword"
+},
+{
+"id": "38235c1e-c3ee-4043-92ee-d3ca9b2bff31",
+"kind": "example"
+},
+{
+"id": "cadf66aa-e08f-4041-949a-2587566a7970",
+"kind": "headword"
+},
+{
+"id": "cadf66aa-e08f-4041-949a-2587566a7970",
+"kind": "example"
+},
+{
+"id": "d811a1c4-d0a3-4822-ae09-9dff07e5248b",
+"kind": "headword"
+},
+{
+"id": "d811a1c4-d0a3-4822-ae09-9dff07e5248b",
+"kind": "example"
+},
+{
+"id": "ba833235-225f-4efc-8852-e13218e60d18",
+"kind": "headword"
+},
+{
+"id": "ba833235-225f-4efc-8852-e13218e60d18",
+"kind": "example"
+},
+{
+"id": "af9f4005-82b6-4984-a727-4987804e70e2",
+"kind": "headword"
+},
+{
+"id": "af9f4005-82b6-4984-a727-4987804e70e2",
+"kind": "example"
+},
+{
+"id": "f038675d-47c8-49cc-894c-308d63c1f5bc",
+"kind": "headword"
+},
+{
+"id": "f038675d-47c8-49cc-894c-308d63c1f5bc",
+"kind": "example"
+},
+{
+"id": "576f7ca2-c43d-4004-b974-76e0a75b0206",
+"kind": "headword"
+},
+{
+"id": "576f7ca2-c43d-4004-b974-76e0a75b0206",
+"kind": "example"
+},
+{
+"id": "d263a786-d2bb-4930-a0c4-01fb8f5f3812",
+"kind": "headword"
+},
+{
+"id": "d263a786-d2bb-4930-a0c4-01fb8f5f3812",
+"kind": "example"
+},
+{
+"id": "7b653101-27eb-44f9-b522-8906cbab8d76",
+"kind": "headword"
+},
+{
+"id": "7b653101-27eb-44f9-b522-8906cbab8d76",
+"kind": "example"
+},
+{
+"id": "2ab40741-f58d-44b7-b198-e3a1f44c4c6c",
+"kind": "headword"
+},
+{
+"id": "2ab40741-f58d-44b7-b198-e3a1f44c4c6c",
+"kind": "example"
+},
+{
+"id": "9688dc0a-ccf1-4cf8-821d-c8474a590361",
+"kind": "headword"
+},
+{
+"id": "9688dc0a-ccf1-4cf8-821d-c8474a590361",
+"kind": "example"
+},
+{
+"id": "cf6e6ad1-ed30-4d3d-a995-44b9e0f9f432",
+"kind": "headword"
+},
+{
+"id": "cf6e6ad1-ed30-4d3d-a995-44b9e0f9f432",
+"kind": "example"
+},
+{
+"id": "91b7719d-746e-4065-a011-ab2b6500becb",
+"kind": "headword"
+},
+{
+"id": "91b7719d-746e-4065-a011-ab2b6500becb",
+"kind": "example"
+},
+{
+"id": "feff0000-03d6-4f5a-9f82-cccd898bf78d",
+"kind": "headword"
+},
+{
+"id": "feff0000-03d6-4f5a-9f82-cccd898bf78d",
+"kind": "example"
+},
+{
+"id": "3bb06cc2-cf42-442b-89c9-5c23617467ec",
+"kind": "headword"
+},
+{
+"id": "3bb06cc2-cf42-442b-89c9-5c23617467ec",
+"kind": "example"
+},
+{
+"id": "b3cb99c8-94d0-45a8-bf7f-76484bd9d1d0",
+"kind": "headword"
+},
+{
+"id": "b3cb99c8-94d0-45a8-bf7f-76484bd9d1d0",
+"kind": "example"
+},
+{
+"id": "3cd4ed65-1c45-4640-8597-d6f9628681f8",
+"kind": "headword"
+},
+{
+"id": "3cd4ed65-1c45-4640-8597-d6f9628681f8",
+"kind": "example"
+},
+{
+"id": "b0d01ecf-3fd3-4624-bb16-8a2777df85c2",
+"kind": "headword"
+},
+{
+"id": "b0d01ecf-3fd3-4624-bb16-8a2777df85c2",
+"kind": "example"
+},
+{
+"id": "ac2ea167-cea1-49b5-83db-57d60277cfbf",
+"kind": "headword"
+},
+{
+"id": "ac2ea167-cea1-49b5-83db-57d60277cfbf",
+"kind": "example"
+},
+{
+"id": "5a545d62-03c6-41ed-ba53-f82b9df04ab3",
+"kind": "headword"
+},
+{
+"id": "5a545d62-03c6-41ed-ba53-f82b9df04ab3",
+"kind": "example"
+},
+{
+"id": "4888a141-e2dc-4461-9338-2a30b54ef89e",
+"kind": "headword"
+},
+{
+"id": "4888a141-e2dc-4461-9338-2a30b54ef89e",
+"kind": "example"
+},
+{
+"id": "8e1fc45b-73c8-45d7-b1af-47a007425c26",
+"kind": "headword"
+},
+{
+"id": "8e1fc45b-73c8-45d7-b1af-47a007425c26",
+"kind": "example"
+},
+{
+"id": "f735c01f-82b6-40f6-9010-23fc7f8178c6",
+"kind": "headword"
+},
+{
+"id": "f735c01f-82b6-40f6-9010-23fc7f8178c6",
+"kind": "example"
+},
+{
+"id": "4186ad4d-e422-41b1-a457-e611b0fe0c3d",
+"kind": "headword"
+},
+{
+"id": "4186ad4d-e422-41b1-a457-e611b0fe0c3d",
+"kind": "example"
+},
+{
+"id": "3e7a1aed-8c6f-421d-973d-632f8475c49a",
+"kind": "headword"
+},
+{
+"id": "3e7a1aed-8c6f-421d-973d-632f8475c49a",
+"kind": "example"
+},
+{
+"id": "eec2a085-5c37-4b38-9366-71e4ed0ee72c",
+"kind": "headword"
+},
+{
+"id": "eec2a085-5c37-4b38-9366-71e4ed0ee72c",
+"kind": "example"
+},
+{
+"id": "9c69d13e-a840-46b4-bd41-359b1f57d4fd",
+"kind": "headword"
+},
+{
+"id": "9c69d13e-a840-46b4-bd41-359b1f57d4fd",
+"kind": "example"
+},
+{
+"id": "d1ae1647-5699-4df7-982f-39c117269fef",
+"kind": "headword"
+},
+{
+"id": "d1ae1647-5699-4df7-982f-39c117269fef",
+"kind": "example"
+},
+{
+"id": "8dd427b1-f0ef-4417-bf0f-2405e505cee7",
+"kind": "headword"
+},
+{
+"id": "8dd427b1-f0ef-4417-bf0f-2405e505cee7",
+"kind": "example"
+},
+{
+"id": "7395741a-9a3e-4af4-b308-6105a226a149",
+"kind": "headword"
+},
+{
+"id": "7395741a-9a3e-4af4-b308-6105a226a149",
+"kind": "example"
+},
+{
+"id": "b61c1964-d736-4676-8902-2ca31263198d",
+"kind": "headword"
+},
+{
+"id": "b61c1964-d736-4676-8902-2ca31263198d",
+"kind": "example"
+},
+{
+"id": "f810b16a-92ed-4dd5-8fd6-611e013befc3",
+"kind": "headword"
+},
+{
+"id": "f810b16a-92ed-4dd5-8fd6-611e013befc3",
+"kind": "example"
+},
+{
+"id": "c137af87-ad11-4677-8d0e-bb682ba2233d",
+"kind": "headword"
+},
+{
+"id": "c137af87-ad11-4677-8d0e-bb682ba2233d",
+"kind": "example"
+},
+{
+"id": "57e6fff1-07c7-48e9-b4be-68a78250839f",
+"kind": "headword"
+},
+{
+"id": "57e6fff1-07c7-48e9-b4be-68a78250839f",
+"kind": "example"
+},
+{
+"id": "37354642-b0dc-445c-9139-5115f4e06431",
+"kind": "headword"
+},
+{
+"id": "37354642-b0dc-445c-9139-5115f4e06431",
+"kind": "example"
+},
+{
+"id": "b4ae72d7-854e-46bb-b45c-46668c8b891e",
+"kind": "headword"
+},
+{
+"id": "b4ae72d7-854e-46bb-b45c-46668c8b891e",
+"kind": "example"
+},
+{
+"id": "959d7eaf-8e62-4fa2-a51d-b3e746d2caf6",
+"kind": "headword"
+},
+{
+"id": "959d7eaf-8e62-4fa2-a51d-b3e746d2caf6",
+"kind": "example"
+},
+{
+"id": "617c6c3a-03e5-4236-afb0-ae750593b903",
+"kind": "headword"
+},
+{
+"id": "617c6c3a-03e5-4236-afb0-ae750593b903",
+"kind": "example"
+},
+{
+"id": "c05f7031-422f-4dca-940e-02e38676f742",
+"kind": "headword"
+},
+{
+"id": "c05f7031-422f-4dca-940e-02e38676f742",
+"kind": "example"
+},
+{
+"id": "18bddd0e-9faf-4336-babe-259aa13dbe1a",
+"kind": "headword"
+},
+{
+"id": "18bddd0e-9faf-4336-babe-259aa13dbe1a",
+"kind": "example"
+},
+{
+"id": "fa839896-836b-49de-b33f-b2cfd3855f8b",
+"kind": "headword"
+},
+{
+"id": "fa839896-836b-49de-b33f-b2cfd3855f8b",
+"kind": "example"
+},
+{
+"id": "c113d86c-09d1-4f71-bf9b-df0e8da76654",
+"kind": "headword"
+},
+{
+"id": "c113d86c-09d1-4f71-bf9b-df0e8da76654",
+"kind": "example"
+},
+{
+"id": "2e3a7d9f-6619-4bcc-a849-02e375278fe3",
+"kind": "headword"
+},
+{
+"id": "2e3a7d9f-6619-4bcc-a849-02e375278fe3",
+"kind": "example"
+},
+{
+"id": "fdad7e14-41d3-462e-80ee-84341115aa94",
+"kind": "headword"
+},
+{
+"id": "fdad7e14-41d3-462e-80ee-84341115aa94",
+"kind": "example"
+},
+{
+"id": "7c5d8f86-3011-42cc-ad0a-1b1493f9beec",
+"kind": "headword"
+},
+{
+"id": "7c5d8f86-3011-42cc-ad0a-1b1493f9beec",
+"kind": "example"
+},
+{
+"id": "4f1d0a83-4108-4e24-a0a9-fdc730c9ddf9",
+"kind": "headword"
+},
+{
+"id": "4f1d0a83-4108-4e24-a0a9-fdc730c9ddf9",
+"kind": "example"
+},
+{
+"id": "55aebc20-ae9a-4d41-a786-050321a912db",
+"kind": "headword"
+},
+{
+"id": "55aebc20-ae9a-4d41-a786-050321a912db",
+"kind": "example"
+},
+{
+"id": "22f291d9-b54b-41aa-b492-bfb157b9ba7b",
+"kind": "headword"
+},
+{
+"id": "22f291d9-b54b-41aa-b492-bfb157b9ba7b",
+"kind": "example"
+},
+{
+"id": "44f1276f-543d-4e7d-bb79-d769ade6fa0f",
+"kind": "headword"
+},
+{
+"id": "44f1276f-543d-4e7d-bb79-d769ade6fa0f",
+"kind": "example"
+},
+{
+"id": "98ca943e-79fe-4495-9f62-7dd4ab516651",
+"kind": "headword"
+},
+{
+"id": "98ca943e-79fe-4495-9f62-7dd4ab516651",
+"kind": "example"
+},
+{
+"id": "46288ba0-256c-4ba5-a69b-1b6c9cc16f34",
+"kind": "headword"
+},
+{
+"id": "46288ba0-256c-4ba5-a69b-1b6c9cc16f34",
+"kind": "example"
+},
+{
+"id": "c132ab9c-7ebd-4c45-b09e-e340866364c0",
+"kind": "headword"
+},
+{
+"id": "c132ab9c-7ebd-4c45-b09e-e340866364c0",
+"kind": "example"
+},
+{
+"id": "1e9db5a6-e231-469b-ad5d-abeac4c6134a",
+"kind": "headword"
+},
+{
+"id": "1e9db5a6-e231-469b-ad5d-abeac4c6134a",
+"kind": "example"
+},
+{
+"id": "edbaeadf-3c2f-4c14-9107-0a38c05b1782",
+"kind": "headword"
+},
+{
+"id": "edbaeadf-3c2f-4c14-9107-0a38c05b1782",
+"kind": "example"
+},
+{
+"id": "2f90ddbe-c102-4273-949a-6c93e37bd960",
+"kind": "headword"
+},
+{
+"id": "2f90ddbe-c102-4273-949a-6c93e37bd960",
+"kind": "example"
+},
+{
+"id": "2e0d6efa-6d85-4ead-905f-a4684387da9c",
+"kind": "headword"
+},
+{
+"id": "2e0d6efa-6d85-4ead-905f-a4684387da9c",
+"kind": "example"
+},
+{
+"id": "8b64211b-732c-47c5-9495-51562bf1542c",
+"kind": "headword"
+},
+{
+"id": "8b64211b-732c-47c5-9495-51562bf1542c",
+"kind": "example"
+},
+{
+"id": "634d10ef-a34e-4fba-be8a-cac70fc8db76",
+"kind": "headword"
+},
+{
+"id": "634d10ef-a34e-4fba-be8a-cac70fc8db76",
+"kind": "example"
+},
+{
+"id": "fdd77823-693c-482d-8176-6cc394cc6483",
+"kind": "headword"
+},
+{
+"id": "fdd77823-693c-482d-8176-6cc394cc6483",
+"kind": "example"
+},
+{
+"id": "726a02ac-de88-43d9-bbeb-fba02274f0f2",
+"kind": "headword"
+},
+{
+"id": "726a02ac-de88-43d9-bbeb-fba02274f0f2",
+"kind": "example"
+},
+{
+"id": "4cf66466-9339-48ac-921c-cfb64776b4cc",
+"kind": "headword"
+},
+{
+"id": "4cf66466-9339-48ac-921c-cfb64776b4cc",
+"kind": "example"
+},
+{
+"id": "6b78e47e-e1d2-430c-82db-a4182db4968c",
+"kind": "headword"
+},
+{
+"id": "6b78e47e-e1d2-430c-82db-a4182db4968c",
+"kind": "example"
+},
+{
+"id": "12900ddb-d056-4b30-a847-0ca7e728f132",
+"kind": "headword"
+},
+{
+"id": "12900ddb-d056-4b30-a847-0ca7e728f132",
+"kind": "example"
+},
+{
+"id": "f45f853b-d57c-4d4d-a583-39def780cddc",
+"kind": "headword"
+},
+{
+"id": "f45f853b-d57c-4d4d-a583-39def780cddc",
+"kind": "example"
+},
+{
+"id": "59db1b93-1422-40e2-a879-80d484bb47d0",
+"kind": "headword"
+},
+{
+"id": "59db1b93-1422-40e2-a879-80d484bb47d0",
+"kind": "example"
+},
+{
+"id": "dfde45be-eb51-4462-baa5-f183ef16699e",
+"kind": "headword"
+},
+{
+"id": "dfde45be-eb51-4462-baa5-f183ef16699e",
+"kind": "example"
+},
+{
+"id": "5752d7cd-02aa-4835-85c7-9f7a57b52137",
+"kind": "headword"
+},
+{
+"id": "5752d7cd-02aa-4835-85c7-9f7a57b52137",
+"kind": "example"
+},
+{
+"id": "fbcc6103-0d9e-4a85-840d-ed28f8d09b40",
+"kind": "headword"
+},
+{
+"id": "fbcc6103-0d9e-4a85-840d-ed28f8d09b40",
+"kind": "example"
+},
+{
+"id": "9312b761-951d-4cb9-8d11-fce631eb74fc",
+"kind": "headword"
+},
+{
+"id": "9312b761-951d-4cb9-8d11-fce631eb74fc",
+"kind": "example"
+},
+{
+"id": "478a9719-656d-44c1-985a-177f607d47a9",
+"kind": "headword"
+},
+{
+"id": "478a9719-656d-44c1-985a-177f607d47a9",
+"kind": "example"
+},
+{
+"id": "51a21f82-da5d-4267-b666-84e5acd1ec9b",
+"kind": "headword"
+},
+{
+"id": "51a21f82-da5d-4267-b666-84e5acd1ec9b",
+"kind": "example"
+},
+{
+"id": "0595996a-8810-44ae-b5e4-31d74590c9d8",
+"kind": "headword"
+},
+{
+"id": "0595996a-8810-44ae-b5e4-31d74590c9d8",
+"kind": "example"
+},
+{
+"id": "c9c62cd5-55eb-4eb1-8da2-57f4ab41f501",
+"kind": "headword"
+},
+{
+"id": "c9c62cd5-55eb-4eb1-8da2-57f4ab41f501",
+"kind": "example"
+},
+{
+"id": "a2969329-293e-4bdf-bbbf-7e587dd6d781",
+"kind": "headword"
+},
+{
+"id": "a2969329-293e-4bdf-bbbf-7e587dd6d781",
+"kind": "example"
+},
+{
+"id": "ab28c27c-fb45-438e-87ee-5a1b29ab3946",
+"kind": "headword"
+},
+{
+"id": "ab28c27c-fb45-438e-87ee-5a1b29ab3946",
+"kind": "example"
+},
+{
+"id": "8beaebf8-0407-4b72-8a62-78ea4e160b22",
+"kind": "headword"
+},
+{
+"id": "8beaebf8-0407-4b72-8a62-78ea4e160b22",
+"kind": "example"
+},
+{
+"id": "1b381328-6d9e-4381-af44-b476991e310b",
+"kind": "headword"
+},
+{
+"id": "1b381328-6d9e-4381-af44-b476991e310b",
+"kind": "example"
+},
+{
+"id": "1519a515-383c-4fba-9a44-f812d4209e58",
+"kind": "headword"
+},
+{
+"id": "1519a515-383c-4fba-9a44-f812d4209e58",
+"kind": "example"
+},
+{
+"id": "5f1cd3e9-3459-4b64-badc-6da874542554",
+"kind": "headword"
+},
+{
+"id": "5f1cd3e9-3459-4b64-badc-6da874542554",
+"kind": "example"
+},
+{
+"id": "d79e2a0b-3eed-44dd-a427-31adf39acded",
+"kind": "headword"
+},
+{
+"id": "d79e2a0b-3eed-44dd-a427-31adf39acded",
+"kind": "example"
+},
+{
+"id": "3f065309-374d-4fe6-b7f0-e1f74ed67ec5",
+"kind": "headword"
+},
+{
+"id": "3f065309-374d-4fe6-b7f0-e1f74ed67ec5",
+"kind": "example"
+},
+{
+"id": "b888fbda-e0eb-49cc-a7c0-cc27273c9870",
+"kind": "headword"
+},
+{
+"id": "b888fbda-e0eb-49cc-a7c0-cc27273c9870",
+"kind": "example"
+},
+{
+"id": "bf232f35-4bf4-434c-91cc-48d44ee8ffec",
+"kind": "headword"
+},
+{
+"id": "bf232f35-4bf4-434c-91cc-48d44ee8ffec",
+"kind": "example"
+},
+{
+"id": "8de153ba-086a-4984-9bf9-813ec2b643a2",
+"kind": "headword"
+},
+{
+"id": "8de153ba-086a-4984-9bf9-813ec2b643a2",
+"kind": "example"
+},
+{
+"id": "4dd1770e-c78b-44c7-8e02-faf10121e0ba",
+"kind": "headword"
+},
+{
+"id": "4dd1770e-c78b-44c7-8e02-faf10121e0ba",
+"kind": "example"
+},
+{
+"id": "774ca327-2b62-45a3-a213-d2cb8abc98cb",
+"kind": "headword"
+},
+{
+"id": "774ca327-2b62-45a3-a213-d2cb8abc98cb",
+"kind": "example"
+},
+{
+"id": "d8953c8d-22f0-4fb4-98bd-9fa6064c9703",
+"kind": "headword"
+},
+{
+"id": "d8953c8d-22f0-4fb4-98bd-9fa6064c9703",
+"kind": "example"
+},
+{
+"id": "87208d49-593d-4457-9c98-21d45815f745",
+"kind": "headword"
+},
+{
+"id": "87208d49-593d-4457-9c98-21d45815f745",
+"kind": "example"
+},
+{
+"id": "78104716-9a3d-473d-8e65-d1aa0d874e8a",
+"kind": "headword"
+},
+{
+"id": "78104716-9a3d-473d-8e65-d1aa0d874e8a",
+"kind": "example"
+},
+{
+"id": "a28138c9-9941-4453-8296-7d4b6acad138",
+"kind": "headword"
+},
+{
+"id": "a28138c9-9941-4453-8296-7d4b6acad138",
+"kind": "example"
+},
+{
+"id": "97656576-ea11-4ea2-95fb-6b83610769c8",
+"kind": "headword"
+},
+{
+"id": "97656576-ea11-4ea2-95fb-6b83610769c8",
+"kind": "example"
+},
+{
+"id": "02984151-906b-45e5-814b-af2f6c448111",
+"kind": "headword"
+},
+{
+"id": "02984151-906b-45e5-814b-af2f6c448111",
+"kind": "example"
+},
+{
+"id": "3e2fa03b-089b-4739-8b29-00fabc2af12b",
+"kind": "headword"
+},
+{
+"id": "3e2fa03b-089b-4739-8b29-00fabc2af12b",
+"kind": "example"
+},
+{
+"id": "a5d167ee-b0f4-417c-8ea6-9b86257cd0a2",
+"kind": "headword"
+},
+{
+"id": "a5d167ee-b0f4-417c-8ea6-9b86257cd0a2",
+"kind": "example"
+},
+{
+"id": "a9da208d-5b11-46e6-b57e-567a544939c0",
+"kind": "headword"
+},
+{
+"id": "a9da208d-5b11-46e6-b57e-567a544939c0",
+"kind": "example"
+},
+{
+"id": "7d227887-3825-4a6f-ab4c-58a1bb39b57a",
+"kind": "headword"
+},
+{
+"id": "7d227887-3825-4a6f-ab4c-58a1bb39b57a",
+"kind": "example"
+},
+{
+"id": "927c9292-42b2-4452-b7e1-36bc9be55bcb",
+"kind": "headword"
+},
+{
+"id": "927c9292-42b2-4452-b7e1-36bc9be55bcb",
+"kind": "example"
+},
+{
+"id": "3e63fc96-7881-4a86-aaf3-c0e485da5a2f",
+"kind": "headword"
+},
+{
+"id": "3e63fc96-7881-4a86-aaf3-c0e485da5a2f",
+"kind": "example"
+},
+{
+"id": "db9ed846-c16a-4833-9649-a9fc5717fdd0",
+"kind": "headword"
+},
+{
+"id": "db9ed846-c16a-4833-9649-a9fc5717fdd0",
+"kind": "example"
+},
+{
+"id": "adcd6a07-d885-4483-8572-3f52e884a35d",
+"kind": "headword"
+},
+{
+"id": "adcd6a07-d885-4483-8572-3f52e884a35d",
+"kind": "example"
+},
+{
+"id": "3c9677ab-9215-4622-ab20-d09f41f725b0",
+"kind": "headword"
+},
+{
+"id": "3c9677ab-9215-4622-ab20-d09f41f725b0",
+"kind": "example"
+},
+{
+"id": "a4a65351-dec5-48aa-acf0-9c1c613a4a45",
+"kind": "headword"
+},
+{
+"id": "a4a65351-dec5-48aa-acf0-9c1c613a4a45",
+"kind": "example"
+},
+{
+"id": "ce49b791-9f7e-47c9-93c9-09c99152d050",
+"kind": "headword"
+},
+{
+"id": "ce49b791-9f7e-47c9-93c9-09c99152d050",
+"kind": "example"
+},
+{
+"id": "df0b354f-8404-41d2-80bd-e4bf7b6ee282",
+"kind": "headword"
+},
+{
+"id": "df0b354f-8404-41d2-80bd-e4bf7b6ee282",
+"kind": "example"
+},
+{
+"id": "e965bee4-eb0f-4532-bc45-b3feb86fbb59",
+"kind": "headword"
+},
+{
+"id": "e965bee4-eb0f-4532-bc45-b3feb86fbb59",
+"kind": "example"
+},
+{
+"id": "8e251449-86b5-408d-bef1-e1a90e5a8254",
+"kind": "headword"
+},
+{
+"id": "8e251449-86b5-408d-bef1-e1a90e5a8254",
+"kind": "example"
+},
+{
+"id": "d7dce50e-c732-4b24-9585-c9854a8e7f69",
+"kind": "headword"
+},
+{
+"id": "d7dce50e-c732-4b24-9585-c9854a8e7f69",
+"kind": "example"
+},
+{
+"id": "f454cda3-3275-4c45-a90d-f3a7fba5aed1",
+"kind": "headword"
+},
+{
+"id": "f454cda3-3275-4c45-a90d-f3a7fba5aed1",
+"kind": "example"
+},
+{
+"id": "210d0282-d993-4c67-9158-29639ea1608c",
+"kind": "headword"
+},
+{
+"id": "210d0282-d993-4c67-9158-29639ea1608c",
+"kind": "example"
+},
+{
+"id": "05fbae45-bc1c-47e4-8672-4e96f5b1184e",
+"kind": "headword"
+},
+{
+"id": "05fbae45-bc1c-47e4-8672-4e96f5b1184e",
+"kind": "example"
+},
+{
+"id": "1450e92d-99ee-4b0a-b642-cbcb24bb507c",
+"kind": "headword"
+},
+{
+"id": "1450e92d-99ee-4b0a-b642-cbcb24bb507c",
+"kind": "example"
+},
+{
+"id": "e9678f85-0538-4aff-9fb9-ddeb9663f6ce",
+"kind": "headword"
+},
+{
+"id": "e9678f85-0538-4aff-9fb9-ddeb9663f6ce",
+"kind": "example"
+},
+{
+"id": "38fea459-a215-4a5c-8053-d56e21a3d8f4",
+"kind": "headword"
+},
+{
+"id": "38fea459-a215-4a5c-8053-d56e21a3d8f4",
+"kind": "example"
+},
+{
+"id": "58cebec3-5864-4e53-a750-5feadee8d82a",
+"kind": "headword"
+},
+{
+"id": "58cebec3-5864-4e53-a750-5feadee8d82a",
+"kind": "example"
+},
+{
+"id": "eced0150-96d5-41de-af4f-98c917a5a654",
+"kind": "headword"
+},
+{
+"id": "eced0150-96d5-41de-af4f-98c917a5a654",
+"kind": "example"
+},
+{
+"id": "5957a5b2-b925-470b-bd72-69d836df1899",
+"kind": "headword"
+},
+{
+"id": "5957a5b2-b925-470b-bd72-69d836df1899",
+"kind": "example"
+},
+{
+"id": "dcb1c526-847d-4a97-b6b3-110882ee644b",
+"kind": "headword"
+},
+{
+"id": "dcb1c526-847d-4a97-b6b3-110882ee644b",
+"kind": "example"
+},
+{
+"id": "0fcd50a2-6c3d-491b-919b-53d2644d312d",
+"kind": "headword"
+},
+{
+"id": "0fcd50a2-6c3d-491b-919b-53d2644d312d",
+"kind": "example"
+},
+{
+"id": "aa06b94c-b8a1-4abc-bf7a-f2856d41e81f",
+"kind": "headword"
+},
+{
+"id": "aa06b94c-b8a1-4abc-bf7a-f2856d41e81f",
+"kind": "example"
+},
+{
+"id": "b2e4d578-76b5-448c-89c3-277bc2b0106b",
+"kind": "headword"
+},
+{
+"id": "b2e4d578-76b5-448c-89c3-277bc2b0106b",
+"kind": "example"
+},
+{
+"id": "b39cbec4-8aa6-47fe-9433-13642de19d90",
+"kind": "headword"
+},
+{
+"id": "b39cbec4-8aa6-47fe-9433-13642de19d90",
+"kind": "example"
+},
+{
+"id": "604b602e-7bf2-4da0-8559-59df45799fbb",
+"kind": "headword"
+},
+{
+"id": "604b602e-7bf2-4da0-8559-59df45799fbb",
+"kind": "example"
+},
+{
+"id": "5c28452c-a9c1-48f0-8890-c4d514d8830f",
+"kind": "headword"
+},
+{
+"id": "5c28452c-a9c1-48f0-8890-c4d514d8830f",
+"kind": "example"
+},
+{
+"id": "4f67aef1-e5ef-4241-8c8c-04f35c28850d",
+"kind": "headword"
+},
+{
+"id": "4f67aef1-e5ef-4241-8c8c-04f35c28850d",
+"kind": "example"
+},
+{
+"id": "39a2b8ba-180a-4674-ab7d-efe56e100839",
+"kind": "headword"
+},
+{
+"id": "39a2b8ba-180a-4674-ab7d-efe56e100839",
+"kind": "example"
+},
+{
+"id": "2c8f20ee-2790-4251-98f3-2b075b686256",
+"kind": "headword"
+},
+{
+"id": "2c8f20ee-2790-4251-98f3-2b075b686256",
+"kind": "example"
+},
+{
+"id": "0d7abc30-1657-46d7-92f5-ec3bf8b49a28",
+"kind": "headword"
+},
+{
+"id": "0d7abc30-1657-46d7-92f5-ec3bf8b49a28",
+"kind": "example"
+},
+{
+"id": "b89529a2-f1ac-447d-bd4c-f7c0071d4880",
+"kind": "headword"
+},
+{
+"id": "b89529a2-f1ac-447d-bd4c-f7c0071d4880",
+"kind": "example"
+},
+{
+"id": "ff921de7-9952-4243-b936-290e330e7191",
+"kind": "headword"
+},
+{
+"id": "ff921de7-9952-4243-b936-290e330e7191",
+"kind": "example"
+},
+{
+"id": "51a145c1-55c8-418c-90dd-02875926c852",
+"kind": "headword"
+},
+{
+"id": "51a145c1-55c8-418c-90dd-02875926c852",
+"kind": "example"
+},
+{
+"id": "d031857f-aecb-4c75-b366-f20fb22ad3da",
+"kind": "headword"
+},
+{
+"id": "d031857f-aecb-4c75-b366-f20fb22ad3da",
+"kind": "example"
+},
+{
+"id": "3553f490-79cc-4471-ad9e-52fead3925d8",
+"kind": "headword"
+},
+{
+"id": "3553f490-79cc-4471-ad9e-52fead3925d8",
+"kind": "example"
+},
+{
+"id": "5da618c2-b6b6-47b7-8f2f-ee79c9a18a7a",
+"kind": "headword"
+},
+{
+"id": "5da618c2-b6b6-47b7-8f2f-ee79c9a18a7a",
+"kind": "example"
+},
+{
+"id": "b178151f-6ccb-41ea-a472-4a9da43735c7",
+"kind": "headword"
+},
+{
+"id": "b178151f-6ccb-41ea-a472-4a9da43735c7",
+"kind": "example"
+},
+{
+"id": "8e0d954f-5d0b-4dc2-b0c3-cd2c352d9c20",
+"kind": "headword"
+},
+{
+"id": "8e0d954f-5d0b-4dc2-b0c3-cd2c352d9c20",
+"kind": "example"
+},
+{
+"id": "984b9954-cfa4-4db4-9c2f-15d0861aa8c3",
+"kind": "headword"
+},
+{
+"id": "984b9954-cfa4-4db4-9c2f-15d0861aa8c3",
+"kind": "example"
+},
+{
+"id": "4205c619-e317-4539-a702-d98a096cf258",
+"kind": "headword"
+},
+{
+"id": "4205c619-e317-4539-a702-d98a096cf258",
+"kind": "example"
+},
+{
+"id": "38a1355f-e5c2-430a-9829-1c81f6b6aa70",
+"kind": "headword"
+},
+{
+"id": "38a1355f-e5c2-430a-9829-1c81f6b6aa70",
+"kind": "example"
+},
+{
+"id": "148d4a8b-a835-4731-9054-5a867dec71a2",
+"kind": "headword"
+},
+{
+"id": "148d4a8b-a835-4731-9054-5a867dec71a2",
+"kind": "example"
+},
+{
+"id": "deae0d19-fb0f-4215-b507-784404ef6dd6",
+"kind": "headword"
+},
+{
+"id": "deae0d19-fb0f-4215-b507-784404ef6dd6",
+"kind": "example"
+},
+{
+"id": "968d837e-7ac1-48d1-9208-891a487cd2fb",
+"kind": "headword"
+},
+{
+"id": "968d837e-7ac1-48d1-9208-891a487cd2fb",
+"kind": "example"
+},
+{
+"id": "809986f4-244a-4d6d-8448-5a4496540cea",
+"kind": "headword"
+},
+{
+"id": "809986f4-244a-4d6d-8448-5a4496540cea",
+"kind": "example"
+},
+{
+"id": "2faeb405-9999-428b-8252-ab3330deb79c",
+"kind": "headword"
+},
+{
+"id": "2faeb405-9999-428b-8252-ab3330deb79c",
+"kind": "example"
+},
+{
+"id": "c0fb9f90-86eb-407f-a544-d9211f81bd1b",
+"kind": "headword"
+},
+{
+"id": "c0fb9f90-86eb-407f-a544-d9211f81bd1b",
+"kind": "example"
+},
+{
+"id": "6774ba38-4d36-4d42-8ef3-978062d6a7b8",
+"kind": "headword"
+},
+{
+"id": "6774ba38-4d36-4d42-8ef3-978062d6a7b8",
+"kind": "example"
+},
+{
+"id": "0c8d9b11-e59f-4cfe-99ed-4a90b4f647cf",
+"kind": "headword"
+},
+{
+"id": "0c8d9b11-e59f-4cfe-99ed-4a90b4f647cf",
+"kind": "example"
+},
+{
+"id": "275e3045-39f4-4ce2-b0c1-a1eaaa6f7d84",
+"kind": "headword"
+},
+{
+"id": "275e3045-39f4-4ce2-b0c1-a1eaaa6f7d84",
+"kind": "example"
+},
+{
+"id": "1dbc9c65-fdf9-41d5-9931-843a610c57c0",
+"kind": "headword"
+},
+{
+"id": "1dbc9c65-fdf9-41d5-9931-843a610c57c0",
+"kind": "example"
+},
+{
+"id": "deb5d17f-9c94-4546-a217-2863a8e90667",
+"kind": "headword"
+},
+{
+"id": "deb5d17f-9c94-4546-a217-2863a8e90667",
+"kind": "example"
+},
+{
+"id": "bc2c63ef-a74d-46d4-84c6-672ac6490334",
+"kind": "headword"
+},
+{
+"id": "bc2c63ef-a74d-46d4-84c6-672ac6490334",
+"kind": "example"
+},
+{
+"id": "5825b7a4-0b87-4b23-a9b0-6cfffe75a5fa",
+"kind": "headword"
+},
+{
+"id": "5825b7a4-0b87-4b23-a9b0-6cfffe75a5fa",
+"kind": "example"
+},
+{
+"id": "c09ac835-b976-4041-a73d-57466cc7128b",
+"kind": "headword"
+},
+{
+"id": "c09ac835-b976-4041-a73d-57466cc7128b",
+"kind": "example"
+},
+{
+"id": "87614d76-62b3-40fe-a28a-1c3a9e754961",
+"kind": "headword"
+},
+{
+"id": "87614d76-62b3-40fe-a28a-1c3a9e754961",
+"kind": "example"
+},
+{
+"id": "bfce3db7-1a45-459b-af2f-440c55f578e7",
+"kind": "headword"
+},
+{
+"id": "bfce3db7-1a45-459b-af2f-440c55f578e7",
+"kind": "example"
+},
+{
+"id": "79baf588-fcc5-479c-8c78-020dba6b330f",
+"kind": "headword"
+},
+{
+"id": "79baf588-fcc5-479c-8c78-020dba6b330f",
+"kind": "example"
+},
+{
+"id": "bda7501c-acfb-4213-846b-23a113be6b4d",
+"kind": "headword"
+},
+{
+"id": "bda7501c-acfb-4213-846b-23a113be6b4d",
+"kind": "example"
+},
+{
+"id": "705dcb11-d2e6-4dfa-9e7e-6f6ae0b54a78",
+"kind": "headword"
+},
+{
+"id": "705dcb11-d2e6-4dfa-9e7e-6f6ae0b54a78",
+"kind": "example"
+},
+{
+"id": "e4ac5289-5994-46b4-8d40-f3706a1797e8",
+"kind": "headword"
+},
+{
+"id": "e4ac5289-5994-46b4-8d40-f3706a1797e8",
+"kind": "example"
+},
+{
+"id": "5f42612a-fadd-4deb-a4d7-7684a9a183dc",
+"kind": "headword"
+},
+{
+"id": "5f42612a-fadd-4deb-a4d7-7684a9a183dc",
+"kind": "example"
+},
+{
+"id": "29498100-3f45-491f-ac46-0dc1d7d5bc55",
+"kind": "headword"
+},
+{
+"id": "29498100-3f45-491f-ac46-0dc1d7d5bc55",
+"kind": "example"
+},
+{
+"id": "c548a2d3-20b0-46f9-85fa-d516c146461d",
+"kind": "headword"
+},
+{
+"id": "c548a2d3-20b0-46f9-85fa-d516c146461d",
+"kind": "example"
+},
+{
+"id": "2b776f12-b47e-4107-afcb-168f7f805831",
+"kind": "headword"
+},
+{
+"id": "2b776f12-b47e-4107-afcb-168f7f805831",
+"kind": "example"
+},
+{
+"id": "17a21bb5-051b-4635-88fc-6b644c5acdc4",
+"kind": "headword"
+},
+{
+"id": "17a21bb5-051b-4635-88fc-6b644c5acdc4",
+"kind": "example"
+},
+{
+"id": "7d9b7c72-7f37-4cc6-9912-c75930253f3e",
+"kind": "headword"
+},
+{
+"id": "7d9b7c72-7f37-4cc6-9912-c75930253f3e",
+"kind": "example"
+},
+{
+"id": "bd4dc01a-9cd1-47a9-9f45-7f365ba1a9dc",
+"kind": "headword"
+},
+{
+"id": "bd4dc01a-9cd1-47a9-9f45-7f365ba1a9dc",
+"kind": "example"
+},
+{
+"id": "517c0ef3-9ad6-444b-8777-0a270ab9177f",
+"kind": "headword"
+},
+{
+"id": "517c0ef3-9ad6-444b-8777-0a270ab9177f",
+"kind": "example"
+},
+{
+"id": "9c7f5673-d1e1-494a-a80a-1dc6a63dfff2",
+"kind": "headword"
+},
+{
+"id": "9c7f5673-d1e1-494a-a80a-1dc6a63dfff2",
+"kind": "example"
+},
+{
+"id": "6a1dfeaf-2afb-4164-ae7c-eb69d984fe03",
+"kind": "headword"
+},
+{
+"id": "6a1dfeaf-2afb-4164-ae7c-eb69d984fe03",
+"kind": "example"
+},
+{
+"id": "01b285a0-75c4-4625-b44f-e83f0b5812de",
+"kind": "headword"
+},
+{
+"id": "01b285a0-75c4-4625-b44f-e83f0b5812de",
+"kind": "example"
+},
+{
+"id": "ac587a6a-faca-4d57-9dd2-c013d24a46e5",
+"kind": "headword"
+},
+{
+"id": "ac587a6a-faca-4d57-9dd2-c013d24a46e5",
+"kind": "example"
+},
+{
+"id": "cc253ff1-a936-4114-a847-128d0915590d",
+"kind": "headword"
+},
+{
+"id": "cc253ff1-a936-4114-a847-128d0915590d",
+"kind": "example"
+},
+{
+"id": "d3d4cc0c-d069-4456-b812-c5d6279ba729",
+"kind": "headword"
+},
+{
+"id": "d3d4cc0c-d069-4456-b812-c5d6279ba729",
+"kind": "example"
+},
+{
+"id": "ccd9aa10-7366-43e7-b400-a3dd74f6d125",
+"kind": "headword"
+},
+{
+"id": "ccd9aa10-7366-43e7-b400-a3dd74f6d125",
+"kind": "example"
+},
+{
+"id": "547f2b6f-0880-4930-846b-8570c4b21518",
+"kind": "headword"
+},
+{
+"id": "547f2b6f-0880-4930-846b-8570c4b21518",
+"kind": "example"
+},
+{
+"id": "81a03b0a-2ede-4440-9366-818cdbebb518",
+"kind": "headword"
+},
+{
+"id": "81a03b0a-2ede-4440-9366-818cdbebb518",
+"kind": "example"
+},
+{
+"id": "b3b690ce-511a-4918-b5ea-807b9e493f07",
+"kind": "headword"
+},
+{
+"id": "b3b690ce-511a-4918-b5ea-807b9e493f07",
+"kind": "example"
+},
+{
+"id": "050b44d2-d9ff-4a6d-9829-92c7e24ab993",
+"kind": "headword"
+},
+{
+"id": "050b44d2-d9ff-4a6d-9829-92c7e24ab993",
+"kind": "example"
+},
+{
+"id": "74b6c509-9c47-4562-b23f-7a56f597fce7",
+"kind": "headword"
+},
+{
+"id": "74b6c509-9c47-4562-b23f-7a56f597fce7",
+"kind": "example"
+},
+{
+"id": "10a41e74-5613-49de-a6f0-cb4d40121ef1",
+"kind": "headword"
+},
+{
+"id": "10a41e74-5613-49de-a6f0-cb4d40121ef1",
+"kind": "example"
+},
+{
+"id": "30e99aa9-5801-4277-acfb-58bc61eb78a5",
+"kind": "headword"
+},
+{
+"id": "30e99aa9-5801-4277-acfb-58bc61eb78a5",
+"kind": "example"
+},
+{
+"id": "417fadf1-72d6-4630-86a0-fbab0324da32",
+"kind": "headword"
+},
+{
+"id": "417fadf1-72d6-4630-86a0-fbab0324da32",
+"kind": "example"
+},
+{
+"id": "7893d05b-a0b9-498c-bb7a-f13ac75871a4",
+"kind": "headword"
+},
+{
+"id": "7893d05b-a0b9-498c-bb7a-f13ac75871a4",
+"kind": "example"
+},
+{
+"id": "5228ee1a-0120-4a3c-a296-7a5941d74c05",
+"kind": "headword"
+},
+{
+"id": "5228ee1a-0120-4a3c-a296-7a5941d74c05",
+"kind": "example"
+},
+{
+"id": "6053287e-817b-4dcd-a39f-9f18ae7d5443",
+"kind": "headword"
+},
+{
+"id": "6053287e-817b-4dcd-a39f-9f18ae7d5443",
+"kind": "example"
+},
+{
+"id": "81f7e57e-0078-451b-9dd8-e8ffed2387ad",
+"kind": "headword"
+},
+{
+"id": "81f7e57e-0078-451b-9dd8-e8ffed2387ad",
+"kind": "example"
+},
+{
+"id": "59322ea1-554f-405d-a273-f7d6dc77d33c",
+"kind": "headword"
+},
+{
+"id": "59322ea1-554f-405d-a273-f7d6dc77d33c",
+"kind": "example"
+},
+{
+"id": "07e7a7a5-eb0b-49f3-984e-dc32bffe8989",
+"kind": "headword"
+},
+{
+"id": "07e7a7a5-eb0b-49f3-984e-dc32bffe8989",
+"kind": "example"
+},
+{
+"id": "dd0b9d63-94fa-4c3e-b0ef-36a5d8bdbc3c",
+"kind": "headword"
+},
+{
+"id": "dd0b9d63-94fa-4c3e-b0ef-36a5d8bdbc3c",
+"kind": "example"
+},
+{
+"id": "cd2663e8-d789-4762-936b-728dee984018",
+"kind": "headword"
+},
+{
+"id": "cd2663e8-d789-4762-936b-728dee984018",
+"kind": "example"
+},
+{
+"id": "b6b5dddc-130b-4a18-9d03-9e3cc3d67912",
+"kind": "headword"
+},
+{
+"id": "b6b5dddc-130b-4a18-9d03-9e3cc3d67912",
+"kind": "example"
+},
+{
+"id": "f67c69bc-e8c7-4b7b-9201-969bdc41d563",
+"kind": "headword"
+},
+{
+"id": "f67c69bc-e8c7-4b7b-9201-969bdc41d563",
+"kind": "example"
+},
+{
+"id": "d5c047e4-c53b-40e9-b4e1-011c422e9c92",
+"kind": "headword"
+},
+{
+"id": "d5c047e4-c53b-40e9-b4e1-011c422e9c92",
+"kind": "example"
+},
+{
+"id": "244915f8-dc00-4824-9d46-3f70ef1de1ef",
+"kind": "headword"
+},
+{
+"id": "244915f8-dc00-4824-9d46-3f70ef1de1ef",
+"kind": "example"
+},
+{
+"id": "d6deb2ae-5069-48f5-8e10-210cc659d996",
+"kind": "headword"
+},
+{
+"id": "d6deb2ae-5069-48f5-8e10-210cc659d996",
+"kind": "example"
+},
+{
+"id": "1eaffae5-99b8-4602-8721-3a215d625b68",
+"kind": "headword"
+},
+{
+"id": "1eaffae5-99b8-4602-8721-3a215d625b68",
+"kind": "example"
+},
+{
+"id": "d22c1737-948c-46e4-95f2-de3cce6edb58",
+"kind": "headword"
+},
+{
+"id": "d22c1737-948c-46e4-95f2-de3cce6edb58",
+"kind": "example"
+},
+{
+"id": "0a1ee431-ad03-4f21-a3e7-1ec093b69590",
+"kind": "headword"
+},
+{
+"id": "0a1ee431-ad03-4f21-a3e7-1ec093b69590",
+"kind": "example"
+},
+{
+"id": "b7c054e0-4d1d-4792-89ea-34f8f61f8d85",
+"kind": "headword"
+},
+{
+"id": "b7c054e0-4d1d-4792-89ea-34f8f61f8d85",
+"kind": "example"
+},
+{
+"id": "45454064-3802-452e-b7e5-5ef5553f6022",
+"kind": "headword"
+},
+{
+"id": "45454064-3802-452e-b7e5-5ef5553f6022",
+"kind": "example"
+},
+{
+"id": "9db7b4d6-c42b-4c44-adc1-3f0c7b39dc5b",
+"kind": "headword"
+},
+{
+"id": "9db7b4d6-c42b-4c44-adc1-3f0c7b39dc5b",
+"kind": "example"
+},
+{
+"id": "413c2c48-400f-47f3-bdd8-c46fe1c538ea",
+"kind": "headword"
+},
+{
+"id": "413c2c48-400f-47f3-bdd8-c46fe1c538ea",
+"kind": "example"
+},
+{
+"id": "59b12b7a-cac4-4c49-b62f-71cbd473c536",
+"kind": "headword"
+},
+{
+"id": "59b12b7a-cac4-4c49-b62f-71cbd473c536",
+"kind": "example"
+},
+{
+"id": "a3a52de8-41cf-4208-993f-54419f5b5b46",
+"kind": "headword"
+},
+{
+"id": "a3a52de8-41cf-4208-993f-54419f5b5b46",
+"kind": "example"
+},
+{
+"id": "6db035b6-e73b-4cfa-84ae-b482b01d6ee6",
+"kind": "headword"
+},
+{
+"id": "6db035b6-e73b-4cfa-84ae-b482b01d6ee6",
+"kind": "example"
+},
+{
+"id": "25821f4f-8862-4328-92dc-473fd97f8043",
+"kind": "headword"
+},
+{
+"id": "25821f4f-8862-4328-92dc-473fd97f8043",
+"kind": "example"
+},
+{
+"id": "87698725-8e55-4c5d-ae78-47ecb7cbcb85",
+"kind": "headword"
+},
+{
+"id": "87698725-8e55-4c5d-ae78-47ecb7cbcb85",
+"kind": "example"
+},
+{
+"id": "ca145c4c-b279-41eb-9876-56b8d40486c7",
+"kind": "headword"
+},
+{
+"id": "ca145c4c-b279-41eb-9876-56b8d40486c7",
+"kind": "example"
+},
+{
+"id": "d057696b-e5d4-4986-9754-762a155bf0e0",
+"kind": "headword"
+},
+{
+"id": "d057696b-e5d4-4986-9754-762a155bf0e0",
+"kind": "example"
+},
+{
+"id": "93d44142-ad0a-4b73-8ca0-b9d8fd5d3418",
+"kind": "headword"
+},
+{
+"id": "93d44142-ad0a-4b73-8ca0-b9d8fd5d3418",
+"kind": "example"
+},
+{
+"id": "98dae1cc-1a8e-49ee-ac1e-0fe51fd1061d",
+"kind": "headword"
+},
+{
+"id": "98dae1cc-1a8e-49ee-ac1e-0fe51fd1061d",
+"kind": "example"
+},
+{
+"id": "667b4a1b-2400-4539-9905-ab3f9edb7808",
+"kind": "headword"
+},
+{
+"id": "667b4a1b-2400-4539-9905-ab3f9edb7808",
+"kind": "example"
+},
+{
+"id": "b310493d-3e7f-48b3-9af3-51ef12a28d5f",
+"kind": "headword"
+},
+{
+"id": "b310493d-3e7f-48b3-9af3-51ef12a28d5f",
+"kind": "example"
+},
+{
+"id": "dd521c53-b000-491f-bb8b-feca196aa205",
+"kind": "headword"
+},
+{
+"id": "dd521c53-b000-491f-bb8b-feca196aa205",
+"kind": "example"
+},
+{
+"id": "2374ed26-3fa9-48ca-bb04-4bb550e980b5",
+"kind": "headword"
+},
+{
+"id": "2374ed26-3fa9-48ca-bb04-4bb550e980b5",
+"kind": "example"
+},
+{
+"id": "df01e494-3fa1-4fb7-861c-f10673b43f75",
+"kind": "headword"
+},
+{
+"id": "df01e494-3fa1-4fb7-861c-f10673b43f75",
+"kind": "example"
+},
+{
+"id": "0afe9b5a-cee1-4eaf-92c4-c495f42314a9",
+"kind": "headword"
+},
+{
+"id": "0afe9b5a-cee1-4eaf-92c4-c495f42314a9",
+"kind": "example"
+},
+{
+"id": "8cf2da8a-2f6a-4dac-bad0-592848c87c02",
+"kind": "headword"
+},
+{
+"id": "8cf2da8a-2f6a-4dac-bad0-592848c87c02",
+"kind": "example"
+},
+{
+"id": "b04aa984-bc41-42d8-bc45-0a0f0cfa824c",
+"kind": "headword"
+},
+{
+"id": "b04aa984-bc41-42d8-bc45-0a0f0cfa824c",
+"kind": "example"
+},
+{
+"id": "9f3893e3-eb0f-42b1-92b4-a322177815b2",
+"kind": "headword"
+},
+{
+"id": "9f3893e3-eb0f-42b1-92b4-a322177815b2",
+"kind": "example"
+},
+{
+"id": "48e29901-2ac1-461c-80bf-7bf6f016dd4c",
+"kind": "headword"
+},
+{
+"id": "48e29901-2ac1-461c-80bf-7bf6f016dd4c",
+"kind": "example"
+},
+{
+"id": "f643505e-d58e-4cb4-89e7-baa04fd634c8",
+"kind": "headword"
+},
+{
+"id": "f643505e-d58e-4cb4-89e7-baa04fd634c8",
+"kind": "example"
+},
+{
+"id": "b9d5c4c3-5882-4ebd-97e1-315889753e87",
+"kind": "headword"
+},
+{
+"id": "b9d5c4c3-5882-4ebd-97e1-315889753e87",
+"kind": "example"
+},
+{
+"id": "3ed5b172-e01b-4b08-b06b-c803f782689d",
+"kind": "headword"
+},
+{
+"id": "3ed5b172-e01b-4b08-b06b-c803f782689d",
+"kind": "example"
+},
+{
+"id": "e5629bd8-308f-4d44-9317-be01fe6d4306",
+"kind": "headword"
+},
+{
+"id": "e5629bd8-308f-4d44-9317-be01fe6d4306",
+"kind": "example"
+},
+{
+"id": "9f91e42b-771c-4708-8222-5ba65f6e4056",
+"kind": "headword"
+},
+{
+"id": "9f91e42b-771c-4708-8222-5ba65f6e4056",
+"kind": "example"
+},
+{
+"id": "9eb73552-50c5-47d5-becd-97ed75220c0c",
+"kind": "headword"
+},
+{
+"id": "9eb73552-50c5-47d5-becd-97ed75220c0c",
+"kind": "example"
+},
+{
+"id": "73e8f2b2-991f-480c-bbe3-0cb38232c36e",
+"kind": "headword"
+},
+{
+"id": "73e8f2b2-991f-480c-bbe3-0cb38232c36e",
+"kind": "example"
+},
+{
+"id": "00389743-6bf6-4383-8fed-c9d47f9e19ab",
+"kind": "headword"
+},
+{
+"id": "00389743-6bf6-4383-8fed-c9d47f9e19ab",
+"kind": "example"
+},
+{
+"id": "1487e6c0-d1a7-49ec-b94e-df54d6f2a222",
+"kind": "headword"
+},
+{
+"id": "1487e6c0-d1a7-49ec-b94e-df54d6f2a222",
+"kind": "example"
+},
+{
+"id": "5f17078d-f802-4506-9fbb-92b65682c690",
+"kind": "headword"
+},
+{
+"id": "5f17078d-f802-4506-9fbb-92b65682c690",
+"kind": "example"
+},
+{
+"id": "b435523d-e832-4730-8aa3-500652578706",
+"kind": "headword"
+},
+{
+"id": "b435523d-e832-4730-8aa3-500652578706",
+"kind": "example"
+},
+{
+"id": "a6893f32-6972-4b54-ae4c-fc08101bf0a7",
+"kind": "headword"
+},
+{
+"id": "a6893f32-6972-4b54-ae4c-fc08101bf0a7",
+"kind": "example"
+},
+{
+"id": "9f1742e1-0274-4c2b-82bc-1dca149f241a",
+"kind": "headword"
+},
+{
+"id": "9f1742e1-0274-4c2b-82bc-1dca149f241a",
+"kind": "example"
+},
+{
+"id": "e327a012-a8dd-4126-ba6e-1b645d9c9dbe",
+"kind": "headword"
+},
+{
+"id": "e327a012-a8dd-4126-ba6e-1b645d9c9dbe",
+"kind": "example"
+},
+{
+"id": "e0178fa9-ead1-4f7f-8e2e-526ab076d153",
+"kind": "headword"
+},
+{
+"id": "e0178fa9-ead1-4f7f-8e2e-526ab076d153",
+"kind": "example"
+},
+{
+"id": "02f14341-5a65-4c45-9327-42d10fb4006c",
+"kind": "headword"
+},
+{
+"id": "02f14341-5a65-4c45-9327-42d10fb4006c",
+"kind": "example"
+},
+{
+"id": "13da4ec5-3801-466f-bfa9-ccfa6577b3c2",
+"kind": "headword"
+},
+{
+"id": "13da4ec5-3801-466f-bfa9-ccfa6577b3c2",
+"kind": "example"
+},
+{
+"id": "8054c779-80e4-4376-846f-77c0b2e51dc7",
+"kind": "headword"
+},
+{
+"id": "8054c779-80e4-4376-846f-77c0b2e51dc7",
+"kind": "example"
+},
+{
+"id": "b1ca801a-3768-4af6-80a7-bad470a09834",
+"kind": "headword"
+},
+{
+"id": "b1ca801a-3768-4af6-80a7-bad470a09834",
+"kind": "example"
+},
+{
+"id": "a86f54ad-20ca-4ec6-a06a-c49118ab6da5",
+"kind": "headword"
+},
+{
+"id": "a86f54ad-20ca-4ec6-a06a-c49118ab6da5",
+"kind": "example"
+},
+{
+"id": "f4a9c7db-7781-4703-83d7-77f33a857efc",
+"kind": "headword"
+},
+{
+"id": "f4a9c7db-7781-4703-83d7-77f33a857efc",
+"kind": "example"
+},
+{
+"id": "6f013c6c-5d2e-4239-839c-0f249484442b",
+"kind": "headword"
+},
+{
+"id": "6f013c6c-5d2e-4239-839c-0f249484442b",
+"kind": "example"
+},
+{
+"id": "a4d802fd-9132-4f8d-b4d6-c5ba02b3f06e",
+"kind": "headword"
+},
+{
+"id": "a4d802fd-9132-4f8d-b4d6-c5ba02b3f06e",
+"kind": "example"
+},
+{
+"id": "1b0607e1-69eb-4835-a777-0b2182ee6338",
+"kind": "headword"
+},
+{
+"id": "1b0607e1-69eb-4835-a777-0b2182ee6338",
+"kind": "example"
+},
+{
+"id": "917e7294-43ba-42e0-8edc-ef8fa9f61a2a",
+"kind": "headword"
+},
+{
+"id": "917e7294-43ba-42e0-8edc-ef8fa9f61a2a",
+"kind": "example"
+},
+{
+"id": "bfc41a37-6e8e-4d96-80e8-43fbba7397bc",
+"kind": "headword"
+},
+{
+"id": "bfc41a37-6e8e-4d96-80e8-43fbba7397bc",
+"kind": "example"
+},
+{
+"id": "83a068cd-1c33-4971-b48c-ac4f88828671",
+"kind": "headword"
+},
+{
+"id": "83a068cd-1c33-4971-b48c-ac4f88828671",
+"kind": "example"
+},
+{
+"id": "8a215a5f-a809-49a0-85fc-df4cabd5c15c",
+"kind": "headword"
+},
+{
+"id": "8a215a5f-a809-49a0-85fc-df4cabd5c15c",
+"kind": "example"
+},
+{
+"id": "4b9bd2d7-6c0b-45ff-b27c-8c03c85a1f0e",
+"kind": "headword"
+},
+{
+"id": "4b9bd2d7-6c0b-45ff-b27c-8c03c85a1f0e",
+"kind": "example"
+},
+{
+"id": "722fd194-c3c2-4e26-8dfe-18abf3cc90d9",
+"kind": "headword"
+},
+{
+"id": "722fd194-c3c2-4e26-8dfe-18abf3cc90d9",
+"kind": "example"
+},
+{
+"id": "4257616a-949a-4a9b-a868-3fc3b7cdcc4e",
+"kind": "headword"
+},
+{
+"id": "4257616a-949a-4a9b-a868-3fc3b7cdcc4e",
+"kind": "example"
+},
+{
+"id": "36bfd0fa-66e1-4437-b168-f280bc334c06",
+"kind": "headword"
+},
+{
+"id": "36bfd0fa-66e1-4437-b168-f280bc334c06",
+"kind": "example"
+},
+{
+"id": "14840ae0-e26f-47f1-886f-e460acbb6809",
+"kind": "headword"
+},
+{
+"id": "14840ae0-e26f-47f1-886f-e460acbb6809",
+"kind": "example"
+},
+{
+"id": "0d3c9743-0c2e-452b-bcc2-b12521fab2a2",
+"kind": "headword"
+},
+{
+"id": "0d3c9743-0c2e-452b-bcc2-b12521fab2a2",
+"kind": "example"
+},
+{
+"id": "f074e4c5-f94e-489d-9608-496840ef8ec8",
+"kind": "headword"
+},
+{
+"id": "f074e4c5-f94e-489d-9608-496840ef8ec8",
+"kind": "example"
+},
+{
+"id": "37bf498b-29ee-42bc-8a3b-915fce9be954",
+"kind": "headword"
+},
+{
+"id": "37bf498b-29ee-42bc-8a3b-915fce9be954",
+"kind": "example"
+},
+{
+"id": "d1d14971-7726-4711-8017-a28b6a6ce6e8",
+"kind": "headword"
+},
+{
+"id": "d1d14971-7726-4711-8017-a28b6a6ce6e8",
+"kind": "example"
+},
+{
+"id": "f84654d8-a6ca-457c-84a1-4334669c6d64",
+"kind": "headword"
+},
+{
+"id": "f84654d8-a6ca-457c-84a1-4334669c6d64",
+"kind": "example"
+},
+{
+"id": "c761d615-0bb7-4829-8135-ea449b85a742",
+"kind": "headword"
+},
+{
+"id": "c761d615-0bb7-4829-8135-ea449b85a742",
+"kind": "example"
+},
+{
+"id": "99279911-15fa-42d4-989b-e6d6da3f8054",
+"kind": "headword"
+},
+{
+"id": "99279911-15fa-42d4-989b-e6d6da3f8054",
+"kind": "example"
+},
+{
+"id": "05763a83-e55e-44d2-acb8-cae90df48b86",
+"kind": "headword"
+},
+{
+"id": "05763a83-e55e-44d2-acb8-cae90df48b86",
+"kind": "example"
+},
+{
+"id": "7cb3ff8e-f4b3-4942-a7ca-8a76a6e955d6",
+"kind": "headword"
+},
+{
+"id": "7cb3ff8e-f4b3-4942-a7ca-8a76a6e955d6",
+"kind": "example"
+},
+{
+"id": "919c0c50-b44a-43f5-87e1-7f5f3cdeee31",
+"kind": "headword"
+},
+{
+"id": "919c0c50-b44a-43f5-87e1-7f5f3cdeee31",
+"kind": "example"
+},
+{
+"id": "59e0a9d0-6292-43f9-8494-eae4ccbc0085",
+"kind": "headword"
+},
+{
+"id": "59e0a9d0-6292-43f9-8494-eae4ccbc0085",
+"kind": "example"
+},
+{
+"id": "4f2d86e5-d16f-4e6d-a368-b8807156ea59",
+"kind": "headword"
+},
+{
+"id": "4f2d86e5-d16f-4e6d-a368-b8807156ea59",
+"kind": "example"
+},
+{
+"id": "c3f3f645-3c91-4ff6-8ce1-153989524445",
+"kind": "headword"
+},
+{
+"id": "c3f3f645-3c91-4ff6-8ce1-153989524445",
+"kind": "example"
+},
+{
+"id": "b7716fef-e019-4244-81e4-b7a013c909d7",
+"kind": "headword"
+},
+{
+"id": "b7716fef-e019-4244-81e4-b7a013c909d7",
+"kind": "example"
+},
+{
+"id": "3987cbc3-229c-4b7d-9312-2c07e3a997a0",
+"kind": "headword"
+},
+{
+"id": "3987cbc3-229c-4b7d-9312-2c07e3a997a0",
+"kind": "example"
+},
+{
+"id": "c1a188a7-84b9-4de8-8aad-496a247d3b76",
+"kind": "headword"
+},
+{
+"id": "c1a188a7-84b9-4de8-8aad-496a247d3b76",
+"kind": "example"
+},
+{
+"id": "188f8c8f-ef62-41c0-9df3-23fc5c5a3e92",
+"kind": "headword"
+},
+{
+"id": "188f8c8f-ef62-41c0-9df3-23fc5c5a3e92",
+"kind": "example"
+},
+{
+"id": "4decdca0-7090-4f42-a5ec-42904d631a9d",
+"kind": "headword"
+},
+{
+"id": "4decdca0-7090-4f42-a5ec-42904d631a9d",
+"kind": "example"
+},
+{
+"id": "127ffadb-95c4-4b20-bb1e-7145c4604364",
+"kind": "headword"
+},
+{
+"id": "127ffadb-95c4-4b20-bb1e-7145c4604364",
+"kind": "example"
+},
+{
+"id": "6ef3c131-2752-44fe-88a6-cb737c161084",
+"kind": "headword"
+},
+{
+"id": "6ef3c131-2752-44fe-88a6-cb737c161084",
+"kind": "example"
+},
+{
+"id": "1b0c7109-ebda-444c-bb5b-5246bbde26b7",
+"kind": "headword"
+},
+{
+"id": "1b0c7109-ebda-444c-bb5b-5246bbde26b7",
+"kind": "example"
+},
+{
+"id": "db10b872-6944-4075-b94d-d53dd933d12e",
+"kind": "headword"
+},
+{
+"id": "db10b872-6944-4075-b94d-d53dd933d12e",
+"kind": "example"
+},
+{
+"id": "452c246e-23a3-425d-9f25-bec8dcce790e",
+"kind": "headword"
+},
+{
+"id": "452c246e-23a3-425d-9f25-bec8dcce790e",
+"kind": "example"
+},
+{
+"id": "a67f858f-5d15-4cad-95b1-80f8d828e1bd",
+"kind": "headword"
+},
+{
+"id": "a67f858f-5d15-4cad-95b1-80f8d828e1bd",
+"kind": "example"
+},
+{
+"id": "ffb365c8-abd1-4354-91fe-521165ec474e",
+"kind": "headword"
+},
+{
+"id": "ffb365c8-abd1-4354-91fe-521165ec474e",
+"kind": "example"
+},
+{
+"id": "f83488b5-082b-41ac-84c5-8c141fe21b8e",
+"kind": "headword"
+},
+{
+"id": "f83488b5-082b-41ac-84c5-8c141fe21b8e",
+"kind": "example"
+},
+{
+"id": "69417f44-4a9a-4d0f-8e0d-e6500468ef36",
+"kind": "headword"
+},
+{
+"id": "69417f44-4a9a-4d0f-8e0d-e6500468ef36",
+"kind": "example"
+},
+{
+"id": "a1f81b4b-0929-46ad-b6a1-fab9f35e4997",
+"kind": "headword"
+},
+{
+"id": "a1f81b4b-0929-46ad-b6a1-fab9f35e4997",
+"kind": "example"
+},
+{
+"id": "646ba084-a65c-4009-9b58-2cecbea1da51",
+"kind": "headword"
+},
+{
+"id": "646ba084-a65c-4009-9b58-2cecbea1da51",
+"kind": "example"
+},
+{
+"id": "f283c9af-1c0b-4c3b-af14-0190a43d072d",
+"kind": "headword"
+},
+{
+"id": "f283c9af-1c0b-4c3b-af14-0190a43d072d",
+"kind": "example"
+},
+{
+"id": "326e4adc-46e8-49d1-907a-683e0f81ae25",
+"kind": "headword"
+},
+{
+"id": "326e4adc-46e8-49d1-907a-683e0f81ae25",
+"kind": "example"
+},
+{
+"id": "8a24d177-efc8-4465-ab83-e92ab650fe3e",
+"kind": "headword"
+},
+{
+"id": "8a24d177-efc8-4465-ab83-e92ab650fe3e",
+"kind": "example"
+},
+{
+"id": "fc6c19e4-8a49-4222-be6e-86037a8921f2",
+"kind": "headword"
+},
+{
+"id": "fc6c19e4-8a49-4222-be6e-86037a8921f2",
+"kind": "example"
+},
+{
+"id": "ea304324-797a-421d-ab2e-5fdf7504cd48",
+"kind": "headword"
+},
+{
+"id": "ea304324-797a-421d-ab2e-5fdf7504cd48",
+"kind": "example"
+},
+{
+"id": "16297f90-63e9-4fc3-a439-6aff443bc29b",
+"kind": "headword"
+},
+{
+"id": "16297f90-63e9-4fc3-a439-6aff443bc29b",
+"kind": "example"
+},
+{
+"id": "ca3fb122-748a-41e3-b80e-aad49898e346",
+"kind": "headword"
+},
+{
+"id": "ca3fb122-748a-41e3-b80e-aad49898e346",
+"kind": "example"
+},
+{
+"id": "f642113c-ac9a-4276-9c6d-f9a0450e978a",
+"kind": "headword"
+},
+{
+"id": "f642113c-ac9a-4276-9c6d-f9a0450e978a",
+"kind": "example"
+},
+{
+"id": "7235fec6-b802-4a34-a95a-d1027b0c75fa",
+"kind": "headword"
+},
+{
+"id": "7235fec6-b802-4a34-a95a-d1027b0c75fa",
+"kind": "example"
+},
+{
+"id": "2a295a10-300f-48af-8a95-70dc3280d184",
+"kind": "headword"
+},
+{
+"id": "2a295a10-300f-48af-8a95-70dc3280d184",
+"kind": "example"
+},
+{
+"id": "b7c5ca84-89a3-4010-bba2-8ff8e40b1715",
+"kind": "headword"
+},
+{
+"id": "b7c5ca84-89a3-4010-bba2-8ff8e40b1715",
+"kind": "example"
+},
+{
+"id": "f96b4deb-9c99-412d-88d5-b338cf5a9120",
+"kind": "headword"
+},
+{
+"id": "f96b4deb-9c99-412d-88d5-b338cf5a9120",
+"kind": "example"
+},
+{
+"id": "0e38fc60-9e97-4a90-aacb-99a16ec450e0",
+"kind": "headword"
+},
+{
+"id": "0e38fc60-9e97-4a90-aacb-99a16ec450e0",
+"kind": "example"
+},
+{
+"id": "0a8c9a74-16d6-47af-b22a-a10f706d70ab",
+"kind": "headword"
+},
+{
+"id": "0a8c9a74-16d6-47af-b22a-a10f706d70ab",
+"kind": "example"
+},
+{
+"id": "2affa2cd-6b2a-4482-8c86-1a0d5806b71c",
+"kind": "headword"
+},
+{
+"id": "2affa2cd-6b2a-4482-8c86-1a0d5806b71c",
+"kind": "example"
+},
+{
+"id": "ff426a61-190f-4f57-9bc1-a86ebefbd3cf",
+"kind": "headword"
+},
+{
+"id": "ff426a61-190f-4f57-9bc1-a86ebefbd3cf",
+"kind": "example"
+},
+{
+"id": "97e50843-27a1-4991-9670-cfdd03a87b84",
+"kind": "headword"
+},
+{
+"id": "97e50843-27a1-4991-9670-cfdd03a87b84",
+"kind": "example"
+},
+{
+"id": "d24c21c1-d0cb-4768-adc3-20423971c5b2",
+"kind": "headword"
+},
+{
+"id": "d24c21c1-d0cb-4768-adc3-20423971c5b2",
+"kind": "example"
+},
+{
+"id": "ec2dde6a-86bb-417e-b61a-6299662007e2",
+"kind": "headword"
+},
+{
+"id": "ec2dde6a-86bb-417e-b61a-6299662007e2",
+"kind": "example"
+},
+{
+"id": "81f55f9c-41d0-42b2-834b-ca557b7e98d6",
+"kind": "headword"
+},
+{
+"id": "81f55f9c-41d0-42b2-834b-ca557b7e98d6",
+"kind": "example"
+},
+{
+"id": "9336fafa-be2a-4354-bbf0-604e4c2577c6",
+"kind": "headword"
+},
+{
+"id": "9336fafa-be2a-4354-bbf0-604e4c2577c6",
+"kind": "example"
+},
+{
+"id": "94a0bba8-c0f8-42c6-b78a-e399e3c0ad3c",
+"kind": "headword"
+},
+{
+"id": "94a0bba8-c0f8-42c6-b78a-e399e3c0ad3c",
+"kind": "example"
+},
+{
+"id": "d390906f-4c71-40a2-9ac7-8eacd56af18f",
+"kind": "headword"
+},
+{
+"id": "d390906f-4c71-40a2-9ac7-8eacd56af18f",
+"kind": "example"
+},
+{
+"id": "1d441886-9fa7-4ce1-b0d4-c6bae2bd3850",
+"kind": "headword"
+},
+{
+"id": "1d441886-9fa7-4ce1-b0d4-c6bae2bd3850",
+"kind": "example"
+},
+{
+"id": "3d608bb5-1535-4401-ba63-4a57a2eae736",
+"kind": "headword"
+},
+{
+"id": "3d608bb5-1535-4401-ba63-4a57a2eae736",
+"kind": "example"
+},
+{
+"id": "2f19b630-4532-413d-9430-d7d8720a80d0",
+"kind": "headword"
+},
+{
+"id": "2f19b630-4532-413d-9430-d7d8720a80d0",
+"kind": "example"
+},
+{
+"id": "5563ffd6-faa5-4645-8f75-6309c4836656",
+"kind": "headword"
+},
+{
+"id": "5563ffd6-faa5-4645-8f75-6309c4836656",
+"kind": "example"
+},
+{
+"id": "0448e85a-18fa-4ba2-9eea-6d3788830bd3",
+"kind": "headword"
+},
+{
+"id": "0448e85a-18fa-4ba2-9eea-6d3788830bd3",
+"kind": "example"
+},
+{
+"id": "65793217-e953-488b-a98f-63136dea1821",
+"kind": "headword"
+},
+{
+"id": "65793217-e953-488b-a98f-63136dea1821",
+"kind": "example"
+},
+{
+"id": "a1b34fdb-eb91-4808-97fa-dfcf85fb4d63",
+"kind": "headword"
+},
+{
+"id": "a1b34fdb-eb91-4808-97fa-dfcf85fb4d63",
+"kind": "example"
+},
+{
+"id": "6aa7d076-095c-44d5-809c-e12c1210bde2",
+"kind": "headword"
+},
+{
+"id": "6aa7d076-095c-44d5-809c-e12c1210bde2",
+"kind": "example"
+},
+{
+"id": "88c17f5d-08db-491b-89ac-7d3a8bbfbd9b",
+"kind": "headword"
+},
+{
+"id": "88c17f5d-08db-491b-89ac-7d3a8bbfbd9b",
+"kind": "example"
+},
+{
+"id": "5b54b5a2-efaa-491a-8127-a9970603641a",
+"kind": "headword"
+},
+{
+"id": "5b54b5a2-efaa-491a-8127-a9970603641a",
+"kind": "example"
+},
+{
+"id": "10409aff-06ac-4ef6-ae4e-15fd3a8b23c9",
+"kind": "headword"
+},
+{
+"id": "10409aff-06ac-4ef6-ae4e-15fd3a8b23c9",
+"kind": "example"
+},
+{
+"id": "35d2e817-d47a-43e2-ac4d-0921096c5ce5",
+"kind": "headword"
+},
+{
+"id": "35d2e817-d47a-43e2-ac4d-0921096c5ce5",
+"kind": "example"
+},
+{
+"id": "d89be0e2-792c-46ca-9899-4a889e228b02",
+"kind": "headword"
+},
+{
+"id": "d89be0e2-792c-46ca-9899-4a889e228b02",
+"kind": "example"
+},
+{
+"id": "df01fd09-7aa0-4eb6-aaba-70fc52caab3a",
+"kind": "headword"
+},
+{
+"id": "df01fd09-7aa0-4eb6-aaba-70fc52caab3a",
+"kind": "example"
+},
+{
+"id": "000d21cc-314c-47cf-8c5e-5e09fe264934",
+"kind": "headword"
+},
+{
+"id": "000d21cc-314c-47cf-8c5e-5e09fe264934",
+"kind": "example"
+},
+{
+"id": "b2546308-28c2-40c9-8d38-7d4d727f8778",
+"kind": "headword"
+},
+{
+"id": "b2546308-28c2-40c9-8d38-7d4d727f8778",
+"kind": "example"
+},
+{
+"id": "5e4c632d-8b2c-4c6c-b11a-9a90492f5a1c",
+"kind": "headword"
+},
+{
+"id": "5e4c632d-8b2c-4c6c-b11a-9a90492f5a1c",
+"kind": "example"
+},
+{
+"id": "fad08051-8db3-4180-824f-82aab754b167",
+"kind": "headword"
+},
+{
+"id": "fad08051-8db3-4180-824f-82aab754b167",
+"kind": "example"
+},
+{
+"id": "f5277450-95f9-4823-8754-2e83a8adcd6f",
+"kind": "headword"
+},
+{
+"id": "f5277450-95f9-4823-8754-2e83a8adcd6f",
+"kind": "example"
+},
+{
+"id": "c91d213b-8be4-45ae-9823-92009695ed79",
+"kind": "headword"
+},
+{
+"id": "c91d213b-8be4-45ae-9823-92009695ed79",
+"kind": "example"
+},
+{
+"id": "3da025b8-27b8-4610-b208-773f301be8a5",
+"kind": "headword"
+},
+{
+"id": "3da025b8-27b8-4610-b208-773f301be8a5",
+"kind": "example"
+},
+{
+"id": "d34b556e-ecd0-4e91-b206-1fd3f8be8058",
+"kind": "headword"
+},
+{
+"id": "d34b556e-ecd0-4e91-b206-1fd3f8be8058",
+"kind": "example"
+},
+{
+"id": "8bb58fdf-907d-47ba-968b-e6cb813e328d",
+"kind": "headword"
+},
+{
+"id": "8bb58fdf-907d-47ba-968b-e6cb813e328d",
+"kind": "example"
+},
+{
+"id": "5269e36e-489e-48b3-9b7f-3c05fd2d120b",
+"kind": "headword"
+},
+{
+"id": "5269e36e-489e-48b3-9b7f-3c05fd2d120b",
+"kind": "example"
+},
+{
+"id": "f4a8b84a-6e02-4892-8fd2-bd9cd5aa5fd7",
+"kind": "headword"
+},
+{
+"id": "f4a8b84a-6e02-4892-8fd2-bd9cd5aa5fd7",
+"kind": "example"
+},
+{
+"id": "f5ad0bf7-c647-4e6d-aaf6-866ee98abbc3",
+"kind": "headword"
+},
+{
+"id": "f5ad0bf7-c647-4e6d-aaf6-866ee98abbc3",
+"kind": "example"
+},
+{
+"id": "ba993f4c-402b-47e3-8aac-ad860f547910",
+"kind": "headword"
+},
+{
+"id": "ba993f4c-402b-47e3-8aac-ad860f547910",
+"kind": "example"
+},
+{
+"id": "5cb032cc-239f-4424-881f-05f4c01cdacb",
+"kind": "headword"
+},
+{
+"id": "5cb032cc-239f-4424-881f-05f4c01cdacb",
+"kind": "example"
+},
+{
+"id": "f61eada5-3547-4d79-8e51-1ea7e81d0ca2",
+"kind": "headword"
+},
+{
+"id": "f61eada5-3547-4d79-8e51-1ea7e81d0ca2",
+"kind": "example"
+},
+{
+"id": "2997145e-ee8d-4eff-967c-fd060b7c631c",
+"kind": "headword"
+},
+{
+"id": "2997145e-ee8d-4eff-967c-fd060b7c631c",
+"kind": "example"
+},
+{
+"id": "4a33dec6-1293-4f5d-af92-23c5be9999cd",
+"kind": "headword"
+},
+{
+"id": "4a33dec6-1293-4f5d-af92-23c5be9999cd",
+"kind": "example"
+},
+{
+"id": "9a023cfa-7ea5-4557-9860-015128d9d962",
+"kind": "headword"
+},
+{
+"id": "9a023cfa-7ea5-4557-9860-015128d9d962",
+"kind": "example"
+},
+{
+"id": "7fb265ef-a93f-476d-b4aa-37c2e8e3bacb",
+"kind": "headword"
+},
+{
+"id": "7fb265ef-a93f-476d-b4aa-37c2e8e3bacb",
+"kind": "example"
+},
+{
+"id": "0db6e89a-6166-4829-8e98-18e1fe206973",
+"kind": "headword"
+},
+{
+"id": "0db6e89a-6166-4829-8e98-18e1fe206973",
+"kind": "example"
+},
+{
+"id": "57da0d57-9f61-471f-b987-9ad26dfd3adb",
+"kind": "headword"
+},
+{
+"id": "57da0d57-9f61-471f-b987-9ad26dfd3adb",
+"kind": "example"
+},
+{
+"id": "1b7e7e1e-3c3e-489c-93d5-a939168a7cbd",
+"kind": "headword"
+},
+{
+"id": "1b7e7e1e-3c3e-489c-93d5-a939168a7cbd",
+"kind": "example"
+},
+{
+"id": "e700e59d-0dc1-4131-b7a3-be1f39591d43",
+"kind": "headword"
+},
+{
+"id": "e700e59d-0dc1-4131-b7a3-be1f39591d43",
+"kind": "example"
+},
+{
+"id": "7e12ba64-91c9-4461-aa2f-e18ce1e61e4d",
+"kind": "headword"
+},
+{
+"id": "7e12ba64-91c9-4461-aa2f-e18ce1e61e4d",
+"kind": "example"
+},
+{
+"id": "16a2b0dd-c1cb-494a-b70c-8ac13b750c9d",
+"kind": "headword"
+},
+{
+"id": "16a2b0dd-c1cb-494a-b70c-8ac13b750c9d",
+"kind": "example"
+},
+{
+"id": "a6635244-0c90-409d-bf3b-631c5012de01",
+"kind": "headword"
+},
+{
+"id": "a6635244-0c90-409d-bf3b-631c5012de01",
+"kind": "example"
+},
+{
+"id": "b6c454d7-822a-4a34-b1b7-d7733a337e0e",
+"kind": "headword"
+},
+{
+"id": "b6c454d7-822a-4a34-b1b7-d7733a337e0e",
+"kind": "example"
+},
+{
+"id": "1a9f324f-47ae-4c03-916c-3cbf334ee4fe",
+"kind": "headword"
+},
+{
+"id": "1a9f324f-47ae-4c03-916c-3cbf334ee4fe",
+"kind": "example"
+},
+{
+"id": "ba0215c4-1ff9-4262-b9f2-716218432f49",
+"kind": "headword"
+},
+{
+"id": "ba0215c4-1ff9-4262-b9f2-716218432f49",
+"kind": "example"
+},
+{
+"id": "dccb3e72-6ef6-496c-8b97-028f6fbaf60f",
+"kind": "headword"
+},
+{
+"id": "dccb3e72-6ef6-496c-8b97-028f6fbaf60f",
+"kind": "example"
+},
+{
+"id": "eb40df7f-16b9-4854-b3e9-ad6444a3e6ac",
+"kind": "headword"
+},
+{
+"id": "eb40df7f-16b9-4854-b3e9-ad6444a3e6ac",
+"kind": "example"
+},
+{
+"id": "c9fbbbd2-d321-4509-9467-57a877a7cc47",
+"kind": "headword"
+},
+{
+"id": "c9fbbbd2-d321-4509-9467-57a877a7cc47",
+"kind": "example"
+},
+{
+"id": "db7f4f8d-ffb5-49a0-95d3-e02f038e0e05",
+"kind": "headword"
+},
+{
+"id": "db7f4f8d-ffb5-49a0-95d3-e02f038e0e05",
+"kind": "example"
+},
+{
+"id": "0d911200-b04f-4d13-ba51-27e23f2ead01",
+"kind": "headword"
+},
+{
+"id": "0d911200-b04f-4d13-ba51-27e23f2ead01",
+"kind": "example"
+},
+{
+"id": "8790c89e-881f-4264-937b-b654992fb989",
+"kind": "headword"
+},
+{
+"id": "8790c89e-881f-4264-937b-b654992fb989",
+"kind": "example"
+},
+{
+"id": "5f69aaed-de57-4b57-adc3-5a5b979d50ed",
+"kind": "headword"
+},
+{
+"id": "5f69aaed-de57-4b57-adc3-5a5b979d50ed",
+"kind": "example"
+},
+{
+"id": "f2bab261-b756-4569-be69-31df0eaa2030",
+"kind": "headword"
+},
+{
+"id": "f2bab261-b756-4569-be69-31df0eaa2030",
+"kind": "example"
+},
+{
+"id": "dce4db1b-9582-49e0-95d8-90545e133d01",
+"kind": "headword"
+},
+{
+"id": "dce4db1b-9582-49e0-95d8-90545e133d01",
+"kind": "example"
+},
+{
+"id": "c9b00dba-3393-4ece-a6aa-3ceb94450cfd",
+"kind": "headword"
+},
+{
+"id": "c9b00dba-3393-4ece-a6aa-3ceb94450cfd",
+"kind": "example"
+},
+{
+"id": "86232c88-9ee2-46a9-8b87-16116c6edf2b",
+"kind": "headword"
+},
+{
+"id": "86232c88-9ee2-46a9-8b87-16116c6edf2b",
+"kind": "example"
+},
+{
+"id": "ef64d28c-4c08-4dea-a8d6-5fc68a7e457e",
+"kind": "headword"
+},
+{
+"id": "ef64d28c-4c08-4dea-a8d6-5fc68a7e457e",
+"kind": "example"
+}
+]
